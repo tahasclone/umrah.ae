@@ -1,0 +1,61 @@
+/*
+ * Design tokens: the single source of truth for the umrah.ae visual system.
+ * Values come from the Umrah Nation brand guidelines.
+ */
+@theme {
+  /* ---- Brand ---- */
+  --color-aubergine: #2d1b4e; /* header, footer, primary button, headings on light */
+  --color-aubergine-deep: #1a0f2e; /* dark section backgrounds */
+  --color-aubergine-soft: #4a3470; /* secondary surfaces, hover on dark */
+  --color-copper: #b87333; /* the single accent: links, dividers, hover, icon square */
+  --color-copper-deep: #9a5f28; /* copper pressed / hover */
+  --color-copper-tint: #f3e6d8; /* copper at ~15% on off-white */
+
+  /* Secondary palette: illustration and pattern only, at most one per page */
+  --color-terracotta: #b8623f;
+  --color-ochre: #c99a3f;
+  --color-rust: #9c4a36;
+  --color-rose: #b27092;
+  --color-espresso: #3d2b26;
+  --color-beige: #e8d9c3;
+
+  /* ---- Surfaces ---- */
+  --color-surface: #faf7f3; /* page background, never pure white */
+  --color-surface-raised: #fffdfb; /* cards */
+  --color-surface-sunken: #f1ebe3; /* calm alternating sections */
+  --color-line: #e4dbd0;
+  --color-line-strong: #cfc2b2;
+
+  /* ---- Text ---- */
+  --color-ink: #1a0f2e; /* headings on light */
+  --color-body: #333333;
+  --color-muted: #6b6067;
+  --color-on-dark: #faf7f3;
+  --color-on-dark-muted: #cdbfe0;
+
+  /* ---- Semantic ---- */
+  --color-whatsapp: #25d366; /* floating button and WhatsApp icon only */
+  --color-success: #3f7d58;
+  --color-error: #a63d40;
+
+  /* ---- Type ---- */
+  --font-display: var(--font-sora), 'Helvetica Neue', Arial, sans-serif;
+  --font-sans: var(--font-poppins), system-ui, sans-serif;
+
+  /* ---- Shape (one scale) ---- */
+  --radius-sm: 4px; /* inputs */
+  --radius-md: 8px; /* buttons */
+  --radius-lg: 12px; /* cards, images */
+  --radius-pill: 999px;
+
+  /* ---- Elevation (aubergine-tinted, low) ---- */
+  --shadow-1: 0 1px 2px rgb(45 27 78 / 0.06), 0 1px 3px rgb(45 27 78 / 0.04);
+  --shadow-2: 0 4px 16px rgb(45 27 78 / 0.08);
+  --shadow-3: 0 12px 32px rgb(45 27 78 / 0.12);
+
+  /* ---- Motion ---- */
+  --ease-quiet: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 320ms;
+  --duration-slow: 520ms;
+}

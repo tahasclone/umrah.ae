@@ -1,0 +1,188 @@
+@import 'tailwindcss';
+@import '../../styles/tokens.css';
+
+/* ---------- base ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface font-sans text-body antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  @apply font-display text-ink;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-copper);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--color-copper-tint);
+  color: var(--color-ink);
+}
+
+/* ---------- type scale (6 levels) ---------- */
+@utility t-display {
+  @apply font-display text-[2.25rem] leading-[1.08] font-bold tracking-[-0.02em] sm:text-[2.75rem] lg:text-[3.25rem];
+}
+@utility t-h1 {
+  @apply font-display text-[2rem] leading-[1.1] font-bold tracking-[-0.015em] md:text-[2.75rem];
+}
+@utility t-h2 {
+  @apply font-display text-[1.75rem] leading-[1.15] font-semibold tracking-[-0.01em] md:text-[2.25rem];
+}
+@utility t-h3 {
+  @apply font-display text-xl leading-[1.25] font-semibold md:text-2xl;
+}
+@utility t-body {
+  @apply font-sans text-base leading-[1.65] md:text-lg;
+}
+@utility t-caption {
+  @apply font-sans text-sm leading-[1.5] font-light italic;
+}
+@utility t-small {
+  @apply font-sans text-sm leading-[1.5];
+}
+@utility eyebrow {
+  @apply font-sans text-xs font-medium tracking-[0.14em] text-copper uppercase;
+}
+
+/* ---------- layout ---------- */
+@utility container-site {
+  @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+}
+@utility container-prose {
+  @apply max-w-[65ch];
+}
+@utility section {
+  @apply py-16 md:py-24;
+}
+@utility section-tight {
+  @apply py-12 md:py-16;
+}
+@utility section-dark {
+  @apply bg-aubergine-deep text-on-dark-muted;
+}
+.section-dark :is(h1, h2, h3, h4) {
+  color: var(--color-on-dark);
+}
+@utility section-sunken {
+  @apply bg-surface-sunken;
+}
+
+/* ---------- pattern ---------- */
+.pattern-girih {
+  position: relative;
+  isolation: isolate;
+}
+.pattern-girih::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: url('/pattern-girih.svg');
+  background-size: 140px 140px;
+  color: var(--color-copper);
+  opacity: 0.08;
+  pointer-events: none;
+  /* mask keeps the tile crisp while letting the pattern breathe at edges */
+  -webkit-mask-image: linear-gradient(to bottom, transparent, black 15%, black 85%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, black 15%, black 85%, transparent);
+}
+
+/* ---------- divider ---------- */
+@utility divider-copper {
+  @apply h-px w-12 bg-copper;
+}
+
+/* ---------- buttons ---------- */
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-md px-6 font-sans text-[15px] font-medium whitespace-nowrap transition-[background-color,color,border-color,transform] duration-[var(--duration-fast)] ease-[var(--ease-quiet)] active:translate-y-px disabled:pointer-events-none disabled:opacity-60;
+}
+@utility btn-primary {
+  @apply btn bg-aubergine text-on-dark hover:bg-copper;
+}
+@utility btn-secondary {
+  @apply btn border border-aubergine text-aubergine hover:border-copper hover:text-copper;
+}
+@utility btn-secondary-on-dark {
+  @apply btn border border-on-dark/60 text-on-dark hover:border-copper hover:text-copper;
+}
+@utility btn-whatsapp {
+  @apply btn bg-copper text-white hover:bg-copper-deep;
+}
+@utility btn-link {
+  @apply inline-flex items-center gap-1.5 font-sans text-[15px] font-medium text-copper underline-offset-4 transition-colors duration-[var(--duration-fast)] hover:text-copper-deep hover:underline;
+}
+@utility link-copper {
+  @apply text-copper underline-offset-4 transition-colors hover:text-copper-deep hover:underline;
+}
+
+/* ---------- forms ---------- */
+@utility field-label {
+  @apply mb-1.5 block font-sans text-sm font-medium text-ink;
+}
+@utility field-input {
+  @apply w-full rounded-sm border border-line-strong bg-surface-raised px-4 py-3 font-sans text-base text-ink transition-colors duration-[var(--duration-fast)] outline-none placeholder:text-muted focus:border-copper;
+}
+@utility field-hint {
+  @apply mt-1 font-sans text-xs text-muted;
+}
+@utility field-error {
+  @apply mt-1 font-sans text-xs text-error;
+}
+
+/* ---------- rich text ---------- */
+.rich-text {
+  @apply t-body;
+}
+.rich-text h2 {
+  @apply t-h2 mt-12 mb-4;
+}
+.rich-text h3 {
+  @apply t-h3 mt-8 mb-3;
+}
+.rich-text p {
+  @apply my-4;
+}
+.rich-text ul,
+.rich-text ol {
+  @apply my-4 list-outside space-y-1.5 pl-6;
+}
+.rich-text ul {
+  @apply list-disc marker:text-copper;
+}
+.rich-text ol {
+  @apply list-decimal marker:font-medium marker:text-copper;
+}
+.rich-text a {
+  @apply link-copper;
+}
+.rich-text strong {
+  @apply font-semibold text-ink;
+}
+.rich-text blockquote {
+  @apply my-6 border-l-2 border-copper pl-5 text-ink italic;
+}
+.rich-text hr {
+  @apply my-10 border-line;
+}
+
+/* ---------- motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" fill="none" stroke="currentColor" stroke-width="1">
+  <!-- 8-point khatam star tile: two rotated squares + connecting octagon lattice -->
+  <g transform="translate(70 70)">
+    <rect x="-34" y="-34" width="68" height="68"/>
+    <rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/>
+    <polygon points="0,-58 16.6,-40 40,-40 40,-16.6 58,0 40,16.6 40,40 16.6,40 0,58 -16.6,40 -40,40 -40,16.6 -58,0 -40,-16.6 -40,-40 -16.6,-40"/>
+  </g>
+  <!-- corner quarter-stars so the tile repeats seamlessly -->
+  <g stroke-linejoin="miter">
+    <path d="M0 26 L14 40 L0 54 M26 0 L40 14 L54 0"/>
+    <path d="M140 26 L126 40 L140 54 M114 0 L100 14 L86 0"/>
+    <path d="M0 114 L14 100 L0 86 M26 140 L40 126 L54 140"/>
+    <path d="M140 114 L126 100 L140 86 M114 140 L100 126 L86 140"/>
+  </g>
+</svg>
