@@ -55,7 +55,7 @@ export async function seedOtherPages(payload: Payload, media: MediaMap) {
         },
         {
           blockType: 'trustStrip',
-          title: 'What you can verify',
+          title: 'Why book with umrah.ae',
         },
         {
           blockType: 'featureList',

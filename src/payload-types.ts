@@ -455,6 +455,9 @@ export interface Package {
         id?: string | null;
       }[]
     | null;
+  /**
+   * One entry per stay length. Each carries its own day-by-day sample itinerary, shown when the visitor picks that number of nights.
+   */
   durations?:
     | {
         nights: number;
@@ -464,15 +467,15 @@ export interface Package {
          */
         split?: string | null;
         note?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  itinerary?:
-    | {
-        dayNumber: number;
-        title: string;
-        city?: ('Makkah' | 'Madinah' | 'Transit' | 'Jeddah') | null;
-        description?: string | null;
+        itinerary?:
+          | {
+              dayNumber: number;
+              title: string;
+              city?: ('Makkah' | 'Madinah' | 'Transit' | 'Jeddah') | null;
+              description?: string | null;
+              id?: string | null;
+            }[]
+          | null;
         id?: string | null;
       }[]
     | null;
@@ -532,7 +535,6 @@ export interface PackageDetailBlock {
   package: number | Package;
   showTiers?: boolean | null;
   showDurations?: boolean | null;
-  showItinerary?: boolean | null;
   showInclusions?: boolean | null;
   showPartners?: boolean | null;
   showDepartures?: boolean | null;
@@ -1346,7 +1348,6 @@ export interface PackageDetailBlockSelect<T extends boolean = true> {
   package?: T;
   showTiers?: T;
   showDurations?: T;
-  showItinerary?: T;
   showInclusions?: T;
   showPartners?: T;
   showDepartures?: T;
@@ -1645,15 +1646,15 @@ export interface PackagesSelect<T extends boolean = true> {
         label?: T;
         split?: T;
         note?: T;
-        id?: T;
-      };
-  itinerary?:
-    | T
-    | {
-        dayNumber?: T;
-        title?: T;
-        city?: T;
-        description?: T;
+        itinerary?:
+          | T
+          | {
+              dayNumber?: T;
+              title?: T;
+              city?: T;
+              description?: T;
+              id?: T;
+            };
         id?: T;
       };
   inclusions?:

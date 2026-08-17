@@ -20,7 +20,7 @@ export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
   CREATE TYPE "public"."enum_pages_page_key" AS ENUM('home', 'packages-by-air', 'packages-by-road', 'packages-family', 'packages-ladies-group', 'services-umrah-visa', 'services-saudi-visa', 'services-ziyarat', 'services-school-umrah', 'services-special-assistance', 'about', 'faqs', 'contact', 'legal');
   CREATE TYPE "public"."enum_packages_variants_traveller" AS ENUM('solo', 'family', 'ladies', 'school', 'corporate');
   CREATE TYPE "public"."enum_packages_tiers_name" AS ENUM('Economy', 'Standard', 'Premium');
-  CREATE TYPE "public"."enum_packages_itinerary_city" AS ENUM('Makkah', 'Madinah', 'Transit', 'Jeddah');
+  CREATE TYPE "public"."enum_packages_durations_itinerary_city" AS ENUM('Makkah', 'Madinah', 'Transit', 'Jeddah');
   CREATE TYPE "public"."enum_packages_hotel_partners_city" AS ENUM('Makkah', 'Madinah');
   CREATE TYPE "public"."enum_packages_departures_status" AS ENUM('open', 'filling', 'closed');
   CREATE TYPE "public"."enum_packages_kind" AS ENUM('air', 'road', 'family', 'ladies', 'group');
@@ -91,7 +91,6 @@ export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
   	"package_id" integer NOT NULL,
   	"show_tiers" boolean DEFAULT true,
   	"show_durations" boolean DEFAULT true,
-  	"show_itinerary" boolean DEFAULT true,
   	"show_inclusions" boolean DEFAULT true,
   	"show_partners" boolean DEFAULT true,
   	"show_departures" boolean DEFAULT true,
@@ -369,6 +368,16 @@ export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
   	"whatsapp_prefill" varchar
   );
   
+  CREATE TABLE "packages_durations_itinerary" (
+  	"_order" integer NOT NULL,
+  	"_parent_id" varchar NOT NULL,
+  	"id" varchar PRIMARY KEY NOT NULL,
+  	"day_number" numeric NOT NULL,
+  	"title" varchar NOT NULL,
+  	"city" "enum_packages_durations_itinerary_city",
+  	"description" varchar
+  );
+  
   CREATE TABLE "packages_durations" (
   	"_order" integer NOT NULL,
   	"_parent_id" integer NOT NULL,
@@ -377,16 +386,6 @@ export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
   	"label" varchar,
   	"split" varchar,
   	"note" varchar
-  );
-  
-  CREATE TABLE "packages_itinerary" (
-  	"_order" integer NOT NULL,
-  	"_parent_id" integer NOT NULL,
-  	"id" varchar PRIMARY KEY NOT NULL,
-  	"day_number" numeric NOT NULL,
-  	"title" varchar NOT NULL,
-  	"city" "enum_packages_itinerary_city",
-  	"description" varchar
   );
   
   CREATE TABLE "packages_inclusions" (
@@ -849,8 +848,8 @@ export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
   ALTER TABLE "packages_variants" ADD CONSTRAINT "packages_variants_parent_id_fk" FOREIGN KEY ("_parent_id") REFERENCES "public"."packages"("id") ON DELETE cascade ON UPDATE no action;
   ALTER TABLE "packages_tiers_inclusions" ADD CONSTRAINT "packages_tiers_inclusions_parent_id_fk" FOREIGN KEY ("_parent_id") REFERENCES "public"."packages_tiers"("id") ON DELETE cascade ON UPDATE no action;
   ALTER TABLE "packages_tiers" ADD CONSTRAINT "packages_tiers_parent_id_fk" FOREIGN KEY ("_parent_id") REFERENCES "public"."packages"("id") ON DELETE cascade ON UPDATE no action;
+  ALTER TABLE "packages_durations_itinerary" ADD CONSTRAINT "packages_durations_itinerary_parent_id_fk" FOREIGN KEY ("_parent_id") REFERENCES "public"."packages_durations"("id") ON DELETE cascade ON UPDATE no action;
   ALTER TABLE "packages_durations" ADD CONSTRAINT "packages_durations_parent_id_fk" FOREIGN KEY ("_parent_id") REFERENCES "public"."packages"("id") ON DELETE cascade ON UPDATE no action;
-  ALTER TABLE "packages_itinerary" ADD CONSTRAINT "packages_itinerary_parent_id_fk" FOREIGN KEY ("_parent_id") REFERENCES "public"."packages"("id") ON DELETE cascade ON UPDATE no action;
   ALTER TABLE "packages_inclusions" ADD CONSTRAINT "packages_inclusions_parent_id_fk" FOREIGN KEY ("_parent_id") REFERENCES "public"."packages"("id") ON DELETE cascade ON UPDATE no action;
   ALTER TABLE "packages_exclusions" ADD CONSTRAINT "packages_exclusions_parent_id_fk" FOREIGN KEY ("_parent_id") REFERENCES "public"."packages"("id") ON DELETE cascade ON UPDATE no action;
   ALTER TABLE "packages_hotel_partners" ADD CONSTRAINT "packages_hotel_partners_parent_id_fk" FOREIGN KEY ("_parent_id") REFERENCES "public"."packages"("id") ON DELETE cascade ON UPDATE no action;
@@ -973,10 +972,10 @@ export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
   CREATE INDEX "packages_tiers_inclusions_parent_id_idx" ON "packages_tiers_inclusions" USING btree ("_parent_id");
   CREATE INDEX "packages_tiers_order_idx" ON "packages_tiers" USING btree ("_order");
   CREATE INDEX "packages_tiers_parent_id_idx" ON "packages_tiers" USING btree ("_parent_id");
+  CREATE INDEX "packages_durations_itinerary_order_idx" ON "packages_durations_itinerary" USING btree ("_order");
+  CREATE INDEX "packages_durations_itinerary_parent_id_idx" ON "packages_durations_itinerary" USING btree ("_parent_id");
   CREATE INDEX "packages_durations_order_idx" ON "packages_durations" USING btree ("_order");
   CREATE INDEX "packages_durations_parent_id_idx" ON "packages_durations" USING btree ("_parent_id");
-  CREATE INDEX "packages_itinerary_order_idx" ON "packages_itinerary" USING btree ("_order");
-  CREATE INDEX "packages_itinerary_parent_id_idx" ON "packages_itinerary" USING btree ("_parent_id");
   CREATE INDEX "packages_inclusions_order_idx" ON "packages_inclusions" USING btree ("_order");
   CREATE INDEX "packages_inclusions_parent_id_idx" ON "packages_inclusions" USING btree ("_parent_id");
   CREATE INDEX "packages_exclusions_order_idx" ON "packages_exclusions" USING btree ("_order");
@@ -1110,8 +1109,8 @@ export async function down({ db, payload, req }: MigrateDownArgs): Promise<void>
   DROP TABLE "packages_variants" CASCADE;
   DROP TABLE "packages_tiers_inclusions" CASCADE;
   DROP TABLE "packages_tiers" CASCADE;
+  DROP TABLE "packages_durations_itinerary" CASCADE;
   DROP TABLE "packages_durations" CASCADE;
-  DROP TABLE "packages_itinerary" CASCADE;
   DROP TABLE "packages_inclusions" CASCADE;
   DROP TABLE "packages_exclusions" CASCADE;
   DROP TABLE "packages_hotel_partners" CASCADE;
@@ -1169,7 +1168,7 @@ export async function down({ db, payload, req }: MigrateDownArgs): Promise<void>
   DROP TYPE "public"."enum_pages_page_key";
   DROP TYPE "public"."enum_packages_variants_traveller";
   DROP TYPE "public"."enum_packages_tiers_name";
-  DROP TYPE "public"."enum_packages_itinerary_city";
+  DROP TYPE "public"."enum_packages_durations_itinerary_city";
   DROP TYPE "public"."enum_packages_hotel_partners_city";
   DROP TYPE "public"."enum_packages_departures_status";
   DROP TYPE "public"."enum_packages_kind";

@@ -59,7 +59,7 @@ export function Hero({ block, ctx, crumbs = [] }: HeroProps) {
 
   return (
     <section className="bg-surface">
-      <div className="container-site grid grid-cols-1 items-end gap-8 pt-8 pb-10 md:grid-cols-[1.1fr_1fr] md:gap-12 md:pt-10 md:pb-14">
+      <div className="container-site grid grid-cols-1 items-center gap-8 pt-8 pb-10 md:grid-cols-[1.1fr_1fr] md:gap-12 md:pt-10 md:pb-14">
         <div>
           {showCrumbs && <Breadcrumbs crumbs={crumbs} className="mb-6" />}
           <h1 className="t-h1 max-w-2xl">{block.headline}</h1>

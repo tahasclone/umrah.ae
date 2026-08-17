@@ -49,7 +49,7 @@ export async function seedHome(payload: Payload, media: MediaMap, pkgs: PackageI
         },
         {
           blockType: 'trustStrip',
-          title: 'What you can check before you book',
+          title: 'Why book with umrah.ae',
         },
         {
           blockType: 'founderBlock',

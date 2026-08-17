@@ -128,11 +128,15 @@ export const Packages: CollectionConfig = {
     },
     {
       type: 'collapsible',
-      label: 'Durations ("How long are you staying?")',
+      label: 'Durations and itineraries ("How long are you staying?")',
       fields: [
         {
           name: 'durations',
           type: 'array',
+          admin: {
+            description:
+              'One entry per stay length. Each carries its own day-by-day sample itinerary, shown when the visitor picks that number of nights.',
+          },
           fields: [
             {
               type: 'row',
@@ -143,32 +147,27 @@ export const Packages: CollectionConfig = {
               ],
             },
             { name: 'note', type: 'textarea' },
-          ],
-        },
-      ],
-    },
-    {
-      type: 'collapsible',
-      label: 'Sample itinerary',
-      fields: [
-        {
-          name: 'itinerary',
-          type: 'array',
-          fields: [
             {
-              type: 'row',
+              name: 'itinerary',
+              type: 'array',
+              label: 'Sample itinerary for this length',
               fields: [
-                { name: 'dayNumber', type: 'number', required: true, admin: { width: '15%' } },
-                { name: 'title', type: 'text', required: true, admin: { width: '55%' } },
                 {
-                  name: 'city',
-                  type: 'select',
-                  options: ['Makkah', 'Madinah', 'Transit', 'Jeddah'],
-                  admin: { width: '30%' },
+                  type: 'row',
+                  fields: [
+                    { name: 'dayNumber', type: 'number', required: true, admin: { width: '15%' } },
+                    { name: 'title', type: 'text', required: true, admin: { width: '55%' } },
+                    {
+                      name: 'city',
+                      type: 'select',
+                      options: ['Makkah', 'Madinah', 'Transit', 'Jeddah'],
+                      admin: { width: '30%' },
+                    },
+                  ],
                 },
+                { name: 'description', type: 'textarea' },
               ],
             },
-            { name: 'description', type: 'textarea' },
           ],
         },
       ],

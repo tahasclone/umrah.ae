@@ -233,7 +233,6 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           package: pkgs.group,
           showTiers: false,
           showDurations: false,
-          showItinerary: false,
           showInclusions: false,
           showPartners: false,
           showDepartures: false,

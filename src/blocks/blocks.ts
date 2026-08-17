@@ -147,11 +147,10 @@ export const PackageDetail: Block = {
     {
       type: 'row',
       fields: [
-        { name: 'showTiers', type: 'checkbox', defaultValue: true, admin: { width: '20%' } },
-        { name: 'showDurations', type: 'checkbox', defaultValue: true, admin: { width: '20%' } },
-        { name: 'showItinerary', type: 'checkbox', defaultValue: true, admin: { width: '20%' } },
-        { name: 'showInclusions', type: 'checkbox', defaultValue: true, admin: { width: '20%' } },
-        { name: 'showPartners', type: 'checkbox', defaultValue: true, admin: { width: '20%' } },
+        { name: 'showTiers', type: 'checkbox', defaultValue: true, admin: { width: '25%' } },
+        { name: 'showDurations', type: 'checkbox', defaultValue: true, admin: { width: '25%' } },
+        { name: 'showInclusions', type: 'checkbox', defaultValue: true, admin: { width: '25%' } },
+        { name: 'showPartners', type: 'checkbox', defaultValue: true, admin: { width: '25%' } },
       ],
     },
     { name: 'showDepartures', type: 'checkbox', defaultValue: true },

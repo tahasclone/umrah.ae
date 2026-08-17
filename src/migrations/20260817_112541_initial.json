@@ -605,13 +605,6 @@
           "notNull": false,
           "default": true
         },
-        "show_itinerary": {
-          "name": "show_itinerary",
-          "type": "boolean",
-          "primaryKey": false,
-          "notNull": false,
-          "default": true
-        },
         "show_inclusions": {
           "name": "show_inclusions",
           "type": "boolean",
@@ -3689,6 +3682,107 @@
       "checkConstraints": {},
       "isRLSEnabled": false
     },
+    "public.packages_durations_itinerary": {
+      "name": "packages_durations_itinerary",
+      "schema": "",
+      "columns": {
+        "_order": {
+          "name": "_order",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "_parent_id": {
+          "name": "_parent_id",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "id": {
+          "name": "id",
+          "type": "varchar",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "day_number": {
+          "name": "day_number",
+          "type": "numeric",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "title": {
+          "name": "title",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "city": {
+          "name": "city",
+          "type": "enum_packages_durations_itinerary_city",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "description": {
+          "name": "description",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "packages_durations_itinerary_order_idx": {
+          "name": "packages_durations_itinerary_order_idx",
+          "columns": [
+            {
+              "expression": "_order",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "packages_durations_itinerary_parent_id_idx": {
+          "name": "packages_durations_itinerary_parent_id_idx",
+          "columns": [
+            {
+              "expression": "_parent_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "packages_durations_itinerary_parent_id_fk": {
+          "name": "packages_durations_itinerary_parent_id_fk",
+          "tableFrom": "packages_durations_itinerary",
+          "tableTo": "packages_durations",
+          "columnsFrom": [
+            "_parent_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
     "public.packages_durations": {
       "name": "packages_durations",
       "schema": "",
@@ -3772,107 +3866,6 @@
         "packages_durations_parent_id_fk": {
           "name": "packages_durations_parent_id_fk",
           "tableFrom": "packages_durations",
-          "tableTo": "packages",
-          "columnsFrom": [
-            "_parent_id"
-          ],
-          "columnsTo": [
-            "id"
-          ],
-          "onDelete": "cascade",
-          "onUpdate": "no action"
-        }
-      },
-      "compositePrimaryKeys": {},
-      "uniqueConstraints": {},
-      "policies": {},
-      "checkConstraints": {},
-      "isRLSEnabled": false
-    },
-    "public.packages_itinerary": {
-      "name": "packages_itinerary",
-      "schema": "",
-      "columns": {
-        "_order": {
-          "name": "_order",
-          "type": "integer",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "_parent_id": {
-          "name": "_parent_id",
-          "type": "integer",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "id": {
-          "name": "id",
-          "type": "varchar",
-          "primaryKey": true,
-          "notNull": true
-        },
-        "day_number": {
-          "name": "day_number",
-          "type": "numeric",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "title": {
-          "name": "title",
-          "type": "varchar",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "city": {
-          "name": "city",
-          "type": "enum_packages_itinerary_city",
-          "typeSchema": "public",
-          "primaryKey": false,
-          "notNull": false
-        },
-        "description": {
-          "name": "description",
-          "type": "varchar",
-          "primaryKey": false,
-          "notNull": false
-        }
-      },
-      "indexes": {
-        "packages_itinerary_order_idx": {
-          "name": "packages_itinerary_order_idx",
-          "columns": [
-            {
-              "expression": "_order",
-              "isExpression": false,
-              "asc": true,
-              "nulls": "last"
-            }
-          ],
-          "isUnique": false,
-          "concurrently": false,
-          "method": "btree",
-          "with": {}
-        },
-        "packages_itinerary_parent_id_idx": {
-          "name": "packages_itinerary_parent_id_idx",
-          "columns": [
-            {
-              "expression": "_parent_id",
-              "isExpression": false,
-              "asc": true,
-              "nulls": "last"
-            }
-          ],
-          "isUnique": false,
-          "concurrently": false,
-          "method": "btree",
-          "with": {}
-        }
-      },
-      "foreignKeys": {
-        "packages_itinerary_parent_id_fk": {
-          "name": "packages_itinerary_parent_id_fk",
-          "tableFrom": "packages_itinerary",
           "tableTo": "packages",
           "columnsFrom": [
             "_parent_id"
@@ -8707,8 +8700,8 @@
         "Premium"
       ]
     },
-    "public.enum_packages_itinerary_city": {
-      "name": "enum_packages_itinerary_city",
+    "public.enum_packages_durations_itinerary_city": {
+      "name": "enum_packages_durations_itinerary_city",
       "schema": "public",
       "values": [
         "Makkah",
@@ -8871,6 +8864,6 @@
     "tables": {},
     "columns": {}
   },
-  "id": "4694be1e-5bc3-4b2e-9b23-b1c2d86e4239",
+  "id": "fb88f9a6-82b1-4112-8b4c-d5b3b74d4c86",
   "prevId": "00000000-0000-0000-0000-000000000000"
 }

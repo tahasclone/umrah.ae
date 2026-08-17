@@ -91,7 +91,7 @@ export default async function InsightsPage() {
 
       {rest.length > 0 && (
         <Section>
-          <ul className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mx-auto grid max-w-4xl grid-cols-1 justify-items-center gap-x-8 gap-y-12 sm:grid-cols-2">
             {rest.map((post, index) => {
               const imageUrl = mediaUrl(post.featuredImage)
               return (

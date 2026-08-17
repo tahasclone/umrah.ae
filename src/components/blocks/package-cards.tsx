@@ -28,7 +28,7 @@ export function PackageCards({ block, ctx }: { block: PackageCardsBlock; ctx: Bl
   return (
     <Section>
       <SectionHeading eyebrow={block.eyebrow} title={block.title} intro={block.intro} divider={!block.eyebrow} />
-      <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-[1.15fr_1fr_1fr]">
+      <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
         {packages.map((pkg, index) => {
           const imageUrl = mediaUrl(pkg.cardImage)
           const href = PAGE_FOR_KIND[pkg.kind] || '/contact'
@@ -36,7 +36,7 @@ export function PackageCards({ block, ctx }: { block: PackageCardsBlock; ctx: Bl
           return (
             <Reveal key={pkg.id} delay={index * 0.08} as="article" className="flex flex-col overflow-hidden rounded-lg border border-line bg-surface-raised">
               {imageUrl && (
-                <Link href={href} className="relative block aspect-[3/2] overflow-hidden">
+                <Link href={href} className="relative block h-56 overflow-hidden">
                   <Image
                     src={imageUrl}
                     alt={mediaAlt(pkg.cardImage, pkg.name)}

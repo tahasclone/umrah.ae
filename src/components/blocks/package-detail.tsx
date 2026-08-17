@@ -10,13 +10,12 @@ import type { BlockContext } from './block-context'
 import { DepartureList } from './package-detail/departure-list'
 import { DurationPicker } from './package-detail/duration-picker'
 import { InclusionsList } from './package-detail/inclusions-list'
-import { ItineraryTimeline } from './package-detail/itinerary-timeline'
 import { PartnersStrip } from './package-detail/partners-strip'
 import { TierCards } from './package-detail/tier-cards'
 
 /**
  * Renders the structured package data as a sequence of calm sections.
- * Layout families deliberately vary: prose → 3 cards → tabs → timeline → 2-col lists → chips → 2-col grid.
+ * Layout families deliberately vary: prose → 3 cards → tabs (with a timeline inside) → 2-col lists → chips → 2-col grid.
  */
 export function PackageDetail({ block, ctx }: { block: PackageDetailBlock; ctx: BlockContext }) {
   const pkg = block.package as Package | number
@@ -44,18 +43,12 @@ export function PackageDetail({ block, ctx }: { block: PackageDetailBlock; ctx: 
 
       {block.showDurations !== false && (pkg.durations?.length ?? 0) > 0 && (
         <Section id="duration">
-          <SectionHeading title="How long are you staying?" intro="Pick the number of nights you have and we will shape the itinerary around it." />
+          <SectionHeading
+            title="How long are you staying?"
+            intro="Pick the number of nights you have. The itinerary below reshapes to match, so you can see how each length actually feels day by day."
+          />
           <div className="mt-8">
             <DurationPicker pkg={pkg} fallbackPrefill={fallbackPrefill} />
-          </div>
-        </Section>
-      )}
-
-      {block.showItinerary !== false && (pkg.itinerary?.length ?? 0) > 0 && (
-        <Section tone="sunken" id="itinerary">
-          <SectionHeading title="A sample itinerary" intro="A typical shape for the journey. Yours will follow the dates and pace you choose." />
-          <div className="mt-10">
-            <ItineraryTimeline pkg={pkg} />
           </div>
         </Section>
       )}
