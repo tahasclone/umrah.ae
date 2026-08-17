@@ -1,0 +1,1595 @@
+{
+  "heroHome": {
+    "alt": "A pilgrim in ihram walking through a shaded marble colonnade in early morning light",
+    "filename": "hero-home.jpg",
+    "url": "/media/hero-home.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 141918,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-home-thumbnail.jpg",
+        "url": "/media/hero-home-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 18678,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-home-card.jpg",
+        "url": "/media/hero-home-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 38482,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-home-hero.jpg",
+        "url": "/media/hero-home-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 116005,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-home-og16x9.jpg",
+        "url": "/media/hero-home-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 65771,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-home-four3.jpg",
+        "url": "/media/hero-home-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 80773,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-home-square.jpg",
+        "url": "/media/hero-home-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 92942,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "heroByAir": {
+    "alt": "Dawn light on an aircraft wing seen from a window seat, a hand resting on a small book",
+    "filename": "hero-by-air.jpg",
+    "url": "/media/hero-by-air.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 101510,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-by-air-thumbnail.jpg",
+        "url": "/media/hero-by-air-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 12059,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-by-air-card.jpg",
+        "url": "/media/hero-by-air-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 24741,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-by-air-hero.jpg",
+        "url": "/media/hero-by-air-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 78980,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-by-air-og16x9.jpg",
+        "url": "/media/hero-by-air-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 45170,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-by-air-four3.jpg",
+        "url": "/media/hero-by-air-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 54624,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-by-air-square.jpg",
+        "url": "/media/hero-by-air-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 71617,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "heroByRoad": {
+    "alt": "A modern white coach on a quiet desert highway at golden hour",
+    "filename": "hero-by-road.jpg",
+    "url": "/media/hero-by-road.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 137091,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-by-road-thumbnail.jpg",
+        "url": "/media/hero-by-road-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 13852,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-by-road-card.jpg",
+        "url": "/media/hero-by-road-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 30207,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-by-road-hero.jpg",
+        "url": "/media/hero-by-road-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 106887,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-by-road-og16x9.jpg",
+        "url": "/media/hero-by-road-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 53565,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-by-road-four3.jpg",
+        "url": "/media/hero-by-road-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 70962,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-by-road-square.jpg",
+        "url": "/media/hero-by-road-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 78510,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "heroFamily": {
+    "alt": "A family with a young child, seen from behind, walking through a calm hotel lobby",
+    "filename": "hero-family.jpg",
+    "url": "/media/hero-family.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 163419,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-family-thumbnail.jpg",
+        "url": "/media/hero-family-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 21076,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-family-card.jpg",
+        "url": "/media/hero-family-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 43573,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-family-hero.jpg",
+        "url": "/media/hero-family-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 132358,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-family-og16x9.jpg",
+        "url": "/media/hero-family-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 75592,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-family-four3.jpg",
+        "url": "/media/hero-family-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 93174,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-family-square.jpg",
+        "url": "/media/hero-family-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 106166,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "heroLadies": {
+    "alt": "A small group of women in abayas walking together across a quiet marble plaza",
+    "filename": "hero-ladies.jpg",
+    "url": "/media/hero-ladies.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 110001,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-ladies-thumbnail.jpg",
+        "url": "/media/hero-ladies-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 15910,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-ladies-card.jpg",
+        "url": "/media/hero-ladies-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 31596,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-ladies-hero.jpg",
+        "url": "/media/hero-ladies-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 90563,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-ladies-og16x9.jpg",
+        "url": "/media/hero-ladies-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 51458,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-ladies-four3.jpg",
+        "url": "/media/hero-ladies-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 64715,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-ladies-square.jpg",
+        "url": "/media/hero-ladies-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 77677,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "heroUmrahVisa": {
+    "alt": "Passport, ID card, itinerary and phone laid out on beige linen",
+    "filename": "hero-umrah-visa.jpg",
+    "url": "/media/hero-umrah-visa.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 328165,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-umrah-visa-thumbnail.jpg",
+        "url": "/media/hero-umrah-visa-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 18158,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-umrah-visa-card.jpg",
+        "url": "/media/hero-umrah-visa-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 45864,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-umrah-visa-hero.jpg",
+        "url": "/media/hero-umrah-visa-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 250338,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-umrah-visa-og16x9.jpg",
+        "url": "/media/hero-umrah-visa-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 115507,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-umrah-visa-four3.jpg",
+        "url": "/media/hero-umrah-visa-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 153896,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-umrah-visa-square.jpg",
+        "url": "/media/hero-umrah-visa-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 180748,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "heroSaudiVisa": {
+    "alt": "A passport with a boarding pass, a cup of coffee and a folded map on a desk",
+    "filename": "hero-saudi-visa.jpg",
+    "url": "/media/hero-saudi-visa.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 245912,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-saudi-visa-thumbnail.jpg",
+        "url": "/media/hero-saudi-visa-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 20898,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-saudi-visa-card.jpg",
+        "url": "/media/hero-saudi-visa-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 51181,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-saudi-visa-hero.jpg",
+        "url": "/media/hero-saudi-visa-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 193065,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-saudi-visa-og16x9.jpg",
+        "url": "/media/hero-saudi-visa-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 106375,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-saudi-visa-four3.jpg",
+        "url": "/media/hero-saudi-visa-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 129524,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-saudi-visa-square.jpg",
+        "url": "/media/hero-saudi-visa-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 156522,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "heroZiyarat": {
+    "alt": "A date palm grove in Madinah at dawn with low white garden walls",
+    "filename": "hero-ziyarat.jpg",
+    "url": "/media/hero-ziyarat.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 386288,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-ziyarat-thumbnail.jpg",
+        "url": "/media/hero-ziyarat-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 30202,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-ziyarat-card.jpg",
+        "url": "/media/hero-ziyarat-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 74568,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-ziyarat-hero.jpg",
+        "url": "/media/hero-ziyarat-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 299798,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-ziyarat-og16x9.jpg",
+        "url": "/media/hero-ziyarat-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 148146,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-ziyarat-four3.jpg",
+        "url": "/media/hero-ziyarat-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 195361,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-ziyarat-square.jpg",
+        "url": "/media/hero-ziyarat-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 228325,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "heroSchool": {
+    "alt": "Students in uniform boarding a white coach in the morning",
+    "filename": "hero-school.jpg",
+    "url": "/media/hero-school.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 153943,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-school-thumbnail.jpg",
+        "url": "/media/hero-school-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 23606,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-school-card.jpg",
+        "url": "/media/hero-school-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 46663,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-school-hero.jpg",
+        "url": "/media/hero-school-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 127925,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-school-og16x9.jpg",
+        "url": "/media/hero-school-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 74022,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-school-four3.jpg",
+        "url": "/media/hero-school-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 88609,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-school-square.jpg",
+        "url": "/media/hero-school-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 97893,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "heroAssistance": {
+    "alt": "An elderly pilgrim in a wheelchair being pushed along smooth marble by an attendant",
+    "filename": "hero-special-assistance.jpg",
+    "url": "/media/hero-special-assistance.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 150664,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-special-assistance-thumbnail.jpg",
+        "url": "/media/hero-special-assistance-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 20454,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-special-assistance-card.jpg",
+        "url": "/media/hero-special-assistance-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 41673,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-special-assistance-hero.jpg",
+        "url": "/media/hero-special-assistance-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 123671,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-special-assistance-og16x9.jpg",
+        "url": "/media/hero-special-assistance-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 72867,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-special-assistance-four3.jpg",
+        "url": "/media/hero-special-assistance-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 90560,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-special-assistance-square.jpg",
+        "url": "/media/hero-special-assistance-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 113232,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "heroAbout": {
+    "alt": "A desk with an open notebook, a map of the Hijaz, a glass of tea and reading glasses",
+    "filename": "hero-about.jpg",
+    "url": "/media/hero-about.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 206344,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-about-thumbnail.jpg",
+        "url": "/media/hero-about-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 21994,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-about-card.jpg",
+        "url": "/media/hero-about-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 49431,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-about-hero.jpg",
+        "url": "/media/hero-about-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 165254,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-about-og16x9.jpg",
+        "url": "/media/hero-about-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 93484,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-about-four3.jpg",
+        "url": "/media/hero-about-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 111204,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-about-square.jpg",
+        "url": "/media/hero-about-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 114954,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "heroContact": {
+    "alt": "A phone showing a messaging app beside a string of prayer beads",
+    "filename": "hero-contact.jpg",
+    "url": "/media/hero-contact.jpg",
+    "width": 1800,
+    "height": 1195,
+    "filesize": 145969,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "hero-contact-thumbnail.jpg",
+        "url": "/media/hero-contact-thumbnail.jpg",
+        "width": 480,
+        "height": 318,
+        "filesize": 15250,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "hero-contact-card.jpg",
+        "url": "/media/hero-contact-card.jpg",
+        "width": 768,
+        "height": 510,
+        "filesize": 34089,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "hero-contact-hero.jpg",
+        "url": "/media/hero-contact-hero.jpg",
+        "width": 1600,
+        "height": 1062,
+        "filesize": 114334,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "hero-contact-og16x9.jpg",
+        "url": "/media/hero-contact-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 64109,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "hero-contact-four3.jpg",
+        "url": "/media/hero-contact-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 78657,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "hero-contact-square.jpg",
+        "url": "/media/hero-contact-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 90438,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "cardAir": {
+    "alt": "An aircraft wing tip above soft cloud at first light",
+    "filename": "card-air.jpg",
+    "url": "/media/card-air.jpg",
+    "width": 1024,
+    "height": 688,
+    "filesize": 34472,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "card-air-thumbnail.jpg",
+        "url": "/media/card-air-thumbnail.jpg",
+        "width": 480,
+        "height": 323,
+        "filesize": 11584,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "card-air-card.jpg",
+        "url": "/media/card-air-card.jpg",
+        "width": 768,
+        "height": 516,
+        "filesize": 22482,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "card-air-hero.jpg",
+        "url": "/media/card-air-hero.jpg",
+        "width": 1024,
+        "height": 688,
+        "filesize": 34312,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "card-air-og16x9.jpg",
+        "url": "/media/card-air-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 37599,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "card-air-four3.jpg",
+        "url": "/media/card-air-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 43906,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "card-air-square.jpg",
+        "url": "/media/card-air-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 50313,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "cardRoad": {
+    "alt": "The side of a white coach at a quiet desert rest stop at dawn",
+    "filename": "card-road.jpg",
+    "url": "/media/card-road.jpg",
+    "width": 1024,
+    "height": 688,
+    "filesize": 51972,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "card-road-thumbnail.jpg",
+        "url": "/media/card-road-thumbnail.jpg",
+        "width": 480,
+        "height": 323,
+        "filesize": 16743,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "card-road-card.jpg",
+        "url": "/media/card-road-card.jpg",
+        "width": 768,
+        "height": 516,
+        "filesize": 33805,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "card-road-hero.jpg",
+        "url": "/media/card-road-hero.jpg",
+        "width": 1024,
+        "height": 688,
+        "filesize": 51558,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "card-road-og16x9.jpg",
+        "url": "/media/card-road-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 51412,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "card-road-four3.jpg",
+        "url": "/media/card-road-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 65053,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "card-road-square.jpg",
+        "url": "/media/card-road-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 75233,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "cardGroup": {
+    "alt": "A row of matching copper leather luggage tags on pale stone",
+    "filename": "card-group.jpg",
+    "url": "/media/card-group.jpg",
+    "width": 1024,
+    "height": 688,
+    "filesize": 91272,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "card-group-thumbnail.jpg",
+        "url": "/media/card-group-thumbnail.jpg",
+        "width": 480,
+        "height": 323,
+        "filesize": 23472,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "card-group-card.jpg",
+        "url": "/media/card-group-card.jpg",
+        "width": 768,
+        "height": 516,
+        "filesize": 53422,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "card-group-hero.jpg",
+        "url": "/media/card-group-hero.jpg",
+        "width": 1024,
+        "height": 688,
+        "filesize": 90900,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "card-group-og16x9.jpg",
+        "url": "/media/card-group-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 96285,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "card-group-four3.jpg",
+        "url": "/media/card-group-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 114057,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "card-group-square.jpg",
+        "url": "/media/card-group-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 128566,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "ziyaratQuba": {
+    "alt": "White pointed arches and a shaded arcade in morning light",
+    "filename": "ziyarat-quba.jpg",
+    "url": "/media/ziyarat-quba.jpg",
+    "width": 1024,
+    "height": 688,
+    "filesize": 51792,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "ziyarat-quba-thumbnail.jpg",
+        "url": "/media/ziyarat-quba-thumbnail.jpg",
+        "width": 480,
+        "height": 323,
+        "filesize": 15021,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "ziyarat-quba-card.jpg",
+        "url": "/media/ziyarat-quba-card.jpg",
+        "width": 768,
+        "height": 516,
+        "filesize": 31469,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "ziyarat-quba-hero.jpg",
+        "url": "/media/ziyarat-quba-hero.jpg",
+        "width": 1024,
+        "height": 688,
+        "filesize": 51544,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "ziyarat-quba-og16x9.jpg",
+        "url": "/media/ziyarat-quba-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 49486,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "ziyarat-quba-four3.jpg",
+        "url": "/media/ziyarat-quba-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 63298,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "ziyarat-quba-square.jpg",
+        "url": "/media/ziyarat-quba-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 63042,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "ziyaratUhud": {
+    "alt": "The reddish slopes of Mount Uhud in early morning haze",
+    "filename": "ziyarat-uhud.jpg",
+    "url": "/media/ziyarat-uhud.jpg",
+    "width": 1024,
+    "height": 688,
+    "filesize": 104370,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "ziyarat-uhud-thumbnail.jpg",
+        "url": "/media/ziyarat-uhud-thumbnail.jpg",
+        "width": 480,
+        "height": 323,
+        "filesize": 24228,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "ziyarat-uhud-card.jpg",
+        "url": "/media/ziyarat-uhud-card.jpg",
+        "width": 768,
+        "height": 516,
+        "filesize": 59848,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "ziyarat-uhud-hero.jpg",
+        "url": "/media/ziyarat-uhud-hero.jpg",
+        "width": 1024,
+        "height": 688,
+        "filesize": 103937,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "ziyarat-uhud-og16x9.jpg",
+        "url": "/media/ziyarat-uhud-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 103449,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "ziyarat-uhud-four3.jpg",
+        "url": "/media/ziyarat-uhud-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 126442,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "ziyarat-uhud-square.jpg",
+        "url": "/media/ziyarat-uhud-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 139194,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "ziyaratQiblatain": {
+    "alt": "A whitewashed courtyard with geometric lattice screens at dawn",
+    "filename": "ziyarat-qiblatain.jpg",
+    "url": "/media/ziyarat-qiblatain.jpg",
+    "width": 1024,
+    "height": 688,
+    "filesize": 86623,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "ziyarat-qiblatain-thumbnail.jpg",
+        "url": "/media/ziyarat-qiblatain-thumbnail.jpg",
+        "width": 480,
+        "height": 323,
+        "filesize": 22971,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "ziyarat-qiblatain-card.jpg",
+        "url": "/media/ziyarat-qiblatain-card.jpg",
+        "width": 768,
+        "height": 516,
+        "filesize": 51968,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "ziyarat-qiblatain-hero.jpg",
+        "url": "/media/ziyarat-qiblatain-hero.jpg",
+        "width": 1024,
+        "height": 688,
+        "filesize": 86317,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "ziyarat-qiblatain-og16x9.jpg",
+        "url": "/media/ziyarat-qiblatain-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 85398,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "ziyarat-qiblatain-four3.jpg",
+        "url": "/media/ziyarat-qiblatain-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 109562,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "ziyarat-qiblatain-square.jpg",
+        "url": "/media/ziyarat-qiblatain-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 124570,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "ziyaratDates": {
+    "alt": "A wooden crate of fresh dates under palm shade",
+    "filename": "ziyarat-dates.jpg",
+    "url": "/media/ziyarat-dates.jpg",
+    "width": 1024,
+    "height": 688,
+    "filesize": 122285,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "ziyarat-dates-thumbnail.jpg",
+        "url": "/media/ziyarat-dates-thumbnail.jpg",
+        "width": 480,
+        "height": 323,
+        "filesize": 35685,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "ziyarat-dates-card.jpg",
+        "url": "/media/ziyarat-dates-card.jpg",
+        "width": 768,
+        "height": 516,
+        "filesize": 76669,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "ziyarat-dates-hero.jpg",
+        "url": "/media/ziyarat-dates-hero.jpg",
+        "width": 1024,
+        "height": 688,
+        "filesize": 121821,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "ziyarat-dates-og16x9.jpg",
+        "url": "/media/ziyarat-dates-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 121981,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "ziyarat-dates-four3.jpg",
+        "url": "/media/ziyarat-dates-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 151743,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "ziyarat-dates-square.jpg",
+        "url": "/media/ziyarat-dates-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 173125,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "ziyaratHira": {
+    "alt": "A stone footpath winding up a rocky mountain at first light",
+    "filename": "ziyarat-hira.jpg",
+    "url": "/media/ziyarat-hira.jpg",
+    "width": 1024,
+    "height": 688,
+    "filesize": 101666,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "ziyarat-hira-thumbnail.jpg",
+        "url": "/media/ziyarat-hira-thumbnail.jpg",
+        "width": 480,
+        "height": 323,
+        "filesize": 25701,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "ziyarat-hira-card.jpg",
+        "url": "/media/ziyarat-hira-card.jpg",
+        "width": 768,
+        "height": 516,
+        "filesize": 60219,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "ziyarat-hira-hero.jpg",
+        "url": "/media/ziyarat-hira-hero.jpg",
+        "width": 1024,
+        "height": 688,
+        "filesize": 101197,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "ziyarat-hira-og16x9.jpg",
+        "url": "/media/ziyarat-hira-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 102347,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "ziyarat-hira-four3.jpg",
+        "url": "/media/ziyarat-hira-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 126286,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "ziyarat-hira-square.jpg",
+        "url": "/media/ziyarat-hira-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 142456,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "ziyaratTrain": {
+    "alt": "A high-speed train at rest under a glass canopy in warm morning light",
+    "filename": "ziyarat-train.jpg",
+    "url": "/media/ziyarat-train.jpg",
+    "width": 1024,
+    "height": 688,
+    "filesize": 102389,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "ziyarat-train-thumbnail.jpg",
+        "url": "/media/ziyarat-train-thumbnail.jpg",
+        "width": 480,
+        "height": 323,
+        "filesize": 27090,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "ziyarat-train-card.jpg",
+        "url": "/media/ziyarat-train-card.jpg",
+        "width": 768,
+        "height": 516,
+        "filesize": 60218,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "ziyarat-train-hero.jpg",
+        "url": "/media/ziyarat-train-hero.jpg",
+        "width": 1024,
+        "height": 688,
+        "filesize": 101856,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "ziyarat-train-og16x9.jpg",
+        "url": "/media/ziyarat-train-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 100028,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "ziyarat-train-four3.jpg",
+        "url": "/media/ziyarat-train-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 128962,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "ziyarat-train-square.jpg",
+        "url": "/media/ziyarat-train-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 154151,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "insightIhram": {
+    "alt": "Two folded white ihram cloths on a hotel bed beside a document wallet",
+    "filename": "insight-ihram.jpg",
+    "url": "/media/insight-ihram.jpg",
+    "width": 1344,
+    "height": 752,
+    "filesize": 96164,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "insight-ihram-thumbnail.jpg",
+        "url": "/media/insight-ihram-thumbnail.jpg",
+        "width": 480,
+        "height": 269,
+        "filesize": 18120,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "insight-ihram-card.jpg",
+        "url": "/media/insight-ihram-card.jpg",
+        "width": 768,
+        "height": 430,
+        "filesize": 38443,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "insight-ihram-hero.jpg",
+        "url": "/media/insight-ihram-hero.jpg",
+        "width": 1344,
+        "height": 752,
+        "filesize": 95954,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "insight-ihram-og16x9.jpg",
+        "url": "/media/insight-ihram-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 79376,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "insight-ihram-four3.jpg",
+        "url": "/media/insight-ihram-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 97673,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "insight-ihram-square.jpg",
+        "url": "/media/insight-ihram-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 116085,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "insightChecklist": {
+    "alt": "An open notebook with a blank checklist, a pen and a passport corner on linen",
+    "filename": "insight-checklist.jpg",
+    "url": "/media/insight-checklist.jpg",
+    "width": 1344,
+    "height": 752,
+    "filesize": 145610,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "insight-checklist-thumbnail.jpg",
+        "url": "/media/insight-checklist-thumbnail.jpg",
+        "width": 480,
+        "height": 269,
+        "filesize": 17188,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "insight-checklist-card.jpg",
+        "url": "/media/insight-checklist-card.jpg",
+        "width": 768,
+        "height": 430,
+        "filesize": 39771,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "insight-checklist-hero.jpg",
+        "url": "/media/insight-checklist-hero.jpg",
+        "width": 1344,
+        "height": 752,
+        "filesize": 145246,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "insight-checklist-og16x9.jpg",
+        "url": "/media/insight-checklist-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 106835,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "insight-checklist-four3.jpg",
+        "url": "/media/insight-checklist-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 118288,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "insight-checklist-square.jpg",
+        "url": "/media/insight-checklist-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 105327,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "insightPermit": {
+    "alt": "Hands holding a phone showing a map screen, prayer beads around the wrist",
+    "filename": "insight-permit.jpg",
+    "url": "/media/insight-permit.jpg",
+    "width": 1344,
+    "height": 752,
+    "filesize": 71487,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "insight-permit-thumbnail.jpg",
+        "url": "/media/insight-permit-thumbnail.jpg",
+        "width": 480,
+        "height": 269,
+        "filesize": 15691,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "insight-permit-card.jpg",
+        "url": "/media/insight-permit-card.jpg",
+        "width": 768,
+        "height": 430,
+        "filesize": 30658,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "insight-permit-hero.jpg",
+        "url": "/media/insight-permit-hero.jpg",
+        "width": 1344,
+        "height": 752,
+        "filesize": 71269,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "insight-permit-og16x9.jpg",
+        "url": "/media/insight-permit-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 59304,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "insight-permit-four3.jpg",
+        "url": "/media/insight-permit-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 74614,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "insight-permit-square.jpg",
+        "url": "/media/insight-permit-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 86110,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "office": {
+    "alt": "A quiet, tidy travel office reception with a copper-toned counter",
+    "filename": "office.jpg",
+    "url": "/media/office.jpg",
+    "width": 1344,
+    "height": 752,
+    "filesize": 94056,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "office-thumbnail.jpg",
+        "url": "/media/office-thumbnail.jpg",
+        "width": 480,
+        "height": 269,
+        "filesize": 19967,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "office-card.jpg",
+        "url": "/media/office-card.jpg",
+        "width": 768,
+        "height": 430,
+        "filesize": 40781,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "office-hero.jpg",
+        "url": "/media/office-hero.jpg",
+        "width": 1344,
+        "height": 752,
+        "filesize": 93458,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "office-og16x9.jpg",
+        "url": "/media/office-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 77872,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "office-four3.jpg",
+        "url": "/media/office-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 84246,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "office-square.jpg",
+        "url": "/media/office-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 88165,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "nabawiPlaza": {
+    "alt": "The courtyard of Masjid an-Nabawi in Madinah",
+    "filename": "nabawi-plaza.jpg",
+    "url": "/media/nabawi-plaza.jpg",
+    "width": 1344,
+    "height": 896,
+    "filesize": 143667,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "nabawi-plaza-thumbnail.jpg",
+        "url": "/media/nabawi-plaza-thumbnail.jpg",
+        "width": 480,
+        "height": 320,
+        "filesize": 28122,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "nabawi-plaza-card.jpg",
+        "url": "/media/nabawi-plaza-card.jpg",
+        "width": 768,
+        "height": 512,
+        "filesize": 66435,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "nabawi-plaza-hero.jpg",
+        "url": "/media/nabawi-plaza-hero.jpg",
+        "width": 1344,
+        "height": 896,
+        "filesize": 162233,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "nabawi-plaza-og16x9.jpg",
+        "url": "/media/nabawi-plaza-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 131238,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "nabawi-plaza-four3.jpg",
+        "url": "/media/nabawi-plaza-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 156123,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "nabawi-plaza-square.jpg",
+        "url": "/media/nabawi-plaza-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 179339,
+        "mimeType": "image/jpeg"
+      }
+    }
+  },
+  "haramainTrain": {
+    "alt": "A Haramain high-speed train at the platform",
+    "filename": "haramain-train.jpg",
+    "url": "/media/haramain-train.jpg",
+    "width": 1024,
+    "height": 683,
+    "filesize": 135157,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "haramain-train-thumbnail.jpg",
+        "url": "/media/haramain-train-thumbnail.jpg",
+        "width": 480,
+        "height": 320,
+        "filesize": 33937,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "haramain-train-card.jpg",
+        "url": "/media/haramain-train-card.jpg",
+        "width": 768,
+        "height": 512,
+        "filesize": 70994,
+        "mimeType": "image/jpeg"
+      },
+      "hero": {
+        "filename": "haramain-train-hero.jpg",
+        "url": "/media/haramain-train-hero.jpg",
+        "width": 1024,
+        "height": 683,
+        "filesize": 117544,
+        "mimeType": "image/jpeg"
+      },
+      "og16x9": {
+        "filename": "haramain-train-og16x9.jpg",
+        "url": "/media/haramain-train-og16x9.jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 118806,
+        "mimeType": "image/jpeg"
+      },
+      "four3": {
+        "filename": "haramain-train-four3.jpg",
+        "url": "/media/haramain-train-four3.jpg",
+        "width": 1200,
+        "height": 900,
+        "filesize": 139848,
+        "mimeType": "image/jpeg"
+      },
+      "square": {
+        "filename": "haramain-train-square.jpg",
+        "url": "/media/haramain-train-square.jpg",
+        "width": 1200,
+        "height": 1200,
+        "filesize": 157071,
+        "mimeType": "image/jpeg"
+      }
+    }
+  }
+}

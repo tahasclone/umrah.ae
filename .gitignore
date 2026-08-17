@@ -2,7 +2,7 @@ node_modules
 .next
 .env
 .env*.local
-media
+/media
 *.log
 .DS_Store
 *.tsbuildinfo

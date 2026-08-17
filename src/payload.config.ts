@@ -1,6 +1,7 @@
 import path from 'path'
 import { fileURLToPath } from 'url'
 
+import { cloudStoragePlugin } from '@payloadcms/plugin-cloud-storage'
 import { postgresAdapter } from '@payloadcms/db-postgres'
 import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
 import { seoPlugin } from '@payloadcms/plugin-seo'
@@ -19,6 +20,7 @@ import { Testimonials } from './collections/testimonials'
 import { Users } from './collections/users'
 import { Footer } from './globals/footer'
 import { Header } from './globals/header'
+import { localMediaAdapter } from './lib/local-media-adapter'
 import { SiteSettings } from './globals/site-settings'
 
 const filename = fileURLToPath(import.meta.url)
@@ -38,7 +40,9 @@ const plugins: Plugin[] = [
   }),
 ]
 
-// Media is stored on local disk by default; set S3_BUCKET (+ creds) to swap to S3.
+// Media is served from public/media (committed to the repo, works on serverless hosts
+// with no writable filesystem) by default. Set S3_BUCKET (+ creds) to swap to real S3/R2 -
+// worth doing once editors need to upload new images from a deployed admin panel.
 if (process.env.S3_BUCKET) {
   plugins.push(
     s3Storage({
@@ -51,6 +55,17 @@ if (process.env.S3_BUCKET) {
           accessKeyId: process.env.S3_ACCESS_KEY_ID || '',
           secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || '',
         },
+      },
+    }),
+  )
+} else {
+  plugins.push(
+    cloudStoragePlugin({
+      collections: {
+        // disablePayloadAccessControl: without it, the plugin's afterRead hook only calls
+        // generateURL when access control is disabled, and otherwise leaves Payload's
+        // default /api/media/file/:filename URL in place.
+        media: { adapter: localMediaAdapter, disablePayloadAccessControl: true },
       },
     }),
   )

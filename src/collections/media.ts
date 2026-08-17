@@ -21,8 +21,11 @@ export const Media: CollectionConfig = {
     },
   ],
   upload: {
-    // <project root>/media — mounted as a volume in docker-compose
+    // <project root>/media — mounted as a volume in docker-compose (self-hosted admin uploads)
     staticDir: path.resolve(dirname, '../../media'),
+    // The seed script creates docs that point at files already committed under public/media
+    // (see src/seed/media.ts) without uploading a file through the create call.
+    filesRequiredOnCreate: false,
     imageSizes: [
       { name: 'thumbnail', width: 480 },
       { name: 'card', width: 768 },

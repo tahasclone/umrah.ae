@@ -36,6 +36,9 @@ const nextConfig: NextConfig = {
       {
         pathname: '/brand/**',
       },
+      {
+        pathname: '/media/**',
+      },
     ],
   },
   webpack: (webpackConfig) => {
