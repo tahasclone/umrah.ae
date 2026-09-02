@@ -64,7 +64,7 @@ Marked `TODO` in Site Settings and hidden from the public site until filled:
 
 - Founder name, job title, photo, short and long bio
 - DET trade licence number
-- Real WhatsApp mobile number (`Site Settings → WhatsApp`, or `NEXT_PUBLIC_WHATSAPP_NUMBER`)
+- Real WhatsApp mobile number (`Site Settings → WhatsApp`, or `NEXT_WHATSAPP_NUMBER`)
 - Hotel and airline partner names (Site Settings and each package)
 - Office hours
 - GA4 measurement id, SMTP credentials, `NEXT_PUBLIC_SITE_URL`

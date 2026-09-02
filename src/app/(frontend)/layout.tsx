@@ -67,7 +67,7 @@ export default async function FrontendLayout(props: { children: React.ReactNode 
     payload.findGlobal({ slug: 'siteSettings' }),
   ])
 
-  const whatsappNumber = normaliseNumber(settings.whatsapp?.number) || normaliseNumber(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER)
+  const whatsappNumber = normaliseNumber(settings.whatsapp?.number) || normaliseNumber(process.env.NEXT_WHATSAPP_NUMBER)
   const defaultPrefill = settings.whatsapp?.defaultPrefill || 'Hello, I would like to enquire about Umrah from the UAE.'
   const ga4Id = settings.ga4Id || process.env.NEXT_PUBLIC_GA4_ID
 

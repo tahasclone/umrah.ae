@@ -4,7 +4,7 @@ export function normaliseNumber(value?: string | null): string {
 }
 
 export function buildWhatsAppLink({ number, text }: { number?: string | null; text?: string | null }): string {
-  const digits = normaliseNumber(number) || normaliseNumber(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER)
+  const digits = normaliseNumber(number) || normaliseNumber(process.env.NEXT_WHATSAPP_NUMBER)
   const base = `https://wa.me/${digits}`
   const trimmed = (text || '').trim()
   return trimmed ? `${base}?text=${encodeURIComponent(trimmed)}` : base
