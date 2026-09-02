@@ -48,9 +48,19 @@ export function DepartureList({ pkg, fallbackPrefill }: { pkg: Package; fallback
             <div className="min-w-0">
               <p className="t-small font-medium text-ink">{format(d.date)}</p>
               {d.label && <p className="t-small text-body">{d.label}</p>}
-              <p className="t-small mt-1 flex flex-wrap items-center gap-x-2 text-muted">
-                <span>{STATUS_LABEL[d.status || 'open']}</span>
-                {d.urgencyNote && !closed && <span className="text-copper">{d.urgencyNote}</span>}
+              <p className="mt-1.5 flex flex-wrap items-center gap-1.5">
+                {d.status === 'filling' && !closed ? (
+                  <span className="inline-flex items-center rounded-pill bg-copper px-2.5 py-0.5 text-xs font-medium text-white">
+                    {STATUS_LABEL.filling}
+                  </span>
+                ) : (
+                  <span className="t-small text-muted">{STATUS_LABEL[d.status || 'open']}</span>
+                )}
+                {d.urgencyNote && !closed && d.urgencyNote !== STATUS_LABEL[d.status || 'open'] && (
+                  <span className="inline-flex items-center rounded-pill border border-copper/40 bg-copper-tint px-2.5 py-0.5 text-xs font-medium text-copper-deep">
+                    {d.urgencyNote}
+                  </span>
+                )}
               </p>
             </div>
           </li>

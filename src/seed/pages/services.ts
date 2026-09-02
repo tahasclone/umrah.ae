@@ -35,7 +35,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           steps: [
             { icon: 'FileText', title: 'Send us your documents on WhatsApp', text: 'Clear photos are fine. We check them the same day and tell you if anything is missing.' },
             { icon: 'CalendarCheck', title: 'We confirm your travel window', text: 'Because the visa carries a 30-day entry window, we apply roughly three weeks before your departure, not earlier.' },
-            { icon: 'ShieldCheck', title: 'We submit and track the application', text: 'You get a WhatsApp message when it is submitted, when it is approved, and if the Saudi side asks a question.' },
+            { icon: 'ShieldCheck', title: 'We submit and track the application', text: 'We submit the application through our licensed Saudi operator and track it to approval. You get a WhatsApp message when it is submitted, when it is approved, and if the Saudi side asks a question.' },
             { icon: 'CheckCircle', title: 'Your visa arrives on WhatsApp', text: 'Usually within 3 to 5 working days. Print it or keep it on your phone. Either is accepted.' },
           ],
           documentsTitle: 'What we need from you',
@@ -170,7 +170,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
             { name: 'Mount Uhud and the martyrs’ cemetery', city: 'Madinah', significance: 'Site of the Battle of Uhud, where the Prophet ﷺ was wounded and seventy companions were martyred, including his uncle Hamza. A quiet, moving place.', image: media.ziyaratUhud },
             { name: 'Masjid Qiblatain', city: 'Madinah', significance: 'The mosque of the two qiblas, where the direction of prayer was changed from Jerusalem to Makkah mid-prayer.', image: media.ziyaratQiblatain },
             { name: 'The date farms', city: 'Madinah', significance: 'Madinah’s famous ajwa dates come from farms on the city’s edge. A short, pleasant stop and the right place to buy them.', image: media.ziyaratDates },
-            { name: 'The Rawdah, Masjid an-Nabawi', city: 'Madinah', significance: 'The area between the Prophet’s ﷺ house and his pulpit, described as a garden of Paradise. Visits require a free digital permit booked in advance through the Nusuk app.', image: media.nabawiPlaza, note: 'Book the permit before you leave the UAE. We will help you on WhatsApp.' },
+            { name: 'The Rawdah, Masjid an-Nabawi', city: 'Madinah', significance: 'The area between the Prophet’s ﷺ house and his pulpit, described as a garden of Paradise. Visits require a free digital permit booked in advance through the Saudi Ministry’s official app, by each pilgrim in their own account.', image: media.nabawiPlaza, note: 'Book the permit before you leave the UAE. If you have questions about the process, ask us on WhatsApp.' },
           ],
         },
         {
@@ -209,49 +209,62 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
   await payload.create({
     collection: 'pages',
     data: {
-      title: 'School Umrah Programmes',
+      title: 'School and Madrasah Umrah',
       slug: 'services/school-umrah',
       pageKey: 'services-school-umrah',
       breadcrumbLabel: 'School Umrah',
       whatsappPrefill: PREFILL.school,
       meta: {
-        title: 'School and Group Umrah Programmes from the UAE | umrah.ae',
+        title: 'School and Madrasah Umrah from the UAE | umrah.ae',
         description:
-          'Supervised Umrah programmes for schools, colleges and groups: a five-day educational itinerary, licensed guides, male and female supervisors, first aid, and a safeguarding plan shared before deposit.',
+          'Structured Umrah programmes for schools and madrasahs from the UAE: a guided educational itinerary, agreed supervision ratios, coordinated paperwork, and one point of contact for the school.',
       },
       layout: [
         {
           blockType: 'hero',
           variant: 'page',
-          headline: 'Umrah for schools and groups',
-          sub: 'A supervised programme that combines the pilgrimage with learning, planned with the school from the first call.',
+          headline: 'School and madrasah Umrah from the UAE',
+          sub: 'The spiritual journey combined with guided educational visits to the historic sites of Makkah and Madinah.',
           image: media.heroSchool,
+          whatsappCta: wa('Enquire about your school group'),
+        },
+        {
+          blockType: 'splitFeature',
+          heading: 'Planned around the institution',
+          body: richTextRoot([
+            paragraph(
+              'We arrange structured Umrah programmes for schools and madrasahs travelling from the UAE, combining the spiritual journey with guided educational visits to historically significant Islamic sites in Makkah and Madinah.',
+            ),
+            paragraph(
+              'Every school Umrah is planned around the institution’s specific requirements: age-appropriate guiding, supervision ratios agreed in advance, curriculum-linked site visits, and a single point of contact for the school administration from enquiry to return. Paperwork, from consent forms and medical declarations to visa processing, is coordinated through us, not left to individual parents.',
+            ),
+          ]),
+          image: media.heroSchool,
+          imageSide: 'right',
+          tone: 'light',
           whatsappCta: wa('Talk to us about a school trip'),
         },
         {
-          blockType: 'packageDetail',
-          package: pkgs.group,
-          showTiers: false,
-          showDurations: false,
-          showInclusions: false,
-          showPartners: false,
-          showDepartures: false,
-        },
-        {
           blockType: 'stepsHowTo',
-          title: 'A five-day educational itinerary',
-          intro: 'The shape most schools choose. Every day pairs a place with a lesson, and every evening has time to reflect.',
+          title: 'Sample itinerary: 5 nights, 6 days',
+          intro: '3 nights in Makkah and 2 in Madinah. All Ziyarat sessions are led by a licensed guide with an educational focus, structured around the school’s curriculum requirements where specified.',
           steps: [
-            { icon: 'MapPin', title: 'Day 1: Arrival in Makkah, orientation and Umrah', text: 'Ihram, Tawaf, Sa’i and the etiquette of the Haram, explained before and walked through together.' },
-            { icon: 'Compass', title: 'Day 2: Jabal al-Nour and a Seerah workshop', text: 'The mountain of the first revelation, followed by a workshop on what it meant for the Prophet ﷺ and for the first Muslims.' },
-            { icon: 'Bus', title: 'Day 3: To Madinah, Masjid Quba and Masjid Qiblatain', text: 'The first mosque in Islam and the mosque where the qibla changed, with the stories behind each.' },
-            { icon: 'ShieldCheck', title: 'Day 4: Uhud and the Trench', text: 'Two battlefields and what they teach about courage, unity and leadership.' },
-            { icon: 'Heart', title: 'Day 5: Reflection and departure', text: 'A closing session where students share what stayed with them, then home.' },
+            { icon: 'Airplane', title: 'Day 1: Depart the UAE', text: 'Fly to Jeddah or Madinah depending on itinerary direction. Transfer to the hotel, orientation and check-in.' },
+            { icon: 'Mosque', title: 'Day 2: Umrah in Makkah', text: 'The group performs Umrah together with the guide. Rest and reflection in the afternoon.' },
+            { icon: 'Compass', title: 'Day 3: Makkah Ziyarat', text: 'Guided educational visit: Jabal al-Noor (Cave of Hira), Jabal Thawr, Mina, Arafat and Muzdalifah, each explained in the context of Islamic history and the life of the Prophet ﷺ.' },
+            { icon: 'Bus', title: 'Day 4: Transfer to Madinah', text: 'Afternoon Ziyarat: Masjid Quba, Masjid Qiblatain and Mount Uhud. Maghrib at Masjid an-Nabawi.' },
+            { icon: 'Heart', title: 'Day 5: Madinah', text: 'Morning at Masjid an-Nabawi. Time for personal reflection and optional additional visits.' },
+            { icon: 'CheckCircle', title: 'Day 6: Return to the UAE', text: 'Return flight home. Rawdah permits must be arranged individually by each student through the Saudi Ministry’s official app before travel; we advise schools to include this in the pre-departure checklist.' },
           ],
-          documentsTitle: 'What we ask the school for',
-          documents: items('Student list with passport and residence visa copies', 'Parental consent forms (we provide the template)', 'Medical and dietary declarations', 'Named staff supervisors and emergency contacts'),
+          documentsTitle: 'Forms we coordinate with the school',
+          documents: items(
+            'General registration form for all participating students',
+            'Confidential medical and allergy declaration, handled separately, stored securely and never shared in plain email',
+            'Parental consent forms (we provide the template)',
+            'Named staff supervisors and emergency contacts',
+          ),
           emitHowToSchema: false,
-          whatsappCta: wa('Request the school pack'),
+          whatsappCta: wa('Enquire about your school group'),
         },
         {
           blockType: 'featureList',
@@ -271,6 +284,88 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           heading: 'Planning a trip for next term?',
           text: 'Send us your term dates and group size. We will come back with a plan and a per-student quote.',
           whatsappCta: wa('Chat on WhatsApp'),
+          dark: true,
+        },
+      ],
+    },
+  })
+
+  await payload.create({
+    collection: 'pages',
+    data: {
+      title: 'Group Umrah Programmes',
+      slug: 'services/group-programmes',
+      pageKey: 'services-group-programmes',
+      breadcrumbLabel: 'Group Programmes',
+      whatsappPrefill: PREFILL.group,
+      meta: {
+        title: 'Group Umrah Programmes: Corporate Incentive and People of Determination | umrah.ae',
+        description:
+          'Tailored Umrah programmes for corporate groups and for associations supporting People of Determination: a shared 5-day sample package, bulk visa processing, accessible logistics, one point of contact.',
+      },
+      layout: [
+        {
+          blockType: 'hero',
+          variant: 'page',
+          headline: 'Group Umrah programmes',
+          sub: 'For corporate incentive groups and for associations supporting People of Determination. Planned around your group, handled from one point of contact.',
+          image: media.cardGroup,
+          whatsappCta: wa('Tell us about your group'),
+        },
+        {
+          blockType: 'packageDetail',
+          package: pkgs.group,
+          showTiers: false,
+          showDurations: true,
+          showInclusions: false,
+          showPartners: false,
+          showDepartures: false,
+        },
+        {
+          blockType: 'splitFeature',
+          heading: 'Corporate incentive Umrah',
+          body: richTextRoot([
+            paragraph(
+              'More UAE companies are offering Umrah as a reward for long service, high performance, or as part of a staff welfare programme. For Muslim employees it is a gift that carries lasting personal meaning, one that consistently produces stronger loyalty and morale than equivalent cash or voucher programmes. It is also a visible expression of cultural inclusion for employers with a diverse, predominantly Muslim workforce.',
+            ),
+            paragraph(
+              'We work directly with HR or the designated company coordinator, not with individual employees. Visa processing is handled in bulk. A single group departure is arranged. One invoice, one contact, one WhatsApp thread from booking to return.',
+            ),
+          ]),
+          image: media.office,
+          imageSide: 'right',
+          tone: 'light',
+          whatsappCta: wa('Discuss a corporate programme', PREFILL.corporate),
+        },
+        {
+          blockType: 'splitFeature',
+          heading: 'People of Determination, welfare associations and autism societies',
+          body: richTextRoot([
+            paragraph(
+              'Performing Umrah should be possible for every Muslim who wishes to make the journey. We work with associations, welfare organisations and support groups to arrange Umrah trips where every logistical detail, from mobility support and medical coordination to pacing and accommodation access, is planned in advance around the specific needs of each participant.',
+            ),
+            paragraph('We do not offer a fixed accessible package. We ask about your group’s specific requirements and build the itinerary around them. That means:'),
+            bulletList([
+              'Slower pacing with more rest built in',
+              'Wheelchair-accessible transport throughout',
+              'Ground-floor and accessible hotel rooms confirmed before departure',
+              'Medical coordination with licensed local providers, including dialysis appointment arrangement',
+              'Clear WhatsApp updates to families at home throughout the journey',
+            ]),
+          ]),
+          image: media.heroAssistance,
+          imageSide: 'left',
+          tone: 'sunken',
+          whatsappCta: wa('Tell us about your group', PREFILL.groupOrg),
+          cta: link('Special assistance in detail', '/services/special-assistance'),
+        },
+        { blockType: 'faqList', title: 'Questions from coordinators', mode: 'auto', showLinkToAll: true },
+        {
+          blockType: 'ctaBand',
+          heading: 'Every group is different. Tell us about yours.',
+          text: 'Group size, dates and any specific needs. We will come back with a plan and a group quote on WhatsApp.',
+          whatsappCta: wa('Chat on WhatsApp'),
+          secondaryCta: link('School and madrasah Umrah', '/services/school-umrah'),
           dark: true,
         },
       ],
@@ -329,12 +424,12 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           heading: 'Tell us what would make the journey easier.',
           text: 'We will say clearly what we can arrange, what it costs, and what we cannot do.',
           whatsappCta: wa('Chat on WhatsApp'),
-          secondaryCta: link('Family packages', '/packages/family'),
+          secondaryCta: link('Group programmes', '/services/group-programmes'),
           dark: true,
         },
       ],
     },
   })
 
-  payload.logger.info('Seeded 5 service pages')
+  payload.logger.info('Seeded 6 service pages')
 }

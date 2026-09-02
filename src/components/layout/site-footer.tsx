@@ -38,8 +38,8 @@ export function SiteFooter({ footer, settings }: SiteFooterProps) {
   return (
     <footer className="pattern-girih bg-aubergine text-on-dark-muted">
       <div className="container-site pt-16 pb-8">
-        <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
-          <div>
+        <div className="grid grid-cols-2 gap-x-8 gap-y-10 md:gap-y-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+          <div className="col-span-2 lg:col-span-1">
             <BrandMark />
             {footer.blurb && <p className="t-small mt-5 max-w-xs leading-6">{footer.blurb}</p>}
             <WhatsAppLink location="footer" className="btn-whatsapp mt-6">

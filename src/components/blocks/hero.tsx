@@ -24,32 +24,38 @@ export function Hero({ block, ctx, crumbs = [] }: HeroProps) {
 
   if (isHome) {
     return (
-      <section className="bg-surface">
-        <div className="container-site grid grid-cols-1 items-center gap-10 py-10 md:grid-cols-[1.1fr_1fr] md:gap-14 md:py-16 lg:min-h-[calc(100dvh-72px)] lg:max-h-[760px]">
-          {imageUrl && (
-            <div className="relative order-first aspect-[4/5] overflow-hidden rounded-lg sm:aspect-[3/2] md:order-last md:aspect-[4/5] md:max-h-[600px]">
-              <Image
-                src={imageUrl}
-                alt={mediaAlt(block.image, '')}
-                fill
-                priority
-                sizes="(min-width: 768px) 48vw, 100vw"
-                className="object-cover"
-              />
-            </div>
-          )}
+      <section className="relative flex min-h-[80svh] items-end overflow-hidden bg-aubergine-deep md:min-h-[calc(100svh-72px)]">
+        {imageUrl && (
+          <Image
+            src={imageUrl}
+            alt={mediaAlt(block.image, '')}
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+          />
+        )}
+        {/* Lower-third scrim so the headline reads against any image */}
+        <div
+          aria-hidden
+          className="absolute inset-0 bg-[linear-gradient(to_top,rgb(26_15_46/0.88)_0%,rgb(26_15_46/0.62)_28%,rgb(26_15_46/0.18)_55%,transparent_75%)]"
+        />
+        <div className="container-site relative w-full pt-32 pb-12 md:pb-16">
           <div className="max-w-2xl">
-            <h1 className="t-display text-balance">{block.headline}</h1>
-            {block.sub && <p className="t-body mt-5 max-w-lg text-body">{block.sub}</p>}
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <h1 className="t-display text-balance text-on-dark">{block.headline}</h1>
+            {block.sub && <p className="t-body mt-5 max-w-lg text-on-dark-muted">{block.sub}</p>}
+            <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-6">
+              <WhatsAppLink location="hero" text={prefill} className="btn-whatsapp min-h-14 px-8 text-base shadow-2" iconSize={22}>
+                {block.whatsappCta?.label || 'Chat on WhatsApp'}
+              </WhatsAppLink>
               {primary && (
-                <Link href={primary.href!} className="btn-primary">
+                <Link
+                  href={primary.href!}
+                  className="inline-flex min-h-11 items-center text-[15px] font-medium text-on-dark underline decoration-copper decoration-2 underline-offset-8 transition-colors hover:text-copper"
+                >
                   {primary.label}
                 </Link>
               )}
-              <WhatsAppLink location="hero" text={prefill}>
-                {block.whatsappCta?.label || 'Chat on WhatsApp'}
-              </WhatsAppLink>
             </div>
           </div>
         </div>

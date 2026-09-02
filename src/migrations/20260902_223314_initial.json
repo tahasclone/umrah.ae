@@ -8518,6 +8518,7 @@
         "services-saudi-visa",
         "services-ziyarat",
         "services-school-umrah",
+        "services-group-programmes",
         "services-special-assistance",
         "about",
         "faqs",
@@ -8673,6 +8674,7 @@
         "services-saudi-visa",
         "services-ziyarat",
         "services-school-umrah",
+        "services-group-programmes",
         "services-special-assistance",
         "about",
         "faqs",
@@ -8761,6 +8763,7 @@
         "services-saudi-visa",
         "services-ziyarat",
         "services-school-umrah",
+        "services-group-programmes",
         "services-special-assistance",
         "about",
         "faqs",
@@ -8864,6 +8867,6 @@
     "tables": {},
     "columns": {}
   },
-  "id": "fb88f9a6-82b1-4112-8b4c-d5b3b74d4c86",
+  "id": "339f9233-0f0d-4f6c-b78c-cf9ddd6ccdda",
   "prevId": "00000000-0000-0000-0000-000000000000"
 }

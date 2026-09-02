@@ -1,20 +1,22 @@
 @import 'tailwindcss';
 @import '../../styles/tokens.css';
 
-/* ---------- base ---------- */
-html {
-  scroll-behavior: smooth;
-}
+/* ---------- base (layered so utility classes can override, e.g. light text on the dark hero) ---------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
 
-body {
-  @apply bg-surface font-sans text-body antialiased;
-}
+  body {
+    @apply bg-surface font-sans text-body antialiased;
+  }
 
-h1,
-h2,
-h3,
-h4 {
-  @apply font-display text-ink;
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-ink;
+  }
 }
 
 :focus-visible {

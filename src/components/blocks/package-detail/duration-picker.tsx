@@ -26,7 +26,7 @@ export function DurationPicker({ pkg, fallbackPrefill }: DurationPickerProps) {
 
   return (
     <div>
-      <div role="tablist" aria-label="Number of nights" className="flex flex-wrap gap-2">
+      <div role="tablist" aria-label="Number of nights" className={durations.length > 1 ? 'flex flex-wrap gap-2' : 'hidden'}>
         {durations.map((d, i) => {
           const selected = i === index
           return (

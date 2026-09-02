@@ -96,7 +96,9 @@ export default async function PostPage({ params }: PostPageProps) {
             <Breadcrumbs crumbs={crumbs.slice(0, 2)} className="mb-6" />
             <h1 className="t-h1">{post.title}</h1>
             <p className="t-small mt-4 flex flex-wrap items-center gap-x-3 text-muted">
-              {showFounder && <span className="text-ink">{founder?.name}</span>}
+              <Link href="/about" className="text-ink transition-colors hover:text-copper">
+                {showFounder ? founder?.name : 'The umrah.ae team'}
+              </Link>
               {published && <span>{published}</span>}
               {post.readingMinutes ? <span>{post.readingMinutes} min read</span> : null}
             </p>

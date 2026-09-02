@@ -12,6 +12,7 @@ export const PAGE_KEYS = [
   { label: 'Services: Saudi Tourist Visa', value: 'services-saudi-visa' },
   { label: 'Services: Ziyarat', value: 'services-ziyarat' },
   { label: 'Services: School Umrah', value: 'services-school-umrah' },
+  { label: 'Services: Group Programmes', value: 'services-group-programmes' },
   { label: 'Services: Special Assistance', value: 'services-special-assistance' },
   { label: 'About', value: 'about' },
   { label: 'FAQs', value: 'faqs' },

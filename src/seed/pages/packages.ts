@@ -14,7 +14,7 @@ export async function seedPackagePages(payload: Payload, media: MediaMap, pkgs: 
       breadcrumbLabel: 'By Air',
       whatsappPrefill: PREFILL.air,
       meta: {
-        title: 'Umrah by Air from Dubai and Abu Dhabi | umrah.ae',
+        title: 'Umrah by Air from Dubai, Sharjah and Abu Dhabi | umrah.ae',
         description:
           'Complete Umrah packages by air from the UAE: flights, visa, hotels near the Haram, transfers and Ziyarat. Three tiers, 5 to 14 nights, quotes on WhatsApp.',
       },
@@ -59,28 +59,27 @@ export async function seedPackagePages(payload: Payload, media: MediaMap, pkgs: 
       breadcrumbLabel: 'By Road',
       whatsappPrefill: PREFILL.road,
       meta: {
-        title: 'Umrah by Road from Dubai by Coach | umrah.ae',
+        title: 'Umrah by Road from Dubai | umrah.ae',
         description:
-          'Umrah by coach from Dubai: modern coaches, rest stops, meals, visa and border formalities handled, hotels in Makkah and Madinah. Three tiers, quotes on WhatsApp.',
+          'Umrah by air-conditioned coach from Dubai in 12 to 14 hours: one simple 8-night package with 6 nights in Makkah and 2 in Madinah, visa, hotels, Ziyarat and a licensed guide included.',
       },
       layout: [
         {
           blockType: 'hero',
           variant: 'page',
-          headline: 'Umrah by Road',
-          sub: 'The most affordable way to go, on a modern coach with a guide on board.',
+          headline: 'Umrah by Road from Dubai',
+          sub: 'One simple package by air-conditioned coach, with a licensed guide for the full journey.',
           image: media.heroByRoad,
           whatsappCta: wa('Get a quote on WhatsApp'),
         },
         {
           blockType: 'packageDetail',
           package: pkgs.road,
-          showTiers: true,
+          showTiers: false,
           showDurations: true,
           showInclusions: true,
           showPartners: true,
           showDepartures: true,
-          tierCtaLabel: 'Get a tailored quote on WhatsApp',
         },
         { blockType: 'faqList', title: 'Questions about the road', mode: 'auto', showLinkToAll: true },
         {

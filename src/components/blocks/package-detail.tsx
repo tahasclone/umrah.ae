@@ -43,10 +43,14 @@ export function PackageDetail({ block, ctx }: { block: PackageDetailBlock; ctx: 
 
       {block.showDurations !== false && (pkg.durations?.length ?? 0) > 0 && (
         <Section id="duration">
-          <SectionHeading
-            title="How long are you staying?"
-            intro="Pick the number of nights you have. The itinerary below reshapes to match, so you can see how each length actually feels day by day."
-          />
+          {(pkg.durations?.length ?? 0) > 1 ? (
+            <SectionHeading
+              title="How long are you staying?"
+              intro="Pick the number of nights you have. The itinerary below reshapes to match, so you can see how each length actually feels day by day."
+            />
+          ) : (
+            <SectionHeading title="The journey, day by day" intro="One package, one rhythm. This is how the days fall." />
+          )}
           <div className="mt-8">
             <DurationPicker pkg={pkg} fallbackPrefill={fallbackPrefill} />
           </div>

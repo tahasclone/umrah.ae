@@ -8,7 +8,7 @@ export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
   CREATE TYPE "public"."enum_pages_blocks_traveller_selector_options_mode" AS ENUM('link', 'prefill');
   CREATE TYPE "public"."enum_pages_blocks_trust_strip_claims_icon" AS ENUM('Airplane', 'Bus', 'Users', 'UsersThree', 'User', 'UserFocus', 'Student', 'Buildings', 'ShieldCheck', 'Clock', 'WhatsappLogo', 'IdentificationCard', 'Wheelchair', 'FirstAid', 'Car', 'HandHeart', 'Passport', 'MapPin', 'CalendarCheck', 'Certificate', 'ChatCircleText', 'Bed', 'Bank', 'Train', 'Compass', 'Heart', 'Phone', 'Envelope', 'CheckCircle', 'Info', 'Sparkle', 'Suitcase', 'FileText', 'Timer', 'Baby', 'Mosque');
   CREATE TYPE "public"."enum_pages_blocks_faq_list_mode" AS ENUM('auto', 'manual', 'all');
-  CREATE TYPE "public"."enum_pages_blocks_faq_list_page_key" AS ENUM('home', 'packages-by-air', 'packages-by-road', 'packages-family', 'packages-ladies-group', 'services-umrah-visa', 'services-saudi-visa', 'services-ziyarat', 'services-school-umrah', 'services-special-assistance', 'about', 'faqs', 'contact', 'legal');
+  CREATE TYPE "public"."enum_pages_blocks_faq_list_page_key" AS ENUM('home', 'packages-by-air', 'packages-by-road', 'packages-family', 'packages-ladies-group', 'services-umrah-visa', 'services-saudi-visa', 'services-ziyarat', 'services-school-umrah', 'services-group-programmes', 'services-special-assistance', 'about', 'faqs', 'contact', 'legal');
   CREATE TYPE "public"."enum_pages_blocks_insights_teaser_category" AS ENUM('guides', 'visa', 'planning', 'spiritual');
   CREATE TYPE "public"."enum_pages_blocks_steps_how_to_steps_icon" AS ENUM('Airplane', 'Bus', 'Users', 'UsersThree', 'User', 'UserFocus', 'Student', 'Buildings', 'ShieldCheck', 'Clock', 'WhatsappLogo', 'IdentificationCard', 'Wheelchair', 'FirstAid', 'Car', 'HandHeart', 'Passport', 'MapPin', 'CalendarCheck', 'Certificate', 'ChatCircleText', 'Bed', 'Bank', 'Train', 'Compass', 'Heart', 'Phone', 'Envelope', 'CheckCircle', 'Info', 'Sparkle', 'Suitcase', 'FileText', 'Timer', 'Baby', 'Mosque');
   CREATE TYPE "public"."enum_pages_blocks_site_list_sites_city" AS ENUM('Makkah', 'Madinah');
@@ -17,7 +17,7 @@ export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
   CREATE TYPE "public"."enum_pages_blocks_feature_list_items_icon" AS ENUM('Airplane', 'Bus', 'Users', 'UsersThree', 'User', 'UserFocus', 'Student', 'Buildings', 'ShieldCheck', 'Clock', 'WhatsappLogo', 'IdentificationCard', 'Wheelchair', 'FirstAid', 'Car', 'HandHeart', 'Passport', 'MapPin', 'CalendarCheck', 'Certificate', 'ChatCircleText', 'Bed', 'Bank', 'Train', 'Compass', 'Heart', 'Phone', 'Envelope', 'CheckCircle', 'Info', 'Sparkle', 'Suitcase', 'FileText', 'Timer', 'Baby', 'Mosque');
   CREATE TYPE "public"."enum_pages_blocks_feature_list_layout" AS ENUM('list', 'twoCol');
   CREATE TYPE "public"."enum_pages_blocks_rich_text_width" AS ENUM('prose', 'wide');
-  CREATE TYPE "public"."enum_pages_page_key" AS ENUM('home', 'packages-by-air', 'packages-by-road', 'packages-family', 'packages-ladies-group', 'services-umrah-visa', 'services-saudi-visa', 'services-ziyarat', 'services-school-umrah', 'services-special-assistance', 'about', 'faqs', 'contact', 'legal');
+  CREATE TYPE "public"."enum_pages_page_key" AS ENUM('home', 'packages-by-air', 'packages-by-road', 'packages-family', 'packages-ladies-group', 'services-umrah-visa', 'services-saudi-visa', 'services-ziyarat', 'services-school-umrah', 'services-group-programmes', 'services-special-assistance', 'about', 'faqs', 'contact', 'legal');
   CREATE TYPE "public"."enum_packages_variants_traveller" AS ENUM('solo', 'family', 'ladies', 'school', 'corporate');
   CREATE TYPE "public"."enum_packages_tiers_name" AS ENUM('Economy', 'Standard', 'Premium');
   CREATE TYPE "public"."enum_packages_durations_itinerary_city" AS ENUM('Makkah', 'Madinah', 'Transit', 'Jeddah');
@@ -25,7 +25,7 @@ export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
   CREATE TYPE "public"."enum_packages_departures_status" AS ENUM('open', 'filling', 'closed');
   CREATE TYPE "public"."enum_packages_kind" AS ENUM('air', 'road', 'family', 'ladies', 'group');
   CREATE TYPE "public"."enum_posts_category" AS ENUM('guides', 'visa', 'planning', 'spiritual');
-  CREATE TYPE "public"."enum_faqs_page_keys" AS ENUM('home', 'packages-by-air', 'packages-by-road', 'packages-family', 'packages-ladies-group', 'services-umrah-visa', 'services-saudi-visa', 'services-ziyarat', 'services-school-umrah', 'services-special-assistance', 'about', 'faqs', 'contact', 'legal');
+  CREATE TYPE "public"."enum_faqs_page_keys" AS ENUM('home', 'packages-by-air', 'packages-by-road', 'packages-family', 'packages-ladies-group', 'services-umrah-visa', 'services-saudi-visa', 'services-ziyarat', 'services-school-umrah', 'services-group-programmes', 'services-special-assistance', 'about', 'faqs', 'contact', 'legal');
   CREATE TYPE "public"."enum_testimonials_trip_kind" AS ENUM('air', 'road', 'family', 'ladies', 'school', 'other');
   CREATE TYPE "public"."enum_testimonials_source" AS ENUM('google', 'whatsapp', 'email', 'inperson');
   CREATE TYPE "public"."enum_form_submissions_type" AS ENUM('contact', 'quote');

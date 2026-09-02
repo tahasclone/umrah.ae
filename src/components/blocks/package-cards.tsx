@@ -18,7 +18,7 @@ const PAGE_FOR_KIND: Record<string, string> = {
   road: '/packages/by-road',
   family: '/packages/family',
   ladies: '/packages/ladies-group',
-  group: '/services/school-umrah',
+  group: '/services/group-programmes',
 }
 
 export function PackageCards({ block, ctx }: { block: PackageCardsBlock; ctx: BlockContext }) {

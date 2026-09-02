@@ -96,13 +96,13 @@ export async function seedPosts(payload: Payload, media: MediaMap) {
       whatsappPrefill: 'Hello, I am working through your Umrah checklist and would like a quote.',
       body: richTextRoot([
         paragraph(
-          'The short version: three weeks before you travel, have your visa in progress, your hotel and transport confirmed in writing, and your Rawdah permit booked if you are visiting Madinah. One week before, pack ihram, medication and copies of documents. The night before, charge your phone, load the Nusuk app, and sleep. The full checklist follows.',
+          'The short version: three weeks before you travel, have your visa in progress, your hotel and transport confirmed in writing, and your Rawdah permit booked if you are visiting Madinah. One week before, pack ihram, medication and copies of documents. The night before, charge your phone, check your Rawdah permit is saved on it, and sleep. The full checklist follows.',
         ),
         heading('Three weeks before'),
         bulletList([
           'Send passport, residence visa and Emirates ID copies for the visa application',
           'Confirm your dates, hotel names and distances from the Haram in writing',
-          'Book your Rawdah visit permit through the Nusuk app if you are going to Madinah',
+          'Book your Rawdah visit permit through the Saudi Ministry’s official app if you are going to Madinah',
           'Check vaccinations required for your nationality',
           'Arrange travel insurance, or ask us to',
         ]),
@@ -142,12 +142,12 @@ export async function seedPosts(payload: Payload, media: MediaMap) {
       slug: 'rawdah-visit-permit-guide-uae',
       category: 'guides' as const,
       excerpt:
-        'Visiting the Rawdah at Masjid an-Nabawi now needs a free digital permit booked in advance through the Nusuk app. Here is how to do it from the UAE.',
+        'Visiting the Rawdah at Masjid an-Nabawi now needs a free digital permit booked in advance through the Saudi Ministry’s official permit app. Here is how to do it yourself from the UAE.',
       image: media.insightPermit,
-      whatsappPrefill: 'Hello, I need help booking my Rawdah permit through Nusuk.',
+      whatsappPrefill: 'Hello, I have a question about the Rawdah visit permit for my Madinah stay.',
       body: richTextRoot([
         paragraph(
-          'To visit the Rawdah in Madinah you need a free digital permit, booked in advance through the official Nusuk app, for a specific date and time slot. Slots open a few days ahead and are limited, so book as soon as your Madinah dates are fixed. It takes about ten minutes on your phone. Nothing else is required, and no one can book it for you without your details.',
+          'To visit the Rawdah in Madinah you need a free digital permit, booked in advance through the Saudi Ministry’s official app, for a specific date and time slot. Slots open a few days ahead and are limited, so book as soon as your Madinah dates are fixed. It takes about ten minutes on your phone. The booking must be made by each pilgrim in their own account: it uses your own passport details, and no one can do it for you.',
         ),
         heading('Before you start'),
         bulletList([
@@ -157,7 +157,7 @@ export async function seedPosts(payload: Payload, media: MediaMap) {
         ]),
         heading('Step by step'),
         bulletList([
-          'Install the Nusuk app and create an account with your passport number and nationality.',
+          'Install the Saudi Ministry’s official app (search for it on the App Store or Google Play) and create an account with your own passport details.',
           'Verify your phone number and email.',
           'Choose the Rawdah visit permit and select the date and slot that fits your Madinah stay.',
           'Add each person in your group who needs a permit. Children need their own.',
@@ -167,9 +167,9 @@ export async function seedPosts(payload: Payload, media: MediaMap) {
         paragraph(
           'The most common problem is leaving it until you land. Slots for popular times go quickly, especially in Ramadan and school holidays. The second is booking a slot that clashes with your Ziyarat day. Tell us your permit time and we plan around it.',
         ),
-        heading('If you need a hand'),
+        heading('If you get stuck'),
         paragraph(
-          'We walk pilgrims through the app on WhatsApp all the time. Send us a message and we will do it with you, step by step.',
+          'If you get stuck at any point, message us on WhatsApp and we will talk you through it. The booking itself must be completed in your own account, as it requires your passport details and a verification code sent to your own phone.',
         ),
         paragraphWithLink(
           'If you are still deciding on dates, our ',

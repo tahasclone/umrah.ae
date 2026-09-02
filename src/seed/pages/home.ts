@@ -35,8 +35,8 @@ export async function seedHome(payload: Payload, media: MediaMap, pkgs: PackageI
             { key: 'solo', label: 'Just me', icon: 'User', mode: 'prefill', prefill: PREFILL.solo, note: 'Solo pilgrims join a small group for Ziyarat and keep the rest of the trip their own.' },
             { key: 'family', label: 'My family', icon: 'Users', mode: 'link', href: '/packages/family' },
             { key: 'ladies', label: 'Ladies-only group', icon: 'UserFocus', mode: 'link', href: '/packages/ladies-group' },
-            { key: 'school', label: 'A school group', icon: 'Student', mode: 'prefill', prefill: PREFILL.school, note: 'School programmes come with supervisors, first aid and a round-the-clock group channel.' },
-            { key: 'corporate', label: 'A corporate group', icon: 'Buildings', mode: 'prefill', prefill: PREFILL.corporate, note: 'Private itinerary, one guide, invoiced to the company.' },
+            { key: 'school', label: 'A school group', icon: 'Student', mode: 'link', href: '/services/school-umrah' },
+            { key: 'corporate', label: 'A corporate group', icon: 'Buildings', mode: 'link', href: '/services/group-programmes' },
           ],
         },
         {

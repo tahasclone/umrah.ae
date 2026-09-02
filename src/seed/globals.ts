@@ -15,7 +15,8 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
             { label: 'Umrah by Road', href: '/packages/by-road', description: 'Modern coach from Dubai, the affordable route' },
             { label: 'Family', href: '/packages/family', description: 'Rooms by name, a gentler pace' },
             { label: 'Ladies-Only Group', href: '/packages/ladies-group', description: 'Female guide, settled before you leave' },
-            { label: 'Group & School', href: '/services/school-umrah', description: 'Schools, companies and large groups' },
+            { label: 'Group Programmes', href: '/services/group-programmes', description: 'Corporate groups and People of Determination' },
+            { label: 'School & Madrasah', href: '/services/school-umrah', description: 'Supervised educational programmes' },
           ],
         },
         {
@@ -48,7 +49,8 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
             link('Umrah by Road', '/packages/by-road'),
             link('Family', '/packages/family'),
             link('Ladies-Only Group', '/packages/ladies-group'),
-            link('School & Group', '/services/school-umrah'),
+            link('Group Programmes', '/services/group-programmes'),
+            link('School & Madrasah', '/services/school-umrah'),
           ],
         },
         {
@@ -82,7 +84,8 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
       phone: '+971 4 280 7374',
       email: 'info@umrah.ae',
       whatsapp: {
-        number: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '97142807374',
+        // Confirmed in the staging audit: all wa.me links use +971 4 280 7374.
+        number: '97142807374',
         displayNumber: '+971 4 280 7374',
         defaultPrefill: PREFILL.default,
         hoursNote: 'A person replies, usually within the hour, 9am to 9pm Gulf time.',
