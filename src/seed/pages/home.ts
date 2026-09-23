@@ -52,16 +52,6 @@ export async function seedHome(payload: Payload, media: MediaMap, pkgs: PackageI
           title: 'Why book with umrah.ae',
         },
         {
-          blockType: 'founderBlock',
-          title: 'Who is behind umrah.ae',
-          cta: link('About us', '/about'),
-        },
-        {
-          blockType: 'testimonials',
-          title: 'Reviews from pilgrims',
-          limit: 4,
-        },
-        {
           blockType: 'faqList',
           eyebrow: 'Questions',
           title: 'What people ask before they book',

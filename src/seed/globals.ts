@@ -68,7 +68,7 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
         },
       ],
       legalLinks: [link('Privacy Policy', '/privacy-policy'), link('Terms of Service', '/terms-of-service')],
-      copyright: `© ${new Date().getFullYear()} Across Gulf Voyages (Travel & Tourism) LLC, trading as umrah.ae. All rights reserved.`,
+      copyright: `© ${new Date().getFullYear()} Across Gulf Voyages Travel and Tourism LLC, trading as umrah.ae. All rights reserved.`,
       showLicence: true,
       whatsappCtaLabel: 'Chat on WhatsApp',
     },
@@ -78,7 +78,7 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
     slug: 'siteSettings',
     data: {
       brandName: 'umrah.ae',
-      legalName: 'Across Gulf Voyages (Travel & Tourism) LLC',
+      legalName: 'Across Gulf Voyages Travel and Tourism LLC',
       tagline: 'Umrah from the UAE, planned by people who know the journey.',
       address: 'Office 328, Al Zarouni Building\nDamascus Street, Al Qusais Industrial 2\nDubai, United Arab Emirates',
       phone: '+971 4 280 7374',
@@ -94,27 +94,39 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
         { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '18:00' },
         { days: ['Saturday'], opens: '10:00', closes: '16:00' },
       ],
+      // Only accounts that actually exist; X and YouTube are not set up.
+      // Nulls are explicit because updateGlobal merges into any previously seeded values.
       socials: {
-        facebook: 'https://www.facebook.com/umrah.ae',
-        instagram: 'https://www.instagram.com/umrah.ae',
-        x: 'https://twitter.com/umrah.ae',
-        youtube: 'https://www.youtube.com/umrah.ae',
+        facebook: 'https://www.facebook.com/UmrahAE/',
+        instagram: 'https://www.instagram.com/umrah_ae',
+        x: null,
+        youtube: null,
+        linkedin: null,
       },
       mapEmbedUrl:
         process.env.GOOGLE_MAPS_EMBED_URL ||
         'https://www.google.com/maps?q=Al+Zarouni+Building,+Damascus+Street,+Al+Qusais+Industrial+2,+Dubai&output=embed',
       founder: {
-        name: 'TODO: Founder name',
-        jobTitle: 'Founder, Across Gulf Voyages',
+        name: 'Irshad Ali Khan',
+        jobTitle: 'Founder, umrah.ae',
+        photo: media.founder,
         shortBio:
-          'TODO: two or three sentences from the founder. Thirty years in aviation, from Saudia and flyadeal GSA management to GCC operations, and a long personal involvement in Umrah tourism across Oman and the UAE.',
+          'Irshad Ali Khan has spent thirty-three years in travel across the UAE, Oman, Saudi Arabia and India. He started in corporate travel in Chennai in 1992 and went on to head sales for Saudia across the UAE and Oman, one of the highest-volume corridors in the region, learning the corporate, retail and airline sides of the industry from the inside. Umrah has been part of his work since the early 2000s, and it taught him what nothing else in the industry could: the weight of responsibility that comes with facilitating an act of faith. umrah.ae is that experience, applied to one journey done properly.',
         longBio: richTextRoot([
-          paragraph('TODO: full founder biography for the About page.'),
+          paragraph(
+            'Irshad Ali Khan has spent thirty-three years in travel across the UAE, Oman, Saudi Arabia and India, beginning in corporate travel in Chennai in 1992 and moving across markets ever since, each one adding a different commercial dimension to the last.',
+          ),
+          paragraph(
+            'Corporate travel taught him discipline and accountability. Retail networks taught him product and people. Direct airline sales, including heading sales for Saudia across the UAE and Oman, one of the highest-volume corridors in the region, taught him how fares, distribution and trade strategy actually shape a journey. And Umrah, part of his work since the early 2000s, taught him something none of the others could: the weight of responsibility that comes with facilitating an act of faith.',
+          ),
+          paragraph(
+            'Most careers in this industry go deep in one direction. His went wide first, and deep in several. Everything that breadth taught him now goes into one thing: doing Umrah properly for pilgrims from the UAE.',
+          ),
         ]),
-        sameAs: [{ url: 'https://www.linkedin.com/company/TODO' }],
+        sameAs: [{ url: 'https://www.linkedin.com/in/irshadalikhan/' }],
       },
       licence: {
-        number: 'TODO-DET-LICENCE',
+        number: '1566795',
         issuer: 'Dubai Department of Economy and Tourism',
       },
       trustClaims: [

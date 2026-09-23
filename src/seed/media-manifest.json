@@ -1591,5 +1591,32 @@
         "mimeType": "image/jpeg"
       }
     }
+  },
+  "founder": {
+    "alt": "Irshad Ali Khan, founder of umrah.ae, seated in a bright room",
+    "filename": "founder.jpg",
+    "url": "/media/founder.jpg",
+    "width": 928,
+    "height": 1152,
+    "filesize": 73804,
+    "mimeType": "image/jpeg",
+    "sizes": {
+      "thumbnail": {
+        "filename": "founder-thumbnail.jpg",
+        "url": "/media/founder-thumbnail.jpg",
+        "width": 480,
+        "height": 596,
+        "filesize": 22147,
+        "mimeType": "image/jpeg"
+      },
+      "card": {
+        "filename": "founder-card.jpg",
+        "url": "/media/founder-card.jpg",
+        "width": 768,
+        "height": 953,
+        "filesize": 48205,
+        "mimeType": "image/jpeg"
+      }
+    }
   }
 }

@@ -28,7 +28,7 @@ export async function seedOtherPages(payload: Payload, media: MediaMap) {
           blockType: 'hero',
           variant: 'page',
           headline: 'People who have made this journey many times',
-          sub: 'Thirty years in aviation and Umrah travel, now focused on one thing: doing this well for pilgrims from the UAE.',
+          sub: 'Thirty-three years in travel and Umrah tourism, now focused on one thing: doing this well for pilgrims from the UAE.',
           image: media.heroAbout,
           whatsappCta: wa('Say hello on WhatsApp'),
         },

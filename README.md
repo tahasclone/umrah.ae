@@ -62,13 +62,12 @@ Brand tokens (aubergine, copper, off-white, Sora display + Poppins body, one rad
 
 Marked `TODO` in Site Settings and hidden from the public site until filled:
 
-- Founder name, job title, photo, short and long bio
-- DET trade licence number
-- Real WhatsApp mobile number (`Site Settings → WhatsApp`, or `NEXT_WHATSAPP_NUMBER`)
 - Hotel and airline partner names (Site Settings and each package)
-- Office hours
-- GA4 measurement id, SMTP credentials, `NEXT_PUBLIC_SITE_URL`
-- First genuine testimonial (tick "approved")
+- GA4 measurement id, SMTP credentials, `NEXT_PUBLIC_SITE_URL` (switch to `https://umrah.ae` at launch)
+- First genuine testimonial (tick "approved"), then re-add the testimonials section to the Home page in the CMS
+- Road departure dates once the coach schedule is confirmed
+
+Done: founder name, photo and bio (Irshad Ali Khan), DET licence no. 1566795, WhatsApp number 97142807374, socials (Facebook `UmrahAE`, Instagram `umrah_ae` only).
 
 ## Scripts
 

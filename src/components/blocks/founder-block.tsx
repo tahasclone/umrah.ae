@@ -17,6 +17,7 @@ export function FounderBlock({ block, ctx }: { block: FounderBlockType; ctx: Blo
   const paragraph = block.paragraph || founder?.shortBio
   const name = !isTodo(founder?.name) ? founder?.name : null
   const licence = !isTodo(ctx.settings.licence?.number) ? ctx.settings.licence?.number : null
+  const linkedin = founder?.sameAs?.find((s) => s.url && !isTodo(s.url) && s.url.includes('linkedin.com'))?.url
   const initials = name
     ? name
         .split(/\s+/)
@@ -62,11 +63,18 @@ export function FounderBlock({ block, ctx }: { block: FounderBlockType; ctx: Blo
               {ctx.settings.licence?.issuer || 'DET'} licence no. {licence}
             </p>
           )}
-          {block.cta?.label && block.cta?.href && (
-            <Link href={block.cta.href} className="btn-link mt-6">
-              {block.cta.label}
-            </Link>
-          )}
+          <span className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
+            {block.cta?.label && block.cta?.href && (
+              <Link href={block.cta.href} className="btn-link">
+                {block.cta.label}
+              </Link>
+            )}
+            {linkedin && (
+              <a href={linkedin} target="_blank" rel="noopener noreferrer" className="btn-link">
+                LinkedIn
+              </a>
+            )}
+          </span>
         </Reveal>
       </div>
     </Section>

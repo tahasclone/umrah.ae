@@ -47,7 +47,7 @@ export function SiteFooter({ footer, settings }: SiteFooterProps) {
             </WhatsAppLink>
             {footer.showLicence !== false && licence && (
               <p className="t-small mt-6 text-on-dark-muted/80">
-                {settings.licence?.issuer || 'DET'} licence no. {licence}
+                {settings.legalName || settings.brandName}, trading as {settings.brandName}. DET Licence no. {licence}.
               </p>
             )}
           </div>
