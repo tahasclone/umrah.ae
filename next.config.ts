@@ -31,14 +31,16 @@ const nextConfig: NextConfig = {
     { source: '/contact-us', destination: '/contact', permanent: true },
     { source: '/appointment', destination: '/contact', permanent: true },
     { source: '/packages', destination: '/packages/by-air', permanent: true },
+    // These two WordPress-era articles have no equivalent post on the new site,
+    // so they land on the Insights hub rather than a 404.
     {
       source: '/the-spiritual-of-umrah-understanding-the-rituals-and-their-meaning',
-      destination: '/insights/the-spiritual-of-umrah-understanding-the-rituals-and-their-meaning',
+      destination: '/insights',
       permanent: true,
     },
     {
       source: '/essential-tips-for-first-time-umrah-pilgrims',
-      destination: '/insights/essential-tips-for-first-time-umrah-pilgrims',
+      destination: '/insights',
       permanent: true,
     },
   ],

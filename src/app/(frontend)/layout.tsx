@@ -56,6 +56,9 @@ export async function generateMetadata(): Promise<Metadata> {
       images: [{ url: '/og-default.png', width: 1200, height: 630, alt: settings.brandName || 'umrah.ae' }],
     },
     twitter: { card: 'summary_large_image', images: ['/og-default.png'] },
+    // Carries over the Search Console verification from the previous site so the
+    // existing property does not lapse.
+    verification: { google: 'ub3mhlDxD2QuEtEf2fvHNI06Phrk34yYVef2YZnHYO8' },
   }
 }
 

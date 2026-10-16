@@ -210,7 +210,7 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
         'Return coach travel from Dubai with scheduled rest stops and on-board meals',
         'Umrah visa processing with WhatsApp status updates',
         'Hotel accommodation in Makkah and Madinah',
-        'Airport and inter-city transfers',
+        'Hotel and inter-city transfers',
         'Licensed guide for the full journey',
         'Guided Ziyarat in Makkah and Madinah',
         'A named contact on WhatsApp from departure to return',

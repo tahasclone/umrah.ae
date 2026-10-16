@@ -162,7 +162,11 @@ export async function seedOtherPages(payload: Payload, media: MediaMap) {
       title: 'Privacy Policy',
       slug: 'privacy-policy',
       pageKey: 'legal',
-      meta: { title: 'Privacy Policy | umrah.ae' },
+      meta: {
+        title: 'Privacy Policy | umrah.ae',
+        description:
+          'How umrah.ae (Across Gulf Voyages Travel and Tourism LLC) collects, uses and protects your personal information when you enquire or book Umrah travel from the UAE.',
+      },
       layout: [
         { blockType: 'hero', variant: 'page', headline: 'Privacy policy', sub: 'How we collect, use and protect your information.', whatsappCta: wa('Ask a privacy question') },
         { blockType: 'richText', content: parseMarkedText(privacy), width: 'prose' },
@@ -177,7 +181,11 @@ export async function seedOtherPages(payload: Payload, media: MediaMap) {
       title: 'Terms of Service',
       slug: 'terms-of-service',
       pageKey: 'legal',
-      meta: { title: 'Terms of Service | umrah.ae' },
+      meta: {
+        title: 'Terms of Service | umrah.ae',
+        description:
+          'The terms that apply when you use umrah.ae or book Umrah travel with Across Gulf Voyages Travel and Tourism LLC: bookings, payments, cancellations, visas and liability.',
+      },
       layout: [
         { blockType: 'hero', variant: 'page', headline: 'Terms of service', sub: 'The terms that apply when you use this site or book with us.', whatsappCta: wa('Ask about our terms') },
         { blockType: 'richText', content: parseMarkedText(terms), width: 'prose' },
