@@ -14,6 +14,7 @@ import { organizationSchema, personSchema } from '@/lib/schema'
 import { normaliseNumber } from '@/lib/whatsapp'
 
 import './globals.css'
+import { SITE_URL } from '@/lib/site-url'
 
 // Everything renders from the CMS per request: edits go live immediately
 // and the Docker image builds without a database connection.
@@ -37,7 +38,7 @@ const poppins = Poppins({
 export async function generateMetadata(): Promise<Metadata> {
   const payload = await getPayload()
   const settings = await payload.findGlobal({ slug: 'siteSettings' })
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
+  const siteUrl = SITE_URL
   const languages = Object.fromEntries((settings.hreflang ?? []).map((h) => [h.locale, h.url]))
 
   return {

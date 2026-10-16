@@ -1,4 +1,5 @@
 import { getPayload } from '@/lib/payload'
+import { SITE_URL } from '@/lib/site-url'
 
 export const dynamic = 'force-dynamic'
 
@@ -7,7 +8,7 @@ export const dynamic = 'force-dynamic'
  * Built from the CMS so it stays current without a deploy.
  */
 export async function GET() {
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/$/, '')
+  const siteUrl = SITE_URL
   const payload = await getPayload()
   const [settings, pages, posts, faqs] = await Promise.all([
     payload.findGlobal({ slug: 'siteSettings' }),

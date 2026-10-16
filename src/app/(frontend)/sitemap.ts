@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 
 import { getPayload } from '@/lib/payload'
+import { SITE_URL } from '@/lib/site-url'
 
 export const dynamic = 'force-dynamic'
 
@@ -13,7 +14,7 @@ function priorityFor(slug: string): number {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
+  const siteUrl = SITE_URL
   const payload = await getPayload()
 
   const [pages, posts] = await Promise.all([

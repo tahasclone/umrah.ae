@@ -22,11 +22,12 @@ import { Footer } from './globals/footer'
 import { Header } from './globals/header'
 import { localMediaAdapter } from './lib/local-media-adapter'
 import { SiteSettings } from './globals/site-settings'
+import { SITE_URL } from '@/lib/site-url'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
+const siteUrl = SITE_URL
 
 const plugins: Plugin[] = [
   seoPlugin({

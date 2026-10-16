@@ -2,6 +2,7 @@ import type { Payload } from 'payload'
 
 import { link, type MediaMap, PREFILL } from './helpers'
 import { paragraph, richTextRoot } from './lexical'
+import { SITE_URL } from '../lib/site-url'
 
 export async function seedGlobals(payload: Payload, media: MediaMap) {
   await payload.updateGlobal({
@@ -153,7 +154,7 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
         { topic: 'Ziyarat in Makkah and Madinah' },
       ],
       languages: [{ code: 'en' }, { code: 'ar' }, { code: 'ur' }],
-      hreflang: [{ locale: 'en', url: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000' }],
+      hreflang: [{ locale: 'en', url: SITE_URL }],
       ga4Id: process.env.NEXT_PUBLIC_GA4_ID || '',
       consent: {
         enabled: true,

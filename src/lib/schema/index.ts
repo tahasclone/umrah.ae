@@ -1,10 +1,11 @@
 import type { Faq, Media, Package, Post, SiteSetting } from '@/payload-types'
 
 import { mediaUrl } from '../media'
+import { SITE_URL } from '@/lib/site-url'
 
 type JsonLd = Record<string, unknown>
 
-const siteUrl = () => (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/$/, '')
+const siteUrl = () => SITE_URL
 const abs = (path: string) => (path.startsWith('http') ? path : `${siteUrl()}${path.startsWith('/') ? '' : '/'}${path}`)
 
 export const ORG_ID = () => `${siteUrl()}/#organization`

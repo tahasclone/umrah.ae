@@ -9,6 +9,20 @@ const dirname = path.dirname(__filename)
 const nextConfig: NextConfig = {
   // Old site (WordPress + phase-1) URLs → new information architecture
   redirects: async () => [
+    // The Vercel production aliases must not serve as duplicate hosts of www.umrah.ae.
+    // Exact hostnames only, so unique preview-deployment URLs keep working.
+    {
+      source: '/:path*',
+      has: [{ type: 'host', value: 'umrahae.vercel.app' }],
+      destination: 'https://www.umrah.ae/:path*',
+      permanent: true,
+    },
+    {
+      source: '/:path*',
+      has: [{ type: 'host', value: 'umrah-new.vercel.app' }],
+      destination: 'https://www.umrah.ae/:path*',
+      permanent: true,
+    },
     { source: '/services', destination: '/', permanent: true },
     { source: '/educational-programs', destination: '/services/school-umrah', permanent: true },
     { source: '/sacred-sites', destination: '/services/ziyarat', permanent: true },
