@@ -1,6 +1,6 @@
 'use client'
 
-import { CaretDown, List, X } from '@phosphor-icons/react'
+import { CaretDown, List, Phone, X } from '@phosphor-icons/react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
@@ -151,13 +151,22 @@ export function SiteHeader({ header, settings }: SiteHeaderProps) {
         {/* Right cluster */}
         <div className="flex items-center gap-2 sm:gap-3">
           {header.showWhatsAppInBar !== false && displayNumber && (
-            <WhatsAppLink
-              location="nav"
-              className="hidden items-center gap-1.5 rounded-md px-2 py-1.5 font-sans text-sm text-on-dark/90 transition-colors hover:text-copper xl:flex"
-              iconSize={18}
-            >
-              {displayNumber}
-            </WhatsAppLink>
+            <>
+              <WhatsAppLink
+                location="nav"
+                className="hidden items-center gap-1.5 rounded-md px-2 py-1.5 font-sans text-sm text-on-dark/90 transition-colors hover:text-copper xl:flex"
+                iconSize={18}
+              >
+                WhatsApp
+              </WhatsAppLink>
+              <a
+                href={`tel:${displayNumber.replace(/[^+\d]/g, '')}`}
+                className="hidden items-center gap-1.5 rounded-md px-2 py-1.5 font-sans text-sm text-on-dark/90 transition-colors hover:text-copper xl:flex"
+              >
+                <Phone size={18} weight="regular" aria-hidden />
+                Call
+              </a>
+            </>
           )}
           <Link
             href={header.ctaHref || '/contact'}
@@ -245,9 +254,14 @@ export function SiteHeader({ header, settings }: SiteHeaderProps) {
 
               <div className="mt-auto flex flex-col gap-3 pt-8 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
                 {displayNumber && (
-                  <WhatsAppLink location="nav" className="btn-whatsapp w-full">
-                    WhatsApp {displayNumber}
-                  </WhatsAppLink>
+                  <>
+                    <WhatsAppLink location="nav" className="btn-whatsapp w-full">
+                      WhatsApp
+                    </WhatsAppLink>
+                    <a href={`tel:${displayNumber.replace(/[^+\d]/g, '')}`} className="btn-secondary-on-dark w-full">
+                      Call {displayNumber}
+                    </a>
+                  </>
                 )}
                 <Link href={header.ctaHref || '/contact'} className="btn-secondary-on-dark w-full">
                   {header.ctaLabel || 'Contact'}

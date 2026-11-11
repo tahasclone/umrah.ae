@@ -25,6 +25,23 @@ export const Faqs: CollectionConfig = {
       admin: { position: 'sidebar' },
     },
     {
+      name: 'category',
+      type: 'select',
+      options: [
+        { label: 'Visas', value: 'visas' },
+        { label: 'Booking and prices', value: 'booking' },
+        { label: 'Umrah by Air', value: 'air' },
+        { label: 'Umrah by Bus', value: 'bus' },
+        { label: 'Families', value: 'families' },
+        { label: 'Ladies-only', value: 'ladies' },
+        { label: 'Schools', value: 'schools' },
+        { label: 'Groups', value: 'groups' },
+        { label: 'Special assistance', value: 'assistance' },
+        { label: 'Contact', value: 'contact' },
+      ],
+      admin: { position: 'sidebar', description: 'Groups the question under a heading on the /faqs hub.' },
+    },
+    {
       name: 'featured',
       type: 'checkbox',
       defaultValue: false,

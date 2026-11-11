@@ -256,7 +256,7 @@ export const InsightsTeaser: Block = {
   fields: [
     ...eyebrowTitleIntro,
     { name: 'limit', type: 'number', defaultValue: 3 },
-    { name: 'category', type: 'select', options: ['guides', 'visa', 'planning', 'spiritual'] },
+    { name: 'section', type: 'select', options: ['planning', 'madinah', 'makkah', 'beyond'] },
   ],
 }
 
@@ -371,6 +371,7 @@ export const FeatureList: Block = {
           ],
         },
         { name: 'text', type: 'textarea', required: true },
+        { name: 'href', type: 'text', admin: { description: 'Optional: makes the item a link (used on the hub pages).' } },
       ],
     },
     { name: 'footnote', type: 'textarea', admin: { description: 'e.g. the medical-coordination disclaimer.' } },

@@ -49,7 +49,14 @@ export function PackageDetail({ block, ctx }: { block: PackageDetailBlock; ctx: 
               intro="Pick the number of nights you have. The itinerary below reshapes to match, so you can see how each length actually feels day by day."
             />
           ) : (
-            <SectionHeading title="The journey, day by day" intro="One package, one rhythm. This is how the days fall." />
+            <SectionHeading
+              title="The journey, day by day"
+              intro={
+                pkg.kind === 'group'
+                  ? 'A sample itinerary. Yours is shaped around your group.'
+                  : 'One package, one rhythm. This is how the days fall.'
+              }
+            />
           )}
           <div className="mt-8">
             <DurationPicker pkg={pkg} fallbackPrefill={fallbackPrefill} />
@@ -74,7 +81,10 @@ export function PackageDetail({ block, ctx }: { block: PackageDetailBlock; ctx: 
 
       {block.showDepartures !== false && (
         <Section id="departures">
-          <SectionHeading title="Upcoming departures" intro="Group dates for the coming season. No prices online: message us for a quote on any date." />
+          <SectionHeading
+            title="Travel dates"
+            intro="Coaches leave regularly through the year. Tell us roughly when you would like to travel and we will send you the next open dates on WhatsApp."
+          />
           <div className="mt-8">
             <DepartureList pkg={pkg} fallbackPrefill={fallbackPrefill} />
           </div>

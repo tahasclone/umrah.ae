@@ -1,6 +1,7 @@
 'use client'
 
 import { zodResolver } from '@hookform/resolvers/zod'
+import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useState } from 'react'
 import { useForm } from 'react-hook-form'
@@ -20,7 +21,7 @@ const TRAVELLER_TYPES = [
 
 const SERVICES = [
   'Umrah by Air',
-  'Umrah by Road',
+  'Umrah by Bus',
   'Family package',
   'Ladies-only group',
   'Umrah visa only',
@@ -30,6 +31,20 @@ const SERVICES = [
   'Something else',
 ]
 
+const BOARDING_CITIES = ['Sharjah', 'Dubai', 'Abu Dhabi']
+
+/** The next 12 months as "Month Year" options, plus "Not sure yet". */
+function travelMonths(): string[] {
+  const now = new Date()
+  const months: string[] = []
+  for (let i = 0; i < 12; i++) {
+    const d = new Date(now.getFullYear(), now.getMonth() + i, 1)
+    months.push(d.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }))
+  }
+  months.push('Not sure yet')
+  return months
+}
+
 const formSchema = z.object({
   firstName: z.string().trim().min(1, 'Please tell us your first name'),
   lastName: z.string().trim(),
@@ -37,6 +52,9 @@ const formSchema = z.object({
   phone: z.string().trim().regex(/^[\d\s\-()]{6,15}$/, 'Please enter a valid phone number'),
   travellerType: z.string(),
   service: z.string(),
+  travelMonth: z.string().min(1, 'Please pick a travel month'),
+  travellers: z.string().trim().regex(/^[1-9]\d{0,2}$/, 'Please tell us how many are travelling'),
+  boardingCity: z.string(),
   message: z.string().trim(),
   consent: z.boolean().refine((v) => v, 'Please tick this so we can reply to you'),
   website: z.string().max(0),
@@ -58,6 +76,7 @@ export function InquiryForm({ submitLabel, type = 'contact' }: InquiryFormProps)
     register,
     handleSubmit,
     reset,
+    watch,
     formState: { errors, isSubmitting },
   } = useForm<FormValues>({
     resolver: zodResolver(formSchema),
@@ -68,6 +87,9 @@ export function InquiryForm({ submitLabel, type = 'contact' }: InquiryFormProps)
       phone: '',
       travellerType: '',
       service: '',
+      travelMonth: '',
+      travellers: '',
+      boardingCity: '',
       message: '',
       consent: false,
       website: '',
@@ -80,6 +102,7 @@ export function InquiryForm({ submitLabel, type = 'contact' }: InquiryFormProps)
       type,
       ...values,
       phone: `+971 ${values.phone}`.trim(),
+      travellers: Number(values.travellers),
       sourcePage: pathname,
     })
     if (result.success) {
@@ -180,6 +203,46 @@ export function InquiryForm({ submitLabel, type = 'contact' }: InquiryFormProps)
         </div>
       </div>
 
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+        <div>
+          <label htmlFor="travel-month" className="field-label">
+            Travel month
+          </label>
+          <select id="travel-month" className="field-input" defaultValue="" {...register('travelMonth')}>
+            <option value="">Choose one</option>
+            {travelMonths().map((m) => (
+              <option key={m} value={m}>
+                {m}
+              </option>
+            ))}
+          </select>
+          {errors.travelMonth && <p className="field-error">{errors.travelMonth.message}</p>}
+        </div>
+        <div>
+          <label htmlFor="travellers" className="field-label">
+            Number of travellers
+          </label>
+          <input id="travellers" type="number" min={1} inputMode="numeric" className="field-input" {...register('travellers')} />
+          {errors.travellers && <p className="field-error">{errors.travellers.message}</p>}
+        </div>
+      </div>
+
+      {watch('service') === 'Umrah by Bus' && (
+        <div>
+          <label htmlFor="boarding-city" className="field-label">
+            Boarding city
+          </label>
+          <select id="boarding-city" className="field-input" defaultValue="" {...register('boardingCity')}>
+            <option value="">Choose one</option>
+            {BOARDING_CITIES.map((c) => (
+              <option key={c} value={c}>
+                {c}
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
+
       <div>
         <label htmlFor="message" className="field-label">
           Anything we should know?
@@ -198,7 +261,12 @@ export function InquiryForm({ submitLabel, type = 'contact' }: InquiryFormProps)
         <label className="flex items-start gap-3">
           <input type="checkbox" className="mt-1 h-4 w-4 accent-aubergine" {...register('consent')} />
           <span className="t-small text-body">
-            I am happy for umrah.ae to contact me about this enquiry. We do not share your details with anyone else.
+            I am happy for umrah.ae to contact me about this enquiry. We share your details only with the authorities and
+            suppliers needed to arrange your travel. See our{' '}
+            <Link href="/privacy-policy" className="link-copper underline">
+              Privacy Policy
+            </Link>
+            .
           </span>
         </label>
         {errors.consent && <p className="field-error">{errors.consent.message}</p>}

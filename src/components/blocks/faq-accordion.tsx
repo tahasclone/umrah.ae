@@ -1,6 +1,10 @@
 import { CaretDown } from '@phosphor-icons/react/dist/ssr'
 
-import type { Faq } from '@/payload-types'
+interface AccordionFaq {
+  id?: string | number | null
+  question: string
+  answer: string
+}
 
 /**
  * Server-rendered accordion built on native <details>/<summary>, so answers open
@@ -8,13 +12,13 @@ import type { Faq } from '@/payload-types'
  * visible and every question still works before (or without) hydration.
  * The shared `name` keeps one item open at a time in browsers that support it.
  */
-export function FaqAccordion({ faqs, openFirst = true }: { faqs: Faq[]; openFirst?: boolean }) {
+export function FaqAccordion({ faqs, openFirst = true }: { faqs: AccordionFaq[]; openFirst?: boolean }) {
   const group = `faq-${faqs[0]?.id ?? 'list'}`
 
   return (
     <ul className="divide-y divide-line border-y border-line">
       {faqs.map((faq, index) => (
-        <li key={faq.id}>
+        <li key={faq.id ?? faq.question}>
           <details name={group} open={openFirst && index === 0} className="group">
             <summary className="flex min-h-14 w-full cursor-pointer list-none items-center justify-between gap-6 py-4 text-left font-display text-base font-semibold text-ink transition-colors hover:text-copper md:text-lg [&::-webkit-details-marker]:hidden">
               {faq.question}

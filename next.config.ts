@@ -7,6 +7,10 @@ const __filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(__filename)
 
 const nextConfig: NextConfig = {
+  // Serve metadata in the initial HTML (not streamed) for link-preview crawlers,
+  // so pasting a URL into WhatsApp or Facebook always gets the OG tags.
+  htmlLimitedBots:
+    /WhatsApp|facebookexternalhit|Facebot|Twitterbot|LinkedInBot|Slackbot|TelegramBot|Discordbot|Pinterest|vkShare|Googlebot|Bingbot|DuckDuckBot|YandexBot|Applebot|GPTBot|ClaudeBot|PerplexityBot/i,
   // Old site (WordPress + phase-1) URLs → new information architecture
   redirects: async () => [
     // The Vercel production aliases must not serve as duplicate hosts of www.umrah.ae.
@@ -23,14 +27,14 @@ const nextConfig: NextConfig = {
       destination: 'https://www.umrah.ae/:path*',
       permanent: true,
     },
-    { source: '/services', destination: '/', permanent: true },
+    // /services and /packages are hub pages now (previously redirects)
+    { source: '/packages/by-road', destination: '/packages/by-bus', permanent: true },
     { source: '/educational-programs', destination: '/services/school-umrah', permanent: true },
     { source: '/sacred-sites', destination: '/services/ziyarat', permanent: true },
     { source: '/blog', destination: '/insights', permanent: true },
     { source: '/blog/:slug', destination: '/insights/:slug', permanent: true },
     { source: '/contact-us', destination: '/contact', permanent: true },
     { source: '/appointment', destination: '/contact', permanent: true },
-    { source: '/packages', destination: '/packages/by-air', permanent: true },
     // These two WordPress-era articles have no equivalent post on the new site,
     // so they land on the Insights hub rather than a 404.
     {

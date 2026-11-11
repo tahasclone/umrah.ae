@@ -18,6 +18,8 @@ export type WhatsAppLocation =
   | 'nav'
   | 'footer'
   | 'article'
+  | 'article-end'
+  | 'visiting-panel'
   | 'contact'
   | 'selector'
   | 'testimonials'

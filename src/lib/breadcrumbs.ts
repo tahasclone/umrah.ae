@@ -14,9 +14,8 @@ export function crumbsForPage(page: Page): Crumb[] {
   const crumbs: Crumb[] = [{ label: 'Home', href: '/' }]
   if (parts.length > 1) {
     const section = parts[0]
-    // /packages and /services redirect to real pages; link them there
-    const href = section === 'packages' ? '/packages/by-air' : section === 'services' ? '/services/umrah-visa' : `/${section}`
-    crumbs.push({ label: SEGMENT_LABELS[section] || section, href })
+    // /packages and /services are hub pages in their own right
+    crumbs.push({ label: SEGMENT_LABELS[section] || section, href: `/${section}` })
   }
   crumbs.push({ label: page.breadcrumbLabel || page.title, href: `/${page.slug}` })
   return crumbs

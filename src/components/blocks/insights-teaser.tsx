@@ -15,7 +15,12 @@ export async function InsightsTeaser({ block }: { block: InsightsTeaserBlock }) 
     sort: '-publishedAt',
     limit: block.limit || 3,
     depth: 1,
-    where: block.category ? { category: { equals: block.category } } : undefined,
+    where: {
+      and: [
+        { or: [{ publishedAt: { exists: false } }, { publishedAt: { less_than_equal: new Date().toISOString() } }] },
+        ...(block.section ? [{ section: { equals: block.section } }] : []),
+      ],
+    },
   })
   const posts = res.docs
   if (!posts.length) return null

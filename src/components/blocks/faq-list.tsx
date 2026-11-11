@@ -33,10 +33,32 @@ async function loadFaqs(block: FaqListBlock, ctx: BlockContext): Promise<Faq[]> 
   return res.docs
 }
 
+const CATEGORY_ORDER: { value: string; label: string }[] = [
+  { value: 'visas', label: 'Visas' },
+  { value: 'booking', label: 'Booking and prices' },
+  { value: 'air', label: 'Umrah by Air' },
+  { value: 'bus', label: 'Umrah by Bus' },
+  { value: 'families', label: 'Families' },
+  { value: 'ladies', label: 'Ladies-only' },
+  { value: 'schools', label: 'Schools' },
+  { value: 'groups', label: 'Groups' },
+  { value: 'assistance', label: 'Special assistance' },
+  { value: 'contact', label: 'Contact' },
+]
+
 export async function FaqList({ block, ctx }: { block: FaqListBlock; ctx: BlockContext }) {
   const faqs = await loadFaqs(block, ctx)
   if (!faqs.length) return null
   const isFaqPage = ctx.page?.pageKey === 'faqs'
+
+  // The /faqs hub groups questions under category headings; everywhere else is one flat list.
+  const grouped =
+    isFaqPage && block.mode === 'all'
+      ? CATEGORY_ORDER.map((cat) => ({ ...cat, faqs: faqs.filter((f) => f.category === cat.value) })).filter(
+          (g) => g.faqs.length > 0,
+        )
+      : null
+  const uncategorised = grouped ? faqs.filter((f) => !f.category) : []
 
   return (
     <Section id="faqs">
@@ -50,7 +72,24 @@ export async function FaqList({ block, ctx }: { block: FaqListBlock; ctx: BlockC
             </Link>
           )}
         </div>
-        <FaqAccordion faqs={faqs} openFirst={!isFaqPage} />
+        {grouped ? (
+          <div className="space-y-12">
+            {grouped.map((group) => (
+              <div key={group.value}>
+                <h2 className="t-h3 mb-4">{group.label}</h2>
+                <FaqAccordion faqs={group.faqs} openFirst={false} />
+              </div>
+            ))}
+            {uncategorised.length > 0 && (
+              <div>
+                <h2 className="t-h3 mb-4">Everything else</h2>
+                <FaqAccordion faqs={uncategorised} openFirst={false} />
+              </div>
+            )}
+          </div>
+        ) : (
+          <FaqAccordion faqs={faqs} openFirst={!isFaqPage} />
+        )}
       </div>
     </Section>
   )

@@ -44,9 +44,9 @@ export function TierCards({ pkg, ctaLabel, fallbackPrefill }: TierCardsProps) {
                     <dd className="t-small">
                       {tier.hotelMakkah}
                       {tier.hotelMakkahStars ? <span className="ml-1.5 text-copper">{stars(tier.hotelMakkahStars)}</span> : null}
-                      {tier.distanceMakkahM ? (
+                      {tier.distanceMakkah ? (
                         <span className="mt-0.5 flex items-center gap-1 opacity-80">
-                          <MapPin size={12} weight="light" aria-hidden /> {tier.distanceMakkahM} m from the Haram
+                          <MapPin size={12} weight="light" aria-hidden /> {tier.distanceMakkah}
                         </span>
                       ) : null}
                     </dd>
@@ -61,9 +61,9 @@ export function TierCards({ pkg, ctaLabel, fallbackPrefill }: TierCardsProps) {
                     <dd className="t-small">
                       {tier.hotelMadinah}
                       {tier.hotelMadinahStars ? <span className="ml-1.5 text-copper">{stars(tier.hotelMadinahStars)}</span> : null}
-                      {tier.distanceMadinahM ? (
+                      {tier.distanceMadinah ? (
                         <span className="mt-0.5 flex items-center gap-1 opacity-80">
-                          <MapPin size={12} weight="light" aria-hidden /> {tier.distanceMadinahM} m from Masjid an-Nabawi
+                          <MapPin size={12} weight="light" aria-hidden /> {tier.distanceMadinah}
                         </span>
                       ) : null}
                     </dd>

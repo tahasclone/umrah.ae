@@ -1,3 +1,5 @@
+import Link from 'next/link'
+
 import { Reveal } from '@/components/motion/reveal'
 import { Icon } from '@/components/ui/icon'
 import { Section } from '@/components/ui/section'
@@ -24,8 +26,21 @@ export function FeatureList({ block }: { block: FeatureListBlock }) {
               <Icon name={item.icon} size={22} weight="light" className="text-copper" />
             </span>
             <div className="pt-1.5">
-              <h3 className="t-h3">{item.title}</h3>
+              <h3 className="t-h3">
+                {item.href ? (
+                  <Link href={item.href} className="transition-colors hover:text-copper">
+                    {item.title}
+                  </Link>
+                ) : (
+                  item.title
+                )}
+              </h3>
               <p className="t-body mt-2 max-w-prose">{item.text}</p>
+              {item.href && (
+                <Link href={item.href} className="btn-link mt-3 text-sm">
+                  Read more
+                </Link>
+              )}
             </div>
           </Reveal>
         ))}

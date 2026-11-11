@@ -10,6 +10,7 @@ import { s3Storage } from '@payloadcms/storage-s3'
 import { buildConfig, type Plugin } from 'payload'
 import sharp from 'sharp'
 
+import { Authors } from './collections/authors'
 import { FormSubmissions } from './collections/form-submissions'
 import { Faqs } from './collections/faqs'
 import { Media } from './collections/media'
@@ -21,6 +22,7 @@ import { Users } from './collections/users'
 import { Footer } from './globals/footer'
 import { Header } from './globals/header'
 import { localMediaAdapter } from './lib/local-media-adapter'
+import { InsightsHub } from './globals/insights-hub'
 import { SiteSettings } from './globals/site-settings'
 import { SITE_URL } from '@/lib/site-url'
 
@@ -83,13 +85,14 @@ export default buildConfig({
     Pages,
     Packages,
     Posts,
+    Authors,
     Faqs,
     Testimonials,
     Media,
     FormSubmissions,
     Users,
   ],
-  globals: [Header, Footer, SiteSettings],
+  globals: [Header, Footer, SiteSettings, InsightsHub],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: {

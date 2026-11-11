@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Poppins, Sora } from 'next/font/google'
+import { headers } from 'next/headers'
 import React from 'react'
 
 import { Analytics } from '@/components/consent/analytics'
@@ -39,6 +40,9 @@ export async function generateMetadata(): Promise<Metadata> {
   const payload = await getPayload()
   const settings = await payload.findGlobal({ slug: 'siteSettings' })
   const siteUrl = SITE_URL
+  // Vercel preview/alias hosts must never be indexed; only www.umrah.ae is.
+  const host = (await headers()).get('host') || ''
+  const noindex = host.endsWith('.vercel.app')
   const languages = Object.fromEntries((settings.hreflang ?? []).map((h) => [h.locale, h.url]))
 
   return {
@@ -59,6 +63,7 @@ export async function generateMetadata(): Promise<Metadata> {
     // Carries over the Search Console verification from the previous site so the
     // existing property does not lapse.
     verification: { google: 'ub3mhlDxD2QuEtEf2fvHNI06Phrk34yYVef2YZnHYO8' },
+    robots: noindex ? { index: false, follow: false } : undefined,
   }
 }
 

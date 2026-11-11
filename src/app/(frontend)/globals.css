@@ -176,6 +176,29 @@
   @apply my-10 border-line;
 }
 
+/* Insights article body: larger, story-led measure (brief Part B3). */
+.rich-text-article {
+  font-size: 1.155rem;
+  line-height: 1.75;
+}
+.rich-text-article p {
+  max-width: none;
+}
+/* Pull-quote style for Qur'an verses and hadith; the reference is the quote's last line. */
+.rich-text-article blockquote {
+  @apply my-10 border-0 p-0 text-center font-display text-[1.45rem] leading-snug text-aubergine not-italic;
+}
+.rich-text-article blockquote::before {
+  content: '';
+  @apply mx-auto mb-5 block h-px w-12 bg-copper;
+}
+.rich-text-article blockquote p:last-child:not(:first-child) {
+  @apply mt-3 font-sans text-sm font-normal text-muted;
+}
+.rich-text-article img {
+  @apply my-8 rounded-lg;
+}
+
 /* ---------- motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html {

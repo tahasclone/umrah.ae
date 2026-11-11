@@ -34,7 +34,7 @@ async function run() {
   await seedHome(payload, media, pkgs)
   const packagePages = await seedPackagePages(payload, media, pkgs)
   await seedServicePages(payload, media, pkgs)
-  await seedOtherPages(payload, media)
+  await seedOtherPages(payload, media, pkgs)
 
   // Cross-links between package pages now that all pages exist
   const pages = await payload.find({ collection: 'pages', limit: 100, depth: 0 })
@@ -44,7 +44,7 @@ async function run() {
   await payload.update({
     collection: 'packages',
     id: pkgs.air,
-    data: { crossLinks: crossFor(['services/umrah-visa', 'services/ziyarat', 'services/special-assistance', 'packages/family', 'packages/by-road']) },
+    data: { crossLinks: crossFor(['services/umrah-visa', 'services/ziyarat', 'services/special-assistance', 'packages/family', 'packages/by-bus']) },
   })
   await payload.update({
     collection: 'packages',
@@ -54,7 +54,7 @@ async function run() {
   await payload.update({
     collection: 'packages',
     id: pkgs.family,
-    data: { crossLinks: crossFor(['services/special-assistance', 'packages/by-air', 'packages/by-road']) },
+    data: { crossLinks: crossFor(['services/special-assistance', 'packages/by-air', 'packages/by-bus']) },
   })
   await payload.update({
     collection: 'packages',

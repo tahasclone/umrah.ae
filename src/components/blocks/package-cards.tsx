@@ -15,7 +15,7 @@ import { PackageCardCopy } from './package-card-copy'
 
 const PAGE_FOR_KIND: Record<string, string> = {
   air: '/packages/by-air',
-  road: '/packages/by-road',
+  road: '/packages/by-bus',
   family: '/packages/family',
   ladies: '/packages/ladies-group',
   group: '/services/group-programmes',

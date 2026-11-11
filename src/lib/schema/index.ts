@@ -114,7 +114,7 @@ export function breadcrumbSchema(crumbs: Array<{ label: string; href: string }>)
   }
 }
 
-export function faqSchema(faqs: Faq[]): JsonLd | null {
+export function faqSchema(faqs: { question: string; answer: string }[]): JsonLd | null {
   const seen = new Set<string>()
   const items = faqs.filter((f) => {
     const key = f.question.trim().toLowerCase()
@@ -188,6 +188,10 @@ export function blogPostingSchema(post: Post, settings: SiteSetting, pageUrl: st
     .filter((u): u is string => Boolean(u))
     .map(abs)
   const useFounder = post.authorIsFounder !== false && !isTodo(settings.founder?.name)
+  const author = typeof post.author === 'object' && post.author ? post.author : null
+  const reviewer = typeof post.reviewer === 'object' && post.reviewer ? post.reviewer : null
+  const personRef = (a: NonNullable<typeof author>) =>
+    compact({ '@type': 'Person', name: a.name, url: abs(`/insights/authors/${a.slug}`), sameAs: a.linkedin ? [a.linkedin] : undefined })
 
   return compact({
     '@context': 'https://schema.org',
@@ -198,9 +202,23 @@ export function blogPostingSchema(post: Post, settings: SiteSetting, pageUrl: st
     image: images,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt,
-    author: useFounder ? { '@id': FOUNDER_ID() } : { '@type': 'Organization', '@id': ORG_ID() },
+    author: author ? personRef(author) : useFounder ? { '@id': FOUNDER_ID() } : { '@type': 'Organization', '@id': ORG_ID() },
+    contributor: reviewer ? personRef(reviewer) : undefined,
     publisher: { '@id': ORG_ID() },
     mainEntityOfPage: abs(pageUrl),
     inLanguage: 'en',
+  })
+}
+
+/** Place schema for holy-site articles, from the visiting panel's coordinates. */
+export function placeSchema(post: Post): JsonLd | null {
+  const v = post.visiting
+  if (!v?.lat || !v?.lng) return null
+  return compact({
+    '@context': 'https://schema.org',
+    '@type': 'Place',
+    name: post.title,
+    address: v.where || undefined,
+    geo: { '@type': 'GeoCoordinates', latitude: v.lat, longitude: v.lng },
   })
 }

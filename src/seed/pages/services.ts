@@ -17,6 +17,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
         title: 'Umrah Visa for UAE Residents: 3 to 5 Working Days | umrah.ae',
         description:
           'Umrah visa processing for UAE residents with the 2026 rules explained: 30-day entry window, apply three weeks before departure, Emirates ID required. Standalone visas available. Status updates by WhatsApp.',
+        image: media.ogUmrahVisa,
       },
       layout: [
         {
@@ -90,6 +91,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
         title: 'Saudi Tourist Visa for UAE Residents | umrah.ae',
         description:
           'Multiple-entry Saudi tourist visa for UAE residents: valid a year, stays of up to 90 days, Umrah permitted. Ideal for combining pilgrimage with time in Saudi Arabia. Arranged on WhatsApp.',
+        image: media.ogSaudiVisa,
       },
       layout: [
         {
@@ -105,9 +107,8 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           title: 'When the tourist visa is the better choice',
           layout: 'twoCol',
           items: [
-            { icon: 'Compass', title: 'You want to see more of Saudi Arabia', text: 'Jeddah, AlUla, Riyadh or the Red Sea before or after Umrah. The tourist visa allows it; the Umrah visa does not.' },
+            { icon: 'Compass', title: 'You want to see more of Saudi Arabia', text: 'Jeddah, AlUla, Riyadh or the Red Sea before or after Umrah. The tourist visa is built for longer trips that take in more of the country.' },
             { icon: 'CalendarCheck', title: 'You may travel more than once this year', text: 'It is multiple entry and valid for twelve months, with stays of up to 90 days at a time.' },
-            { icon: 'Users', title: 'You are travelling with non-Muslim family', text: 'A tourist visa lets them enter the country and visit Madinah while you perform Umrah.' },
             { icon: 'Timer', title: 'Your dates are still moving', text: 'The Umrah visa has a 30-day entry window. The tourist visa gives you a year to decide.' },
           ],
         },
@@ -150,6 +151,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
         title: 'Guided Ziyarat in Makkah and Madinah, Haramain Train | umrah.ae',
         description:
           'Site-by-site guided Ziyarat in Makkah and Madinah with someone who explains why each place matters, plus Haramain high-speed train tickets and Rawdah permit guidance.',
+        image: media.ogZiyarat,
       },
       layout: [
         {
@@ -163,7 +165,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
         {
           blockType: 'siteList',
           title: 'Where we take you',
-          intro: 'Every package includes a guided day in each city. These are the places on that day, and why they matter.',
+          intro: 'The road package and Premium air include a guided day in each city, and Ziyarat can be added to any other package. These are the places on that day, and why they matter.',
           sites: [
             { name: 'Jabal al-Nour and the Cave of Hira', city: 'Makkah', significance: 'The mountain where the Prophet ﷺ received the first revelation. We stop at the base; the climb is steep and takes an hour or more each way for those who want it.', image: media.ziyaratHira },
             { name: 'Masjid Quba', city: 'Madinah', significance: 'The first mosque built in Islam, on the edge of Madinah where the Prophet ﷺ arrived from Makkah. Praying two rak’ahs here after wudu at home carries the reward of an Umrah.', image: media.ziyaratQuba },
@@ -189,7 +191,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
         },
         {
           blockType: 'packageCards',
-          title: 'Ziyarat is part of every package',
+          title: 'Add Ziyarat to any journey',
           intro: 'If you have not chosen how to travel yet, start here.',
           packages: [pkgs.air, pkgs.road],
           ctaLabel: 'Get a quote on WhatsApp',
@@ -218,6 +220,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
         title: 'School and Madrasah Umrah from the UAE | umrah.ae',
         description:
           'Structured Umrah programmes for schools and madrasahs from the UAE: a guided educational itinerary, agreed supervision ratios, coordinated paperwork, and one point of contact for the school.',
+        image: media.ogSchool,
       },
       layout: [
         {
@@ -239,7 +242,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
               'Every school Umrah is planned around the institution’s specific requirements: age-appropriate guiding, supervision ratios agreed in advance, curriculum-linked site visits, and a single point of contact for the school administration from enquiry to return. Paperwork, from consent forms and medical declarations to visa processing, is coordinated through us, not left to individual parents.',
             ),
           ]),
-          image: media.heroSchool,
+          image: media.cardGroup,
           imageSide: 'right',
           tone: 'light',
           whatsappCta: wa('Talk to us about a school trip'),
@@ -247,7 +250,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
         {
           blockType: 'stepsHowTo',
           title: 'Sample itinerary: 5 nights, 6 days',
-          intro: '3 nights in Makkah and 2 in Madinah. All Ziyarat sessions are led by a licensed guide with an educational focus, structured around the school’s curriculum requirements where specified.',
+          intro: '3 nights in Makkah and 2 in Madinah. All Ziyarat sessions are led by an experienced guide with an educational focus, structured around the school’s curriculum requirements where specified.',
           steps: [
             { icon: 'Airplane', title: 'Day 1: Depart the UAE', text: 'Fly to Jeddah or Madinah depending on itinerary direction. Transfer to the hotel, orientation and check-in.' },
             { icon: 'Mosque', title: 'Day 2: Umrah in Makkah', text: 'The group performs Umrah together with the guide. Rest and reflection in the afternoon.' },
@@ -271,7 +274,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           title: 'Safeguarding and supervision',
           layout: 'twoCol',
           items: [
-            { icon: 'Certificate', title: 'Licensed guides', text: 'Guides licensed in Saudi Arabia, experienced with young groups, alongside your own staff.' },
+            { icon: 'Certificate', title: 'Experienced guides', text: 'Guides experienced with young groups, working alongside your own staff.' },
             { icon: 'Users', title: 'Male and female supervisors', text: 'In the ratios your school specifies, on every coach and at every site.' },
             { icon: 'FirstAid', title: 'First-aid support', text: 'A trained first-aider with the group and a plan for the nearest clinic in each city.' },
             { icon: 'ChatCircleText', title: 'A 24-hour group channel', text: 'One WhatsApp channel for staff, parents and our team that stays open for the whole trip.' },
@@ -302,6 +305,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
         title: 'Group Umrah Programmes: Corporate Incentive and People of Determination | umrah.ae',
         description:
           'Tailored Umrah programmes for corporate groups and for associations supporting People of Determination: a shared 5-day sample package, bulk visa processing, accessible logistics, one point of contact.',
+        image: media.ogGroup,
       },
       layout: [
         {
@@ -384,6 +388,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
         title: 'Special Assistance for Umrah: Wheelchairs, Medical Coordination, Meet and Assist | umrah.ae',
         description:
           'Wheelchair support at airports and for Tawaf, dialysis and medical appointment coordination with licensed local providers, accessible vehicles, meet-and-assist at Jeddah and Madinah, and the Umrah kit.',
+        image: media.ogAssistance,
       },
       layout: [
         {

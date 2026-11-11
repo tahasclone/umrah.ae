@@ -16,17 +16,7 @@ const todoHotels = [
 ]
 const todoAirlines = [{ name: 'TODO: airline partner', note: 'confirm GSA relationship' }]
 
-const nextDates = (offsets: number[]) =>
-  offsets.map((days) => {
-    const d = new Date()
-    d.setDate(d.getDate() + days)
-    d.setHours(0, 0, 0, 0)
-    return d.toISOString()
-  })
-
 export async function seedPackages(payload: Payload, media: MediaMap): Promise<PackageIds> {
-  const [d1, d2, d3, d4] = nextDates([21, 42, 63, 90])
-
   const air = await payload.create({
     collection: 'packages',
     data: {
@@ -36,10 +26,10 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
       order: 1,
       summary: 'Fly from Dubai, Sharjah or Abu Dhabi, stay close to the Haram, and let us handle visas, transfers and Ziyarat.',
       answerParagraph:
-        'Umrah by Air is a complete package for pilgrims flying from the UAE: return flights, Umrah visa, hotels in Makkah and Madinah, private transfers and guided Ziyarat, planned around the number of nights you have. We book flights from Dubai International, Sharjah International and Abu Dhabi International. Makkah-first itineraries land at Jeddah; Madinah-first itineraries land at Madinah International. Tell us your preference when you enquire. Most air packages run from 5 to 10 nights and suit families, first-time pilgrims and anyone who wants the journey to be short and unhurried.',
+        'Umrah by Air is a complete package for pilgrims flying from the UAE: return flights, Umrah visa, hotels in Makkah and Madinah, private transfers and guided Ziyarat, planned around the number of nights you have. We book flights from Dubai International, Sharjah International and Abu Dhabi International. Makkah-first itineraries land at Jeddah or Taif; Madinah-first itineraries land at Madinah International. Tell us your preference when you enquire. Most air packages run from 5 to 10 nights and suit families, first-time pilgrims and anyone who wants the journey to be short and unhurried.',
       cardImage: media.cardAir,
       whatsappPrefill: PREFILL.air,
-      cardHighlights: items('Return flights and visa handled', 'Hotels chosen by distance from the Haram', 'Private transfers and Ziyarat included'),
+      cardHighlights: items('Return flights and visa handled', 'Hotels chosen by distance from the Haram', 'Private transfers, with Ziyarat available'),
       variants: [
         { traveller: 'solo', summary: 'Travelling alone? We match you with a small group for Ziyarat and keep the rest of the trip yours.' },
         { traveller: 'family', summary: 'Flights timed for children, rooms confirmed by name, and a pace that leaves room to rest.' },
@@ -52,36 +42,39 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
           bestFor: 'A sound, simple journey with the essentials done properly.',
           hotelMakkah: 'Three-star hotel',
           hotelMakkahStars: 3,
-          distanceMakkahM: 1200,
+          distanceMakkah: 'up to about 1.2 km from the Haram, with hotel shuttle',
           hotelMadinah: 'Three-star hotel',
           hotelMadinahStars: 3,
-          distanceMadinahM: 700,
+          distanceMadinah: 'within 700 m of Masjid an-Nabawi',
           transport: 'Shared coach transfers, hotel shuttle to the Haram',
-          inclusions: items('Return flights', 'Umrah visa', 'Airport transfers', 'Group Ziyarat in Makkah and Madinah', 'WhatsApp support throughout'),
+          inclusions: items('Return flights', 'Umrah visa', 'Airport transfers', 'Group Ziyarat available on request', 'WhatsApp support throughout'),
+          whatsappPrefill: 'Hello, I would like a quote for Umrah by Air from the UAE. Ref: Air-Economy',
         },
         {
           name: 'Standard',
           bestFor: 'The one most families choose: close to the Haram, quiet rooms, no rush.',
           hotelMakkah: 'Four-star hotel',
           hotelMakkahStars: 4,
-          distanceMakkahM: 700,
+          distanceMakkah: 'within 800 m of the Haram',
           hotelMadinah: 'Four-star hotel',
           hotelMadinahStars: 4,
-          distanceMadinahM: 400,
+          distanceMadinah: 'within 400 m of Masjid an-Nabawi',
           transport: 'Private transfers, walk to the Haram',
-          inclusions: items('Return flights', 'Umrah visa', 'Private airport and inter-city transfers', 'Guided Ziyarat', 'Daily breakfast', 'WhatsApp support throughout'),
+          inclusions: items('Return flights', 'Umrah visa', 'Private airport and inter-city transfers', 'Guided Ziyarat available on request', 'Daily breakfast', 'WhatsApp support throughout'),
+          whatsappPrefill: 'Hello, I would like a quote for Umrah by Air from the UAE. Ref: Air-Standard',
         },
         {
           name: 'Premium',
           bestFor: 'For those who want to step out of the lobby and into the Haram.',
           hotelMakkah: 'Five-star hotel facing the Haram',
           hotelMakkahStars: 5,
-          distanceMakkahM: 250,
+          distanceMakkah: 'within 300 m of the Haram',
           hotelMadinah: 'Five-star hotel by the Prophet’s Mosque',
           hotelMadinahStars: 5,
-          distanceMadinahM: 150,
+          distanceMadinah: 'within 200 m of Masjid an-Nabawi',
           transport: 'Private car with driver, Haramain train between cities',
           inclusions: items('Return flights, business class on request', 'Umrah visa', 'Private transfers', 'Private Ziyarat with a guide', 'Half board', 'Meet and assist at Jeddah', 'WhatsApp support throughout'),
+          whatsappPrefill: 'Hello, I would like a quote for Umrah by Air from the UAE. Ref: Air-Premium',
         },
       ],
       durations: [
@@ -157,34 +150,30 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
         'Umrah visa processing with WhatsApp status updates',
         'Hotels in Makkah and Madinah as described in your tier',
         'Airport and inter-city transfers',
-        'Guided Ziyarat in both cities',
+        'Guided Ziyarat where included in your tier (Premium), or added on request',
         'A named contact on WhatsApp for the whole trip',
       ),
       exclusions: items('Meals unless stated in your tier', 'Personal spending and laundry', 'Travel insurance (we can arrange it)', 'Haramain train unless in Premium'),
       hotelPartners: todoHotels,
       airlines: todoAirlines,
-      departures: [
-        { date: d1, label: 'Weekend departure', urgencyNote: 'Filling up', status: 'filling' },
-        { date: d2, label: 'Midweek departure', status: 'open' },
-        { date: d3, label: 'School holiday group', urgencyNote: 'Limited seats', status: 'open' },
-        { date: d4, label: 'Ten-night group', status: 'open' },
-      ],
+      // No fixed dates on the site (brief item 4): quotes and dates go through WhatsApp.
+      departures: [],
     },
   })
 
   const road = await payload.create({
     collection: 'packages',
     data: {
-      name: 'Umrah by Road',
+      name: 'Umrah by Bus',
       slug: 'by-road',
       kind: 'road',
       order: 2,
-      summary: 'One simple coach package from Dubai: 8 nights, 6 in Makkah and 2 in Madinah, with everything included.',
+      summary: 'One simple coach package from Sharjah, Dubai and Abu Dhabi: 8 nights, 6 in Makkah and 2 in Madinah, with everything included.',
       answerParagraph:
-        'Umrah by road from Dubai travels by air-conditioned coach directly to Makkah in approximately 12 to 14 hours, with scheduled rest stops, on-board meals and a licensed guide for the full journey. The package runs for 8 nights, 6 in Makkah and 2 in Madinah, and includes hotel accommodation, the Umrah visa, transfers and Ziyarat in both cities. It is one package. We have kept it simple because the road journey has a natural rhythm: six nights in Makkah is enough to perform Umrah, rest and do Ziyarat properly, and two nights in Madinah allows for the Prophet\u2019s Mosque and the surrounding sites without a hurried departure.',
+        'Umrah by road leaves from Sharjah, Dubai and Abu Dhabi by air-conditioned coach and reaches Makkah in about 36 hours, crossing into Saudi Arabia at Ghuwaifat\u2013Batha, with scheduled stops for prayer, meals and rest and a guide for the full journey. The package runs for 8 nights, 6 in Makkah and 2 in Madinah, and includes hotel accommodation, the Umrah visa, transfers and Ziyarat in both cities. It is one package. We have kept it simple because the road journey has a natural rhythm: six nights in Makkah is enough to perform Umrah, rest and do Ziyarat properly, and two nights in Madinah allows for the Prophet\u2019s Mosque and the surrounding sites without a hurried departure.',
       cardImage: media.cardRoad,
       whatsappPrefill: PREFILL.road,
-      cardHighlights: items('One coach, one hotel standard, one price', '8 nights: 6 in Makkah, 2 in Madinah', 'Rest stops, meals and a guide on board'),
+      cardHighlights: items('One coach, one hotel standard, one price', '8 nights: 6 in Makkah, 2 in Madinah', 'Rest and meal stops, and a guide on board'),
       variants: [
         { traveller: 'solo', summary: 'A sociable way to travel: you join a group of pilgrims from the first stop.' },
         { traveller: 'family', summary: 'Families sit together and we plan stops around children and older relatives.' },
@@ -196,22 +185,23 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
           split: '6 nights Makkah, 2 nights Madinah',
           note: 'There are no tiers to choose between. The coach is comfortable, air-conditioned and equipped for a long journey, and the hotel standard is fixed. Everything is included in the quote we send you on WhatsApp.',
           itinerary: [
-            { dayNumber: 1, title: 'Depart Dubai by coach', city: 'Transit', description: 'Rest stops and meals en route, timed around the prayers. Arrive Makkah late evening.' },
-            { dayNumber: 2, title: 'Umrah', city: 'Makkah', description: 'Perform Umrah on arrival or this morning, with the guide if you wish. The rest of the day is for rest.' },
-            { dayNumber: 3, title: 'Makkah Ziyarat', city: 'Makkah', description: 'Jabal al-Nour, Jabal Thawr, Mina, Arafat and Muzdalifah with a guide who explains what you are seeing.' },
-            { dayNumber: 4, title: 'Free days at the Haram', city: 'Makkah', description: 'Days 4 to 6 are yours in the Haram. Many pilgrims perform a second Umrah from Masjid Aisha.' },
-            { dayNumber: 7, title: 'Coach to Madinah', city: 'Transit', description: 'Transfer in the morning, then afternoon Ziyarat: Masjid Quba, Mount Uhud and Masjid Qiblatain. Maghrib at Masjid an-Nabawi.' },
-            { dayNumber: 8, title: 'Madinah', city: 'Madinah', description: 'Morning at Masjid an-Nabawi. Rawdah visit for those who arranged their permit in advance through the Saudi Ministry\u2019s official app.' },
-            { dayNumber: 9, title: 'Return coach to Dubai', city: 'Transit', description: 'The coach home, with the same rest stops and meals along the way.' },
+            { dayNumber: 1, title: 'Depart the UAE by coach', city: 'Transit', description: 'Boarding in Sharjah, Dubai and Abu Dhabi. Overnight on the road, with stops for prayer, meals and rest, and the border crossing at Ghuwaifat\u2013Batha.' },
+            { dayNumber: 2, title: 'Arrive in Makkah', city: 'Transit', description: 'Evening arrival and hotel check-in. Perform Umrah that night with the guide, or rest and perform it in the morning.' },
+            { dayNumber: 3, title: 'Umrah and rest', city: 'Makkah', description: 'Complete Umrah if you have not already. The rest of the day is yours.' },
+            { dayNumber: 4, title: 'Makkah Ziyarat', city: 'Makkah', description: 'Jabal al-Nour, Jabal Thawr, Mina, Arafat and Muzdalifah, with a guide who explains what you are seeing.' },
+            { dayNumber: 5, dayLabel: 'Days 5\u20137', title: 'Free days at the Haram', city: 'Makkah', description: 'Many pilgrims perform a second Umrah from Masjid Aisha.' },
+            { dayNumber: 8, title: 'Coach to Madinah', city: 'Transit', description: 'Morning departure, then afternoon Ziyarat: Masjid Quba, Mount Uhud and Masjid Qiblatain. Maghrib at Masjid an-Nabawi.' },
+            { dayNumber: 9, title: 'Madinah', city: 'Madinah', description: 'Morning at Masjid an-Nabawi. Rawdah visit for those who booked their permit in advance.' },
+            { dayNumber: 10, dayLabel: 'Days 10\u201311', title: 'Return to the UAE', city: 'Transit', description: 'Coach home with the same stops along the way, arriving in your boarding city. Exact times depend on border processing.' },
           ],
         },
       ],
       inclusions: items(
-        'Return coach travel from Dubai with scheduled rest stops and on-board meals',
+        'Return coach travel from Sharjah, Dubai or Abu Dhabi, with scheduled rest and meal stops',
         'Umrah visa processing with WhatsApp status updates',
         'Hotel accommodation in Makkah and Madinah',
-        'Hotel and inter-city transfers',
-        'Licensed guide for the full journey',
+        'Coach transfer from Makkah to Madinah',
+        'A guide for the full journey',
         'Guided Ziyarat in Makkah and Madinah',
         'A named contact on WhatsApp from departure to return',
       ),
@@ -222,8 +212,8 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
       ),
       hotelPartners: todoHotels,
       coachOperator: 'TODO: coach operator name',
-      // Road departures run on their own schedule; dates are added once confirmed,
-      // never copied from the By Air calendar. The empty state invites a WhatsApp message.
+      // Coaches run regularly; no fixed dates are published. The section's empty state
+      // sends visitors to WhatsApp for the next open dates.
       departures: [],
     },
   })
@@ -273,7 +263,7 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
       order: 5,
       summary: 'Corporate groups, associations and People of Determination. Your own dates, your own guide, your own pace.',
       answerParagraph:
-        'We arrange tailored Umrah programmes for corporate groups and for associations supporting People of Determination, welfare societies and autism support organisations. Every group is different. We plan the itinerary, the logistics and the support around your group’s specific needs, then handle visas, transport, hotels and on-ground coordination from one point of contact.',
+        'We arrange tailored Umrah programmes for corporate groups and for associations supporting People of Determination, welfare societies and autism support organisations. Every group is different. We plan the itinerary, the logistics and the support around your group’s specific needs, then handle visas, transport, hotels and on-ground coordination from one point of contact. Group programmes start from 10 travellers.',
       cardImage: media.cardGroup,
       whatsappPrefill: PREFILL.group,
       cardHighlights: items('Private group with its own guide', 'Dates and pace set by you', 'One WhatsApp contact for the organiser'),

@@ -13,7 +13,7 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
           label: 'Packages',
           children: [
             { label: 'Umrah by Air', href: '/packages/by-air', description: 'Fly from the UAE, stay near the Haram' },
-            { label: 'Umrah by Road', href: '/packages/by-road', description: 'Modern coach from Dubai, the affordable route' },
+            { label: 'Umrah by Bus', href: '/packages/by-bus', description: 'Coach from Sharjah, Dubai and Abu Dhabi' },
             { label: 'Family', href: '/packages/family', description: 'Rooms by name, a gentler pace' },
             { label: 'Ladies-Only Group', href: '/packages/ladies-group', description: 'Female guide, settled before you leave' },
             { label: 'Group Programmes', href: '/services/group-programmes', description: 'Corporate groups and People of Determination' },
@@ -47,7 +47,7 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
           title: 'Packages',
           links: [
             link('Umrah by Air', '/packages/by-air'),
-            link('Umrah by Road', '/packages/by-road'),
+            link('Umrah by Bus', '/packages/by-bus'),
             link('Family', '/packages/family'),
             link('Ladies-Only Group', '/packages/ladies-group'),
             link('Group Programmes', '/services/group-programmes'),
@@ -68,7 +68,12 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
           links: [link('About', '/about'), link('Insights', '/insights'), link('FAQs', '/faqs'), link('Contact', '/contact')],
         },
       ],
-      legalLinks: [link('Privacy Policy', '/privacy-policy'), link('Terms of Service', '/terms-of-service')],
+      legalLinks: [
+        link('Privacy Policy', '/privacy-policy'),
+        link('Terms of Service', '/terms-of-service'),
+        // Published together with the booking-terms page once the lawyer signs off
+        ...(process.env.SEED_BOOKING_TERMS === 'true' ? [link('Booking Terms', '/booking-terms')] : []),
+      ],
       copyright: `© ${new Date().getFullYear()} Across Gulf Voyages Travel and Tourism LLC, trading as umrah.ae. All rights reserved.`,
       showLicence: true,
       whatsappCtaLabel: 'Chat on WhatsApp',
@@ -91,10 +96,7 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
         defaultPrefill: PREFILL.default,
         hoursNote: 'A person replies, usually within the hour, 9am to 9pm Gulf time.',
       },
-      openingHours: [
-        { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '18:00' },
-        { days: ['Saturday'], opens: '10:00', closes: '16:00' },
-      ],
+      openingHours: [{ days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '18:00' }],
       // Only accounts that actually exist; X and YouTube are not set up.
       // Nulls are explicit because updateGlobal merges into any previously seeded values.
       socials: {

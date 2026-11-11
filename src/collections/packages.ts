@@ -108,7 +108,12 @@ export const Packages: CollectionConfig = {
               fields: [
                 { name: 'hotelMakkah', type: 'text', admin: { width: '50%' } },
                 { name: 'hotelMakkahStars', type: 'number', min: 1, max: 5, admin: { width: '25%' } },
-                { name: 'distanceMakkahM', type: 'number', label: 'Distance to Haram (m)', admin: { width: '25%' } },
+                {
+                  name: 'distanceMakkah',
+                  type: 'text',
+                  label: 'Distance line (Makkah)',
+                  admin: { width: '25%', description: 'e.g. "within 800 m of the Haram". Ranges, not exact metres.' },
+                },
               ],
             },
             {
@@ -116,7 +121,12 @@ export const Packages: CollectionConfig = {
               fields: [
                 { name: 'hotelMadinah', type: 'text', admin: { width: '50%' } },
                 { name: 'hotelMadinahStars', type: 'number', min: 1, max: 5, admin: { width: '25%' } },
-                { name: 'distanceMadinahM', type: 'number', label: 'Distance to Masjid Nabawi (m)', admin: { width: '25%' } },
+                {
+                  name: 'distanceMadinah',
+                  type: 'text',
+                  label: 'Distance line (Madinah)',
+                  admin: { width: '25%', description: 'e.g. "within 400 m of Masjid an-Nabawi".' },
+                },
               ],
             },
             { name: 'transport', type: 'text' },
@@ -155,8 +165,13 @@ export const Packages: CollectionConfig = {
                 {
                   type: 'row',
                   fields: [
-                    { name: 'dayNumber', type: 'number', required: true, admin: { width: '15%' } },
-                    { name: 'title', type: 'text', required: true, admin: { width: '55%' } },
+                    { name: 'dayNumber', type: 'number', required: true, admin: { width: '10%' } },
+                    {
+                      name: 'dayLabel',
+                      type: 'text',
+                      admin: { width: '15%', description: 'Overrides "Day N", e.g. "Days 5–7".' },
+                    },
+                    { name: 'title', type: 'text', required: true, admin: { width: '45%' } },
                     {
                       name: 'city',
                       type: 'select',

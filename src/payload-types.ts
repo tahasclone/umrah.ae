@@ -70,6 +70,7 @@ export interface Config {
     pages: Page;
     packages: Package;
     posts: Post;
+    authors: Author;
     faqs: Faq;
     testimonials: Testimonial;
     media: Media;
@@ -85,6 +86,7 @@ export interface Config {
     pages: PagesSelect<false> | PagesSelect<true>;
     packages: PackagesSelect<false> | PackagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
+    authors: AuthorsSelect<false> | AuthorsSelect<true>;
     faqs: FaqsSelect<false> | FaqsSelect<true>;
     testimonials: TestimonialsSelect<false> | TestimonialsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
@@ -103,11 +105,13 @@ export interface Config {
     header: Header;
     footer: Footer;
     siteSettings: SiteSetting;
+    insightsHub: InsightsHub;
   };
   globalsSelect: {
     header: HeaderSelect<false> | HeaderSelect<true>;
     footer: FooterSelect<false> | FooterSelect<true>;
     siteSettings: SiteSettingsSelect<false> | SiteSettingsSelect<true>;
+    insightsHub: InsightsHubSelect<false> | InsightsHubSelect<true>;
   };
   locale: null;
   widgets: {
@@ -438,10 +442,16 @@ export interface Package {
         bestFor?: string | null;
         hotelMakkah?: string | null;
         hotelMakkahStars?: number | null;
-        distanceMakkahM?: number | null;
+        /**
+         * e.g. "within 800 m of the Haram". Ranges, not exact metres.
+         */
+        distanceMakkah?: string | null;
         hotelMadinah?: string | null;
         hotelMadinahStars?: number | null;
-        distanceMadinahM?: number | null;
+        /**
+         * e.g. "within 400 m of Masjid an-Nabawi".
+         */
+        distanceMadinah?: string | null;
         transport?: string | null;
         inclusions?:
           | {
@@ -471,6 +481,10 @@ export interface Package {
         itinerary?:
           | {
               dayNumber: number;
+              /**
+               * Overrides "Day N", e.g. "Days 5–7".
+               */
+              dayLabel?: string | null;
               title: string;
               city?: ('Makkah' | 'Madinah' | 'Transit' | 'Jeddah') | null;
               description?: string | null;
@@ -719,6 +733,12 @@ export interface Faq {
       )[]
     | null;
   /**
+   * Groups the question under a heading on the /faqs hub.
+   */
+  category?:
+    | ('visas' | 'booking' | 'air' | 'bus' | 'families' | 'ladies' | 'schools' | 'groups' | 'assistance' | 'contact')
+    | null;
+  /**
    * Show in the homepage top-six.
    */
   featured?: boolean | null;
@@ -738,7 +758,7 @@ export interface InsightsTeaserBlock {
   title?: string | null;
   intro?: string | null;
   limit?: number | null;
-  category?: ('guides' | 'visa' | 'planning' | 'spiritual') | null;
+  section?: ('planning' | 'madinah' | 'makkah' | 'beyond') | null;
   id?: string | null;
   blockName?: string | null;
   blockType: 'insightsTeaser';
@@ -948,6 +968,10 @@ export interface FeatureListBlock {
           | null;
         title: string;
         text: string;
+        /**
+         * Optional: makes the item a link (used on the hub pages).
+         */
+        href?: string | null;
         id?: string | null;
       }[]
     | null;
@@ -1040,7 +1064,11 @@ export interface Post {
   title: string;
   slug: string;
   /**
-   * One or two sentences. Also used as the meta description if none is set.
+   * One or two sentences shown under the headline, larger and italic.
+   */
+  standfirst?: string | null;
+  /**
+   * The one-line standfirst on cards. Also the meta description if none is set.
    */
   excerpt?: string | null;
   body: {
@@ -1059,15 +1087,65 @@ export interface Post {
     [k: string]: unknown;
   };
   featuredImage?: (number | null) | Media;
-  category?: ('guides' | 'visa' | 'planning' | 'spiritual') | null;
+  /**
+   * One section per article. Articles can move sections without a redirect.
+   */
+  section: 'planning' | 'madinah' | 'makkah' | 'beyond';
+  /**
+   * Order within the section (lowest first), e.g. the order pilgrims visit the sites.
+   */
+  sortOrder?: number | null;
+  /**
+   * Show as the featured story at the top of /insights.
+   */
+  featured?: boolean | null;
+  /**
+   * Show in the "In season" row on /insights (Ramadan, winter and so on).
+   */
+  seasonal?: boolean | null;
+  /**
+   * Articles with a future date stay hidden until that date.
+   */
   publishedAt?: string | null;
   readingMinutes?: number | null;
+  author?: (number | null) | Author;
   /**
-   * Attribute to the founder (from Site Settings).
+   * Religious reviewer, shown as "Reviewed by".
+   */
+  reviewer?: (number | null) | Author;
+  /**
+   * Fallback byline when no author is picked: attribute to the founder.
    */
   authorIsFounder?: boolean | null;
+  visiting?: {
+    where?: string | null;
+    gettingThere?: string | null;
+    bestTime?: string | null;
+    timeNeeded?: string | null;
+    goodToKnow?: string | null;
+    /**
+     * For Place structured data.
+     */
+    lat?: number | null;
+    lng?: number | null;
+    /**
+     * Short paragraph above the WhatsApp button.
+     */
+    packagesNote?: string | null;
+  };
+  articleFaqs?:
+    | {
+        question: string;
+        answer: string;
+        id?: string | null;
+      }[]
+    | null;
   /**
-   * WhatsApp message for the CTA at the end of this article.
+   * Related reading, chosen by hand. Falls back to the section order.
+   */
+  related?: (number | Post)[] | null;
+  /**
+   * WhatsApp message for this article. Leave empty for the automatic per-article message with its Ref code.
    */
   whatsappPrefill?: string | null;
   meta?: {
@@ -1078,6 +1156,33 @@ export interface Post {
      */
     image?: (number | null) | Media;
   };
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Article authors and religious reviewers. Linked from every Insights byline.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "authors".
+ */
+export interface Author {
+  id: number;
+  name: string;
+  slug: string;
+  /**
+   * Shown under the name, e.g. "Founder, umrah.ae" or "Religious reviewer".
+   */
+  role?: string | null;
+  photo?: (number | null) | Media;
+  bio?: string | null;
+  /**
+   * Qualifications and experience, shown on the author page.
+   */
+  credentials?: string | null;
+  /**
+   * Optional profile URL, used in the byline schema.
+   */
+  linkedin?: string | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -1113,6 +1218,9 @@ export interface FormSubmission {
   phone: string;
   travellerType?: string | null;
   service?: string | null;
+  travelMonth?: string | null;
+  travellers?: number | null;
+  boardingCity?: string | null;
   message?: string | null;
   consent?: boolean | null;
   sourcePage?: string | null;
@@ -1180,6 +1288,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'posts';
         value: number | Post;
+      } | null)
+    | ({
+        relationTo: 'authors';
+        value: number | Author;
       } | null)
     | ({
         relationTo: 'faqs';
@@ -1434,7 +1546,7 @@ export interface InsightsTeaserBlockSelect<T extends boolean = true> {
   title?: T;
   intro?: T;
   limit?: T;
-  category?: T;
+  section?: T;
   id?: T;
   blockName?: T;
 }
@@ -1534,6 +1646,7 @@ export interface FeatureListBlockSelect<T extends boolean = true> {
         icon?: T;
         title?: T;
         text?: T;
+        href?: T;
         id?: T;
       };
   footnote?: T;
@@ -1628,10 +1741,10 @@ export interface PackagesSelect<T extends boolean = true> {
         bestFor?: T;
         hotelMakkah?: T;
         hotelMakkahStars?: T;
-        distanceMakkahM?: T;
+        distanceMakkah?: T;
         hotelMadinah?: T;
         hotelMadinahStars?: T;
-        distanceMadinahM?: T;
+        distanceMadinah?: T;
         transport?: T;
         inclusions?:
           | T
@@ -1653,6 +1766,7 @@ export interface PackagesSelect<T extends boolean = true> {
           | T
           | {
               dayNumber?: T;
+              dayLabel?: T;
               title?: T;
               city?: T;
               description?: T;
@@ -1709,13 +1823,39 @@ export interface PackagesSelect<T extends boolean = true> {
 export interface PostsSelect<T extends boolean = true> {
   title?: T;
   slug?: T;
+  standfirst?: T;
   excerpt?: T;
   body?: T;
   featuredImage?: T;
-  category?: T;
+  section?: T;
+  sortOrder?: T;
+  featured?: T;
+  seasonal?: T;
   publishedAt?: T;
   readingMinutes?: T;
+  author?: T;
+  reviewer?: T;
   authorIsFounder?: T;
+  visiting?:
+    | T
+    | {
+        where?: T;
+        gettingThere?: T;
+        bestTime?: T;
+        timeNeeded?: T;
+        goodToKnow?: T;
+        lat?: T;
+        lng?: T;
+        packagesNote?: T;
+      };
+  articleFaqs?:
+    | T
+    | {
+        question?: T;
+        answer?: T;
+        id?: T;
+      };
+  related?: T;
   whatsappPrefill?: T;
   meta?:
     | T
@@ -1729,12 +1869,28 @@ export interface PostsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "authors_select".
+ */
+export interface AuthorsSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  role?: T;
+  photo?: T;
+  bio?: T;
+  credentials?: T;
+  linkedin?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "faqs_select".
  */
 export interface FaqsSelect<T extends boolean = true> {
   question?: T;
   answer?: T;
   pageKeys?: T;
+  category?: T;
   featured?: T;
   order?: T;
   updatedAt?: T;
@@ -1850,6 +2006,9 @@ export interface FormSubmissionsSelect<T extends boolean = true> {
   phone?: T;
   travellerType?: T;
   service?: T;
+  travelMonth?: T;
+  travellers?: T;
+  boardingCity?: T;
   message?: T;
   consent?: T;
   sourcePage?: T;
@@ -2197,6 +2356,91 @@ export interface SiteSetting {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "insightsHub".
+ */
+export interface InsightsHub {
+  id: number;
+  /**
+   * The four hand-picked cards in "Planning your Umrah", in the order set here.
+   */
+  planningPicks?: (number | Post)[] | null;
+  /**
+   * Introduction at the top of /insights/madinah.
+   */
+  madinahIntro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  /**
+   * Introduction at the top of /insights/makkah.
+   */
+  makkahIntro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  /**
+   * Introduction at the top of /insights/planning.
+   */
+  planningIntro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  /**
+   * Introduction at the top of /insights/beyond.
+   */
+  beyondIntro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "header_select".
  */
 export interface HeaderSelect<T extends boolean = true> {
@@ -2372,6 +2616,20 @@ export interface SiteSettingsSelect<T extends boolean = true> {
         enabled?: T;
         text?: T;
       };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "insightsHub_select".
+ */
+export interface InsightsHubSelect<T extends boolean = true> {
+  planningPicks?: T;
+  madinahIntro?: T;
+  makkahIntro?: T;
+  planningIntro?: T;
+  beyondIntro?: T;
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

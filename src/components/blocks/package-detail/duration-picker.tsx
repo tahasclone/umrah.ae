@@ -69,7 +69,7 @@ export function DurationPicker({ pkg, fallbackPrefill }: DurationPickerProps) {
                     className="absolute top-1.5 -left-[calc(1.5rem+5px)] h-2.5 w-2.5 rounded-full bg-copper ring-4 ring-surface-raised md:-left-[calc(2rem+5px)]"
                   />
                   <p className="t-small font-medium text-copper">
-                    Day {day.dayNumber}
+                    {day.dayLabel || `Day ${day.dayNumber}`}
                     {day.city ? ` · ${day.city}` : ''}
                   </p>
                   <h3 className="t-h3 mt-1 text-lg md:text-xl">{day.title}</h3>
