@@ -14,7 +14,15 @@ const todoHotels = [
   { name: 'TODO: Makkah hotel partner', city: 'Makkah' as const, stars: 5, note: 'confirm contracted rate' },
   { name: 'TODO: Madinah hotel partner', city: 'Madinah' as const, stars: 5, note: 'confirm contracted rate' },
 ]
-const todoAirlines = [{ name: 'TODO: airline partner', note: 'confirm GSA relationship' }]
+const airlines = [
+  { name: 'Emirates' },
+  { name: 'Etihad' },
+  { name: 'Saudia' },
+  { name: 'flydubai' },
+  { name: 'Air Arabia' },
+  { name: 'flynas' },
+  { name: 'flyadeal' },
+]
 
 export async function seedPackages(payload: Payload, media: MediaMap): Promise<PackageIds> {
   const air = await payload.create({
@@ -88,7 +96,8 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
             { dayNumber: 2, title: 'Umrah and rest', city: 'Makkah', description: 'Complete Umrah with the group or on your own. The rest of the day is yours.' },
             { dayNumber: 3, title: 'Makkah Ziyarat', city: 'Makkah', description: 'Jabal al-Nour, Jabal Thawr, Mina, Arafat and Muzdalifah with a guide who explains what you are seeing.' },
             { dayNumber: 4, title: 'Travel to Madinah, Madinah Ziyarat', city: 'Madinah', description: 'Morning train or car to Madinah, then Masjid Quba, Masjid Qiblatain and Mount Uhud in the afternoon. Maghrib at the Prophet’s Mosque.' },
-            { dayNumber: 5, title: 'Return home', city: 'Madinah', description: 'Fajr and a quiet morning at Masjid an-Nabawi, then transfer to Madinah airport and fly back to the UAE.' },
+            { dayNumber: 5, title: 'Madinah', city: 'Madinah', description: 'Morning at Masjid an-Nabawi, the Rawdah for those with permits, and an unhurried afternoon in the city.' },
+            { dayNumber: 6, title: 'Return home', city: 'Madinah', description: 'Fajr and a quiet morning at Masjid an-Nabawi, then transfer to Madinah airport and fly back to the UAE.' },
           ],
         },
         {
@@ -155,7 +164,7 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
       ),
       exclusions: items('Meals unless stated in your tier', 'Personal spending and laundry', 'Travel insurance (we can arrange it)', 'Haramain train unless in Premium'),
       hotelPartners: todoHotels,
-      airlines: todoAirlines,
+      airlines,
       // No fixed dates on the site (brief item 4): quotes and dates go through WhatsApp.
       departures: [],
     },
@@ -170,7 +179,7 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
       order: 2,
       summary: 'One simple coach package from Sharjah, Dubai and Abu Dhabi: 8 nights, 6 in Makkah and 2 in Madinah, with everything included.',
       answerParagraph:
-        'Umrah by road leaves from Sharjah, Dubai and Abu Dhabi by air-conditioned coach and reaches Makkah in about 36 hours, crossing into Saudi Arabia at Ghuwaifat\u2013Batha, with scheduled stops for prayer, meals and rest and a guide for the full journey. The package runs for 8 nights, 6 in Makkah and 2 in Madinah, and includes hotel accommodation, the Umrah visa, transfers and Ziyarat in both cities. It is one package. We have kept it simple because the road journey has a natural rhythm: six nights in Makkah is enough to perform Umrah, rest and do Ziyarat properly, and two nights in Madinah allows for the Prophet\u2019s Mosque and the surrounding sites without a hurried departure.',
+        'Umrah by bus leaves from Sharjah, Dubai and Abu Dhabi by air-conditioned coach and reaches Makkah in about 36 hours, crossing into Saudi Arabia at Ghuwaifat\u2013Batha, with scheduled stops for prayer, meals and rest and a guide for the full journey. The package runs for 8 nights, 6 in Makkah and 2 in Madinah, and includes hotel accommodation, the Umrah visa, transfers and Ziyarat in both cities. It is one package. We have kept it simple because the bus journey has a natural rhythm: six nights in Makkah is enough to perform Umrah, rest and do Ziyarat properly, and two nights in Madinah allows for the Prophet\u2019s Mosque and the surrounding sites without a hurried departure.',
       cardImage: media.cardRoad,
       whatsappPrefill: PREFILL.road,
       cardHighlights: items('One coach, one hotel standard, one price', '8 nights: 6 in Makkah, 2 in Madinah', 'Rest and meal stops, and a guide on board'),
@@ -181,11 +190,11 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
       durations: [
         {
           nights: 8,
-          label: 'The road package',
+          label: 'The bus package',
           split: '6 nights Makkah, 2 nights Madinah',
-          note: 'There are no tiers to choose between. The coach is comfortable, air-conditioned and equipped for a long journey, and the hotel standard is fixed. Everything is included in the quote we send you on WhatsApp.',
+          note: 'There are no tiers to choose between. The coach is comfortable, air-conditioned and equipped for a long journey, and the hotel standard is fixed. Everything listed below is included in the quote we send you on WhatsApp.',
           itinerary: [
-            { dayNumber: 1, title: 'Depart the UAE by coach', city: 'Transit', description: 'Boarding in Sharjah, Dubai and Abu Dhabi. Overnight on the road, with stops for prayer, meals and rest, and the border crossing at Ghuwaifat\u2013Batha.' },
+            { dayNumber: 1, title: 'Depart the UAE by coach', city: 'Transit', description: 'Boarding in Sharjah, Dubai and Abu Dhabi. Overnight on the bus, with stops for prayer, meals and rest, and the border crossing at Ghuwaifat\u2013Batha.' },
             { dayNumber: 2, title: 'Arrive in Makkah', city: 'Transit', description: 'Evening arrival and hotel check-in. Perform Umrah that night with the guide, or rest and perform it in the morning.' },
             { dayNumber: 3, title: 'Umrah and rest', city: 'Makkah', description: 'Complete Umrah if you have not already. The rest of the day is yours.' },
             { dayNumber: 4, title: 'Makkah Ziyarat', city: 'Makkah', description: 'Jabal al-Nour, Jabal Thawr, Mina, Arafat and Muzdalifah, with a guide who explains what you are seeing.' },
@@ -206,6 +215,7 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
         'A named contact on WhatsApp from departure to return',
       ),
       exclusions: items(
+        'Meals during the coach journey are not included. We stop at convenient points along the way for rest and meals.',
         'Personal spending',
         'Travel insurance, available on request',
         'Rawdah visit permit: this must be booked by each passenger individually through the Saudi Ministry\u2019s official app before travel. We can answer questions about the process but cannot book it on your behalf.',
@@ -227,12 +237,12 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
       order: 3,
       summary: 'Rooms confirmed by name, a gentler pace, and support for children and older relatives.',
       answerParagraph:
-        'Our family packages take either the air or road journey and reshape it around who is travelling: connecting rooms or a quad room confirmed before departure, a cot where needed, shorter Ziyarat days, flexible prayer timings, and wheelchair or medical support for older relatives. Family rates are per room, not per head.',
+        'Our family packages take either the air or bus journey and reshape it around who is travelling: connecting rooms or a quad room confirmed before departure, a cot where needed, shorter Ziyarat days, flexible prayer timings, and wheelchair or medical support for older relatives. Family rates are per room, not per head.',
       cardImage: media.heroFamily,
       whatsappPrefill: PREFILL.family,
       cardHighlights: items('Connecting rooms and cots arranged', 'Slower pace with rest built in', 'Support for elderly relatives'),
       hotelPartners: todoHotels,
-      airlines: todoAirlines,
+      airlines,
     },
   })
 
@@ -250,7 +260,7 @@ export async function seedPackages(payload: Payload, media: MediaMap): Promise<P
       whatsappPrefill: PREFILL.ladies,
       cardHighlights: items('Female guide for the whole trip', 'Rooms confirmed by name before travel', 'Family contact protocol'),
       hotelPartners: todoHotels,
-      airlines: todoAirlines,
+      airlines,
     },
   })
 

@@ -20,12 +20,6 @@ export const metadata: Metadata = {
   alternates: { canonical: '/insights' },
 }
 
-const CHIPS = [
-  { label: 'Planning', href: '#planning' },
-  { label: 'Madinah', href: '#madinah' },
-  { label: 'Makkah', href: '#makkah' },
-  { label: 'Beyond', href: '#beyond' },
-]
 
 function CityRow({ id, title, posts, moreHref, moreLabel }: { id: string; title: string; posts: Post[]; moreHref: string; moreLabel: string }) {
   if (!posts.length) return null
@@ -68,9 +62,21 @@ export default async function InsightsPage() {
     postsInSection('planning', 4),
   ])
   const featured = featuredRes.docs[0] ?? null
+  // The featured story never repeats in the rows below it.
+  const notFeatured = (list: Post[]) => list.filter((p) => p.id !== featured?.id)
   const planningPicks = (hub.planningPicks || []).filter((p): p is Post => typeof p === 'object' && p !== null)
-  const planning = planningPicks.length ? planningPicks.slice(0, 4) : planningAll
-  const seasonal = seasonalRes.docs
+  const planning = notFeatured(planningPicks.length ? planningPicks.slice(0, 4) : planningAll)
+  const madinahRow = notFeatured(madinah)
+  const makkahRow = notFeatured(makkah)
+  const beyondRow = notFeatured(beyond)
+  const seasonal = notFeatured(seasonalRes.docs)
+  // Chips only for sections that actually render, so none of them lead nowhere.
+  const chips = [
+    planning.length ? { label: 'Planning', href: '#planning' } : null,
+    madinahRow.length ? { label: 'Madinah', href: '#madinah' } : null,
+    makkahRow.length ? { label: 'Makkah', href: '#makkah' } : null,
+    beyondRow.length ? { label: 'Beyond', href: '#beyond' } : null,
+  ].filter((c): c is { label: string; href: string } => c !== null)
   const crumbs = [
     { label: 'Home', href: '/' },
     { label: 'Insights', href: '/insights' },
@@ -89,7 +95,7 @@ export default async function InsightsPage() {
             A guide to the holy sites and to planning Umrah from the UAE, arranged like a guidebook: by place and by task.
           </p>
           <nav aria-label="Insights sections" className="mt-7 flex flex-wrap gap-2">
-            {CHIPS.map((chip) => (
+            {chips.map((chip) => (
               <a
                 key={chip.href}
                 href={chip.href}
@@ -128,10 +134,10 @@ export default async function InsightsPage() {
         </Section>
       )}
 
-      <CityRow id="madinah" title="Madinah" posts={madinah} moreHref="/insights/madinah" moreLabel="All of Madinah" />
-      <CityRow id="makkah" title="Makkah" posts={makkah} moreHref="/insights/makkah" moreLabel="All of Makkah" />
+      <CityRow id="madinah" title="Madinah" posts={madinahRow} moreHref="/insights/madinah" moreLabel="All of Madinah" />
+      <CityRow id="makkah" title="Makkah" posts={makkahRow} moreHref="/insights/makkah" moreLabel="All of Makkah" />
 
-      {beyond.length > 0 && (
+      {beyondRow.length > 0 && (
         <Section id="beyond" tight>
           <div className="flex items-end justify-between gap-4">
             <h2 className="t-h2">{SECTION_TITLE.beyond}</h2>
@@ -140,7 +146,7 @@ export default async function InsightsPage() {
             </Link>
           </div>
           <ul className="mt-8 grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-3">
-            {beyond.map((post, index) => (
+            {beyondRow.map((post, index) => (
               <Reveal key={post.id} as="li" delay={index * 0.06}>
                 <ArticleCard post={post} />
               </Reveal>

@@ -16,7 +16,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
       meta: {
         title: 'Umrah Visa for UAE Residents: 3 to 5 Working Days | umrah.ae',
         description:
-          'Umrah visa processing for UAE residents with the 2026 rules explained: 30-day entry window, apply three weeks before departure, Emirates ID required. Standalone visas available. Status updates by WhatsApp.',
+          'Umrah visa for UAE residents in 3 to 5 working days: 2026 rules explained, 30-day entry window, Emirates ID required. Updates on WhatsApp.',
         image: media.ogUmrahVisa,
       },
       layout: [
@@ -90,7 +90,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
       meta: {
         title: 'Saudi Tourist Visa for UAE Residents | umrah.ae',
         description:
-          'Multiple-entry Saudi tourist visa for UAE residents: valid a year, stays of up to 90 days, Umrah permitted. Ideal for combining pilgrimage with time in Saudi Arabia. Arranged on WhatsApp.',
+          'Multiple-entry Saudi tourist visa for UAE residents: valid a year, stays up to 90 days, Umrah permitted. Arranged on WhatsApp.',
         image: media.ogSaudiVisa,
       },
       layout: [
@@ -150,7 +150,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
       meta: {
         title: 'Guided Ziyarat in Makkah and Madinah, Haramain Train | umrah.ae',
         description:
-          'Site-by-site guided Ziyarat in Makkah and Madinah with someone who explains why each place matters, plus Haramain high-speed train tickets and Rawdah permit guidance.',
+          'Guided Ziyarat in Makkah and Madinah with a guide who explains why each place matters, plus Haramain train tickets and Rawdah permit guidance.',
         image: media.ogZiyarat,
       },
       layout: [
@@ -165,7 +165,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
         {
           blockType: 'siteList',
           title: 'Where we take you',
-          intro: 'The road package and Premium air include a guided day in each city, and Ziyarat can be added to any other package. These are the places on that day, and why they matter.',
+          intro: 'The bus package includes a guided day in each city, and Ziyarat can be added to any other package. These are the places on that day, and why they matter.',
           sites: [
             { name: 'Jabal al-Nour and the Cave of Hira', city: 'Makkah', significance: 'The mountain where the Prophet ﷺ received the first revelation. We stop at the base; the climb is steep and takes an hour or more each way for those who want it.', image: media.ziyaratHira },
             { name: 'Masjid Quba', city: 'Madinah', significance: 'The first mosque built in Islam, on the edge of Madinah where the Prophet ﷺ arrived from Makkah. Praying two rak’ahs here after wudu at home carries the reward of an Umrah.', image: media.ziyaratQuba },
@@ -219,7 +219,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
       meta: {
         title: 'School and Madrasah Umrah from the UAE | umrah.ae',
         description:
-          'Structured Umrah programmes for schools and madrasahs from the UAE: a guided educational itinerary, agreed supervision ratios, coordinated paperwork, and one point of contact for the school.',
+          'Structured Umrah programmes for schools and madrasahs from the UAE: educational Ziyarat, agreed supervision and one point of contact for the school.',
         image: media.ogSchool,
       },
       layout: [
@@ -304,7 +304,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
       meta: {
         title: 'Group Umrah Programmes: Corporate Incentive and People of Determination | umrah.ae',
         description:
-          'Tailored Umrah programmes for corporate groups and for associations supporting People of Determination: a shared 5-day sample package, bulk visa processing, accessible logistics, one point of contact.',
+          'Tailored Umrah for corporate groups and People of Determination: a 5-day sample package, bulk visas, accessible logistics, one point of contact.',
         image: media.ogGroup,
       },
       layout: [
@@ -387,7 +387,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
       meta: {
         title: 'Special Assistance for Umrah: Wheelchairs, Medical Coordination, Meet and Assist | umrah.ae',
         description:
-          'Wheelchair support at airports and for Tawaf, dialysis and medical appointment coordination with licensed local providers, accessible vehicles, meet-and-assist at Jeddah and Madinah, and the Umrah kit.',
+          'Wheelchairs at airports and for Tawaf, medical and dialysis coordination, accessible vehicles and meet-and-assist at Jeddah and Madinah.',
         image: media.ogAssistance,
       },
       layout: [

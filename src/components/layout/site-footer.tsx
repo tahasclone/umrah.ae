@@ -91,9 +91,9 @@ export function SiteFooter({ footer, settings }: SiteFooterProps) {
             <p className="flex items-start gap-2.5">
               <Clock size={18} weight="light" className="mt-0.5 shrink-0 text-copper" aria-hidden />
               <span>
-                {hours.days?.length ? `${hours.days[0]} to ${hours.days[hours.days.length - 1]}, ` : ''}
+                Office: {hours.days?.length ? `${hours.days[0]} to ${hours.days[hours.days.length - 1]}, ` : ''}
                 {hours.opens} to {hours.closes}
-                {settings.whatsapp?.hoursNote ? <span className="block text-on-dark-muted/80">{settings.whatsapp.hoursNote}</span> : null}
+                <span className="block text-on-dark-muted/80">WhatsApp: replies daily, 9am to 9pm Gulf time</span>
               </span>
             </p>
           )}

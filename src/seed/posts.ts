@@ -175,7 +175,7 @@ export async function seedPosts(payload: Payload, media: MediaMap) {
           'If you are still deciding on dates, our ',
           'Umrah by Air',
           '/packages/by-air',
-          ' page sets out how the Madinah days usually fall, and the road package works the same way.',
+          ' page sets out how the Madinah days usually fall, and the bus package works the same way.',
         ),
         paragraphWithLink(
           'Rawdah permits are one part of a good Madinah visit. Our ',
@@ -195,7 +195,7 @@ export async function seedPosts(payload: Payload, media: MediaMap) {
       slug: 'irshad-ali-khan',
       role: 'Founder, umrah.ae',
       photo: media.founder,
-      bio: 'Irshad Ali Khan has spent thirty-three years in travel across the UAE, Oman, Saudi Arabia and India, and has worked in Umrah tourism since the early 2000s.',
+      bio: 'Irshad Ali Khan has spent thirty-four years in travel across the UAE, Oman, Saudi Arabia and India, and has worked in Umrah tourism since the early 2000s.',
       credentials:
         'Former head of sales for Saudia across the UAE and Oman. Founder of Across Gulf Voyages Travel and Tourism LLC, a DET-licensed Dubai travel agency (licence no. 1566795).',
       linkedin: 'https://www.linkedin.com/in/irshadalikhan/',

@@ -62,7 +62,7 @@ export async function seedPackagePages(payload: Payload, media: MediaMap, pkgs: 
       meta: {
         title: 'Umrah by Bus from Dubai, Sharjah and Abu Dhabi | umrah.ae',
         description:
-          'Umrah by air-conditioned coach from Sharjah, Dubai and Abu Dhabi: one 8-night package, 6 nights in Makkah and 2 in Madinah, with visa, hotels, Ziyarat and a guide included. About 36 hours each way.',
+          'Umrah by coach from Sharjah, Dubai and Abu Dhabi: one 8-night package with visa, hotels, Ziyarat and a guide included. About 36 hours each way.',
         image: media.ogByBus,
       },
       layout: [
@@ -107,7 +107,7 @@ export async function seedPackagePages(payload: Payload, media: MediaMap, pkgs: 
       meta: {
         title: 'Family Umrah Packages from the UAE | umrah.ae',
         description:
-          'Umrah for families: connecting rooms and cots confirmed before travel, a gentler pace, shorter Ziyarat days, and support for elderly relatives. Rates per room, quotes on WhatsApp.',
+          'Umrah for families: connecting rooms confirmed before travel, a gentler pace and support for elderly relatives. Rates per room, quotes on WhatsApp.',
         image: media.ogFamily,
       },
       layout: [
@@ -136,7 +136,7 @@ export async function seedPackagePages(payload: Payload, media: MediaMap, pkgs: 
             { icon: 'Bed', title: 'Rooms that work', text: 'Connecting rooms, quad rooms or a cot, agreed with the hotel and confirmed to you in writing before you pay a deposit. Not on arrival.' },
             { icon: 'Clock', title: 'A slower rhythm', text: 'Later starts, shorter Ziyarat days, and rest built into the plan. Prayer times are flexible when a child needs a nap.' },
             { icon: 'HandHeart', title: 'Support for older relatives', text: 'Wheelchairs at airports and for Tawaf, ground-floor or lift-access rooms, and medical coordination where it is needed.' },
-            { icon: 'Airplane', title: 'Air or road, your choice', text: 'Families with young children usually fly. Larger families sometimes prefer the coach. We shape either around you.' },
+            { icon: 'Airplane', title: 'Air or bus, your choice', text: 'Families with young children usually fly. Larger families sometimes prefer the coach. We shape either around you.' },
           ],
         },
         {
@@ -180,7 +180,7 @@ export async function seedPackagePages(payload: Payload, media: MediaMap, pkgs: 
       meta: {
         title: 'Ladies-Only Umrah Group from the UAE | umrah.ae',
         description:
-          'Umrah for women travelling without a mahram: a female guide for the whole trip, rooms confirmed by name before departure, and a clear family contact protocol. Quotes on WhatsApp.',
+          'Umrah for women travelling without a mahram: a female guide throughout, rooms confirmed by name, and a clear family contact protocol.',
         image: media.ogLadies,
       },
       layout: [

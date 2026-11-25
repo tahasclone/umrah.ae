@@ -41,7 +41,7 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
     slug: 'footer',
     data: {
       blurb:
-        'A licensed Dubai travel agency for pilgrims across all seven emirates. Umrah by air and road, family and ladies-only groups, visas, Ziyarat and special assistance. Quotes on WhatsApp.',
+        'A licensed Dubai travel agency for pilgrims across all seven emirates. Umrah by air and bus, family and ladies-only groups, visas, Ziyarat and special assistance. Quotes on WhatsApp.',
       columns: [
         {
           title: 'Packages',
@@ -114,10 +114,10 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
         jobTitle: 'Founder, umrah.ae',
         photo: media.founder,
         shortBio:
-          'Irshad Ali Khan has spent thirty-three years in travel across the UAE, Oman, Saudi Arabia and India. He started in corporate travel in Chennai in 1992 and went on to head sales for Saudia across the UAE and Oman, one of the highest-volume corridors in the region, learning the corporate, retail and airline sides of the industry from the inside. Umrah has been part of his work since the early 2000s, and it taught him what nothing else in the industry could: the weight of responsibility that comes with facilitating an act of faith. umrah.ae is that experience, applied to one journey done properly.',
+          'Irshad Ali Khan has spent thirty-four years in travel across the UAE, Oman, Saudi Arabia and India. He started in corporate travel in Chennai in 1992 and went on to head sales for Saudia across the UAE and Oman, one of the highest-volume corridors in the region, learning the corporate, retail and airline sides of the industry from the inside. Umrah has been part of his work since the early 2000s, and it taught him what nothing else in the industry could: the weight of responsibility that comes with facilitating an act of faith. umrah.ae is that experience, applied to one journey done properly.',
         longBio: richTextRoot([
           paragraph(
-            'Irshad Ali Khan has spent thirty-three years in travel across the UAE, Oman, Saudi Arabia and India, beginning in corporate travel in Chennai in 1992 and moving across markets ever since, each one adding a different commercial dimension to the last.',
+            'Irshad Ali Khan has spent thirty-four years in travel across the UAE, Oman, Saudi Arabia and India, beginning in corporate travel in Chennai in 1992 and moving across markets ever since, each one adding a different commercial dimension to the last.',
           ),
           paragraph(
             'Corporate travel taught him discipline and accountability. Retail networks taught him product and people. Direct airline sales, including heading sales for Saudia across the UAE and Oman, one of the highest-volume corridors in the region, taught him how fares, distribution and trade strategy actually shape a journey. And Umrah, part of his work since the early 2000s, taught him something none of the others could: the weight of responsibility that comes with facilitating an act of faith.',
@@ -141,11 +141,11 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
         { icon: 'Wheelchair', text: 'Special assistance, including medical coordination' },
       ],
       hotelPartners: [{ name: 'TODO: hotel partner' }],
-      airlines: [{ name: 'TODO: airline partner' }],
+      airlines: [{ name: 'Emirates' }, { name: 'Etihad' }, { name: 'Saudia' }, { name: 'flydubai' }, { name: 'Air Arabia' }, { name: 'flynas' }, { name: 'flyadeal' }],
       defaultSEO: {
         title: 'Umrah from the UAE, planned by people who know the journey | umrah.ae',
         description:
-          'Umrah packages by air and road, family and ladies-only groups, visas, guided Ziyarat and special assistance for pilgrims across the UAE. Licensed Dubai agency. Quotes on WhatsApp.',
+          'Umrah packages by air and bus, visas, Ziyarat and special assistance for UAE pilgrims. Licensed Dubai agency. Quotes on WhatsApp.',
         ogImage: media.heroHome,
       },
       knowsAbout: [

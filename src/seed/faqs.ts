@@ -45,7 +45,7 @@ const FAQS: FaqSeed[] = [
   {
     q: 'What is included in a package?',
     cat: 'booking',
-    a: 'Every package lists exactly what is in and what is not on its own page. As a rule: visa processing, hotels and transfers are included; flights are included on air packages; Ziyarat is included on the road package and Premium air, and can be added to any other package. Meals and personal spending are not included unless stated.',
+    a: 'Every package lists exactly what is in and what is not on its own page. As a rule: visa processing, hotels and transfers are included; flights are included on air packages; Ziyarat is included on the bus package and can be added to any other package. Meals and personal spending are not included unless stated.',
     pages: ['home', 'faqs'],
     featured: true,
   },
@@ -75,7 +75,7 @@ const FAQS: FaqSeed[] = [
     pages: ['packages-by-air', 'services-ziyarat', 'faqs'],
   },
   {
-    q: 'How long is the road journey from Dubai to Makkah?',
+    q: 'How long is the bus journey from Dubai to Makkah?',
     cat: 'bus',
     a: 'About 36 hours each way, crossing into Saudi Arabia at Ghuwaifat–Batha, with scheduled stops for prayer, meals and rest. Exact timing depends on border processing on the day.',
     pages: ['packages-by-road', 'faqs'],
@@ -87,25 +87,25 @@ const FAQS: FaqSeed[] = [
     pages: ['packages-by-road'],
   },
   {
-    q: 'What documents do I need for Umrah by road?',
+    q: 'What documents do I need for Umrah by bus?',
     cat: 'bus',
     a: 'A passport valid for at least six months, your UAE residence visa, an Emirates ID copy front and back, a passport photo, and the Saudi visa we arrange for you. Some nationalities also need a vaccination record.',
     pages: ['packages-by-road', 'services-umrah-visa', 'faqs'],
   },
   {
-    q: 'Is the road package suitable for elderly travellers?',
+    q: 'Is the bus package suitable for elderly travellers?',
     cat: 'bus',
-    a: 'It can be, though the length of the journey is worth discussing with us first if anyone in your group has mobility or health considerations. We are happy to talk through whether road or air suits your family better.',
+    a: 'It can be, though the length of the journey is worth discussing with us first if anyone in your group has mobility or health considerations. We are happy to talk through whether bus or air suits your family better.',
     pages: ['packages-by-road', 'services-special-assistance', 'faqs'],
   },
   {
     q: 'Do you stop for prayer and meals during the journey?',
     cat: 'bus',
-    a: 'Yes. Rest stops are scheduled around prayer times and meals throughout both legs of the journey.',
+    a: 'Meals during the coach journey are not included. We stop at convenient points along the way for rest and meals, scheduled around prayer times.',
     pages: ['packages-by-road'],
   },
   {
-    q: 'Can I add Ziyarat or a Rawdah permit to the road package?',
+    q: 'Can I add Ziyarat or a Rawdah permit to the bus package?',
     cat: 'bus',
     a: 'Ziyarat is included. The Rawdah visit permit is different: it must be booked by each passenger individually through the Saudi Ministry’s official app before they travel. We cannot book it on your behalf, but if you have questions about the process we are happy to help on WhatsApp.',
     pages: ['packages-by-road'],

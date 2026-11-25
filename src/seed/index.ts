@@ -67,7 +67,7 @@ async function run() {
 
   payload.logger.info('Seed complete')
   payload.logger.warn(
-    'Pre-launch TODOs remain in Site Settings: hotel and airline partners, GA4 id.',
+    'Pre-launch TODOs remain in Site Settings: hotel partners, GA4 id.',
   )
   process.exit(0)
 }

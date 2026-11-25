@@ -24,7 +24,7 @@ export async function seedOtherPages(payload: Payload, media: MediaMap, pkgs: Pa
       meta: {
         title: 'About umrah.ae: Who We Are and Why We Started | umrah.ae',
         description:
-          'umrah.ae is a licensed Dubai travel agency built by a team with 30 years in aviation and Umrah tourism. Meet the founder, see our licence, and learn how we work.',
+          'umrah.ae is a licensed Dubai travel agency with 34 years in aviation and Umrah tourism. Meet the founder, see our licence and learn how we work.',
         image: media.ogAbout,
       },
       layout: [
@@ -32,7 +32,7 @@ export async function seedOtherPages(payload: Payload, media: MediaMap, pkgs: Pa
           blockType: 'hero',
           variant: 'page',
           headline: 'People who have made this journey many times',
-          sub: 'Thirty-three years in travel and Umrah tourism, now focused on one thing: doing this well for pilgrims from the UAE.',
+          sub: 'Thirty-four years in travel and Umrah tourism, now focused on one thing: doing this well for pilgrims from the UAE.',
           image: media.heroAbout,
           whatsappCta: wa('Say hello on WhatsApp'),
         },
@@ -170,7 +170,7 @@ export async function seedOtherPages(payload: Payload, media: MediaMap, pkgs: Pa
       meta: {
         title: 'Privacy Policy | umrah.ae',
         description:
-          'How umrah.ae (Across Gulf Voyages Travel and Tourism LLC) collects, uses and protects your personal information when you enquire or book Umrah travel from the UAE.',
+          'How umrah.ae collects, uses and protects your personal information when you enquire or book Umrah travel from the UAE.',
       },
       layout: [
         { blockType: 'hero', variant: 'page', headline: 'Privacy policy', sub: 'How we collect, use and protect your information.', whatsappCta: wa('Ask a privacy question') },
@@ -189,7 +189,7 @@ export async function seedOtherPages(payload: Payload, media: MediaMap, pkgs: Pa
       meta: {
         title: 'Terms of Service | umrah.ae',
         description:
-          'The terms that apply when you use umrah.ae or book Umrah travel with Across Gulf Voyages Travel and Tourism LLC: bookings, payments, cancellations, visas and liability.',
+          'The terms that apply when you use umrah.ae or book Umrah travel with us: bookings, payments, cancellations, visas and liability.',
       },
       layout: [
         { blockType: 'hero', variant: 'page', headline: 'Terms of service', sub: 'The terms that apply when you use this site or book with us.', whatsappCta: wa('Ask about our terms') },
@@ -210,7 +210,7 @@ export async function seedOtherPages(payload: Payload, media: MediaMap, pkgs: Pa
       meta: {
         title: 'Umrah Packages from Dubai and the UAE | umrah.ae',
         description:
-          'Every way we take pilgrims to Umrah from the UAE: by air from three airports, by bus from Sharjah, Dubai and Abu Dhabi, family packages, ladies-only groups and tailored group programmes.',
+          'Every way we take pilgrims to Umrah from the UAE: by air, by bus from three cities, family packages, ladies-only groups and group programmes.',
         image: media.ogPackages,
       },
       layout: [
@@ -258,7 +258,7 @@ export async function seedOtherPages(payload: Payload, media: MediaMap, pkgs: Pa
       meta: {
         title: 'Umrah Services for UAE Pilgrims: Visas, Ziyarat, Assistance | umrah.ae',
         description:
-          'Everything around the journey: Umrah and Saudi tourist visas, guided Ziyarat and the Haramain train, school and group programmes, and special assistance including medical coordination.',
+          'Umrah and Saudi tourist visas, guided Ziyarat, school and group programmes, and special assistance for pilgrims travelling from the UAE.',
         image: media.ogServices,
       },
       layout: [

@@ -14,14 +14,14 @@ export async function seedHome(payload: Payload, media: MediaMap, pkgs: PackageI
       meta: {
         title: 'Umrah from the UAE, planned by people who know the journey | umrah.ae',
         description:
-          'Umrah packages by air and road, family and ladies-only groups, visas and guided Ziyarat for pilgrims across all seven emirates. Licensed Dubai agency. Quotes on WhatsApp.',
+          'Umrah packages by air and bus, family and ladies-only groups, visas and guided Ziyarat for UAE pilgrims. Licensed Dubai agency. Quotes on WhatsApp.',
       },
       layout: [
         {
           blockType: 'hero',
           variant: 'home',
           headline: 'Umrah from the UAE, planned with care.',
-          sub: 'Air or road, family or group. We handle the visa, the hotels and the details, and stay on WhatsApp the whole way.',
+          sub: 'Air or bus, family or group. We handle the visa, the hotels and the details, and stay on WhatsApp the whole way.',
           image: media.heroHome,
           primaryCta: link('Request a quote', '/contact#quote'),
           whatsappCta: wa('Chat on WhatsApp'),
