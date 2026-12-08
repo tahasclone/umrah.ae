@@ -62,9 +62,11 @@ export async function generateMetadata({ params }: PostPageProps): Promise<Metad
   if (!post) return {}
   const ogImage = mediaUrl(post.meta?.image ?? post.featuredImage)
   const description = post.meta?.description || post.excerpt || undefined
+  // The layout's title template appends "| umrah.ae", so drop it from stored titles.
+  const metaTitle = (post.meta?.title || post.title).replace(/\s*\|\s*umrah\.ae\s*$/i, '')
 
   return {
-    title: post.meta?.title || post.title,
+    title: metaTitle,
     description,
     alternates: { canonical: `/insights/${post.slug}` },
     openGraph: {

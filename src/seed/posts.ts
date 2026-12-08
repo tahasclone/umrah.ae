@@ -62,7 +62,7 @@ export async function seedPosts(payload: Payload, media: MediaMap) {
     {
       title: 'The Umrah Visa Is Now a Year Long. Here\u2019s What That Means From the UAE',
       slug: 'umrah-visa-rules-2026-uae-residents',
-      metaTitle: 'Umrah Visa for UAE Residents: One Year, Multiple Entry | umrah.ae',
+      metaTitle: 'Umrah Visa for UAE Residents: One Year, Multiple Entry',
       standfirst:
         'A single visa can now cover every Umrah you make in the next twelve months. The rules around it are simple once you see how the days are counted.',
       excerpt:
