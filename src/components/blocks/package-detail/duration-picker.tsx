@@ -22,7 +22,8 @@ export function DurationPicker({ pkg, fallbackPrefill }: DurationPickerProps) {
   if (!durations.length) return null
   const active = durations[index]
   const days = [...(active.itinerary ?? [])].sort((a, b) => a.dayNumber - b.dayNumber)
-  const message = `${pkg.whatsappPrefill || fallbackPrefill} I am thinking of ${active.nights} nights.`
+  // A full stop separates the Ref tag from the appended sentence.
+  const message = `${(pkg.whatsappPrefill || fallbackPrefill).replace(/\.?\s*$/, '')}. I am thinking of ${active.nights} nights.`
 
   return (
     <div>

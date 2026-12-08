@@ -1,69 +1,49 @@
-@@H2@@ Terms of Service				
-					
-				
-		
-					
-				
-									
-@@H4@@ Terms of Service – umrah.ae
-
-Welcome to umrah.ae. By accessing or using our website, you agree to the following Terms of Service. Please read them carefully.
-@@H4@@ 1. Use of Our Website
-
-Our website is provided to help users learn about and apply for Umrah-related services. You agree to use the site only for lawful purposes and not to misuse or harm the website.
-@@H4@@ 2. Booking & Service Requests
-
-When you submit a booking or inquiry through our website:
-@@LI@@ 
-
-You agree to provide accurate and complete information.
-@@LI@@ 
-
-Submitting a form does not guarantee booking confirmation.
-@@LI@@ 
-
-All bookings are subject to availability and approval from relevant authorities.
-@@H4@@ 3. Payments
-
-If any payments are required for packages or services:
-@@LI@@ 
-
-Payment details will be shared through official communication only.
-@@LI@@ 
-
-Prices may change based on visa regulations, airline fares, or seasonal variations.
-@@LI@@ 
-
-Refund policies will be communicated during the booking process.
-@@H4@@ 4. Third-Party Services
-
-We may work with third-party providers (e.g., visa processing, airlines, hotels).umrah.ae is not responsible for delays, cancellations, or errors caused by third parties.
-@@H4@@ 5. Accuracy of Information
-
-We aim to keep all information updated, but visa rules, travel regulations, and requirements may change.We do not guarantee that all content will always be fully accurate or current.
-@@H4@@ 6. Limitation of Liability
-
-umrah.ae is not responsible for:
-@@LI@@ 
-
-Travel delays
-@@LI@@ 
-
-Visa rejection
-@@LI@@ 
-
-Personal losses, damages, or missed flights
-@@LI@@ 
-
-Issues arising from misuse of the website
-
-Your use of our website is at your own responsibility.
-@@H4@@ 7. Privacy
-
-Your information is handled according to our Privacy Policy.By using our website, you agree to the collection and use of information as described there.
-@@H4@@ 8. Changes to Terms
-
-We may update these Terms of Service at any time. Continued use of the website means you accept any updated terms.
-@@H4@@ 9. Contact
-
-For questions about our Terms of Service, you may contact us through our website’s support page or contact form.
+These terms apply to every booking made with Across Gulf Voyages Travel and Tourism LLC, trading as umrah.ae, together with our written quotation, the booking form and our booking confirmation. The quotation and confirmation set out the price, payment dates and cancellation charges for your booking.
+@@H3@@ 1. Who we are
+1.1  Across Gulf Voyages Travel and Tourism LLC is a travel agency licensed by the Dubai Department of Economy and Tourism ("DET"), licence no. 1566795, trading as umrah.ae, of Office 328, Al Zarouni Building, Damascus Street, Al Qusais Industrial 2, Dubai ("we", "us").
+1.2  Services in Saudi Arabia, including visas, are arranged through licensed Saudi operators acting as our suppliers. We remain your point of contact throughout.
+@@H3@@ 2. Making a booking
+2.1  Information on umrah.ae is a general description, not an offer. Our written quotation is the only statement of what your booking includes.
+2.2  The person who books (the "Lead Traveller") must be of legal age and accepts these terms, and is responsible for payment, on behalf of everyone named in the booking. For groups and schools, the organiser acts as Lead Traveller.
+2.3  You accept the quotation and these terms when the Lead Traveller confirms by WhatsApp or email, or pays the deposit. This acceptance is binding under UAE law on electronic transactions. The booking is made when we receive the deposit and send our written confirmation.
+2.4  We send the DET booking form with the confirmation. You agree to complete and sign it, electronically or on paper, without delay. The booking remains binding while it is completed.
+2.5  Names must match passports exactly. Corrections after the visa application is submitted may carry supplier charges.
+@@H3@@ 3. Payment
+3.1  The deposit stated in the quotation is due on acceptance and is non-refundable, except where these terms say otherwise. If the balance is not paid by the date in the quotation, we may treat the booking as cancelled by you.
+3.2  We accept payment only to the company account on our invoice, through a payment link issued by us, or at our office against an official receipt. We will never ask you to pay into a personal account or to change bank details by message. We are not responsible for payments made to any other account.
+3.3  After the deposit is paid, we will not increase the price except to pass on, at cost, new or increased government fees, taxes or mandatory Saudi charges. We will notify you in writing, and you may cancel within the period in our notice for a refund of the sums paid, less visa fees already paid.
+@@H3@@ 4. Visas, permits and documents
+4.1  Visa issue, refusal and timing are decided solely by the Saudi authorities, and we cannot guarantee them. Visas are subject to the validity and entry conditions the Saudi authorities set at the time.
+4.2  Once issued, visa fees and Haramain train tickets are non-refundable in all cases.
+4.3  Each traveller must hold the valid passport, UAE residence visa, Emirates ID and vaccinations the Saudi authorities require. We are not liable for denied boarding or entry caused by missing or invalid documents. A visa refused for a reason relating to the traveller is treated as a cancellation by you.
+4.4  The Rawdah permit must be booked in each traveller's own name. We will advise and help, but cannot guarantee availability.
+@@H3@@ 5. Cancellations and changes by you
+5.1  Cancellations must be made in writing by the Lead Traveller and take effect when we receive them.
+5.2  Cancellation charges are set out in the quotation and confirmation. They increase as departure approaches. Cancelling shortly before departure, or not travelling, is charged at the full price. Some hotel and flight components, particularly in Ramadan, Eid and school holidays, are non-refundable once confirmed; the quotation will say so.
+5.3  Where a refund depends on a supplier, such as an airline, hotel or transport company, we refund that part once, and to the extent that, the supplier refunds us, to the extent the law allows. No refund is due for services you choose not to use.
+5.4  Changes after confirmation are subject to availability and carry our administration fee, plus any supplier or government charge.
+@@H3@@ 6. Changes and cancellations by us
+6.1  We may make minor changes, such as a hotel of the same or higher standard, a different flight time or a reordered itinerary. If a change reduces the value of your booking, we refund the difference.
+6.2  If we must make a significant change before departure, you may accept it, take a comparable alternative, or cancel for a refund of the sums paid, less visa fees already paid. If you do not accept a substitute we offer for any element, we refund what you paid for that element.
+6.3  Group and bus departures run only when the minimum number in the quotation is reached. If not, we will offer another date or a refund of the sums paid, less visa fees already paid.
+@@H3@@ 7. Events outside our control
+7.1  Neither party is liable for failure or delay caused by events beyond its reasonable control, including conflict, airspace or border closures, epidemics, natural disasters, carrier failure, and decisions of the UAE or Saudi authorities.
+7.2  If such an event prevents travel, you may choose a credit or a refund of the sums paid, less visa fees already paid and supplier costs we cannot recover, to the extent the law allows. We will show any deduction in writing.
+7.3  If such an event disrupts a trip under way, we will help arrange travel home. Any extra cost is payable by you or your insurer, unless a supplier is at fault.
+@@H3@@ 8. Your responsibilities
+8.1  Every traveller must follow Saudi law, the regulations of the Two Holy Mosques, and the reasonable instructions of our guide.
+8.2  Each traveller must leave Saudi Arabia before their visa or permitted stay expires. A traveller who overstays, absconds or misuses their visa is solely liable for all resulting fines, penalties and costs, and you authorise us to recover from you any sum passed to us.
+8.3  We may end the arrangements of a traveller whose behaviour endangers others, breaks the law or causes damage, without refund.
+8.4  Tell us before booking of any medical, mobility or dietary need. Assistance is arranged with licensed third-party providers; we do not provide medical care. Minors must travel with a parent or legal guardian, or in a school programme with signed parental consent.
+@@H3@@ 9. Our responsibility
+9.1  We will provide the services in your booking with reasonable care, directly or through our suppliers. We are not responsible for failures caused by you, by unconnected third parties, or by events under clause 7.
+9.2  To the extent the law allows, and except for death or personal injury caused by our negligence, our total liability is limited to the price paid for the travellers affected. Nothing in these terms limits any right you have under UAE law that cannot lawfully be limited.
+@@H3@@ 10. Complaints
+10.1  Report any problem during your trip to your guide straight away so we can put it right. Otherwise write to info@umrah.ae as soon as possible after your return, and we will respond within the period DET requires. You may also refer a complaint to DET or to the consumer protection authority in Dubai.
+@@H3@@ 11. Personal data
+11.1  We collect your documents, and where needed health information, only to arrange your booking, and share them with the Saudi authorities and our suppliers for that purpose. Our Privacy Policy explains how we handle your data under UAE law. The Lead Traveller confirms they have the consent of every named traveller.
+@@H3@@ 12. Law and general
+12.1  These terms are governed by the laws of the Emirate of Dubai and the federal laws of the UAE. Disputes not settled under clause 10 may be referred to the competent authority or courts in Dubai.
+12.2  These terms, the quotation, the booking form and the confirmation form the whole agreement. If they conflict, the confirmation prevails, then the booking form, then the quotation, then these terms.
+12.3  Our records of WhatsApp messages, emails and payments may be relied on as evidence of the booking and its terms.
+12.4  These terms are issued in English and Arabic. If the two differ, the Arabic version prevails. If any clause is unenforceable, the rest remain in force.

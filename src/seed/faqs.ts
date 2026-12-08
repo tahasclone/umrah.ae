@@ -17,7 +17,7 @@ const FAQS: FaqSeed[] = [
   {
     q: 'How long does an Umrah visa take from the UAE?',
     cat: 'visas',
-    a: 'Usually 3 to 5 working days once we have your documents. We recommend applying about three weeks before you travel so there is room for any query from the Saudi side.',
+    a: 'Usually 3 to 5 working days once we have your documents. The visa is now valid for a year with multiple entries, so apply as soon as you know you will travel.',
     pages: ['home', 'services-umrah-visa', 'packages-by-air', 'faqs'],
     featured: true,
   },
@@ -89,7 +89,7 @@ const FAQS: FaqSeed[] = [
   {
     q: 'What documents do I need for Umrah by bus?',
     cat: 'bus',
-    a: 'A passport valid for at least six months, your UAE residence visa, an Emirates ID copy front and back, a passport photo, and the Saudi visa we arrange for you. Some nationalities also need a vaccination record.',
+    a: 'A passport valid for at least six months, your UAE residence visa, an Emirates ID copy front and back, and a passport photo. Some nationalities also need a vaccination record.',
     pages: ['packages-by-road', 'services-umrah-visa', 'faqs'],
   },
   {
@@ -119,7 +119,7 @@ const FAQS: FaqSeed[] = [
   {
     q: 'Can you arrange connecting rooms or a cot?',
     cat: 'families',
-    a: 'Yes, subject to the hotel. Tell us the ages of your children when you enquire and we will confirm connecting rooms, extra beds or a cot in writing before you pay anything.',
+    a: 'Yes, subject to the hotel. Tell us the ages of your children when you enquire and we will confirm connecting rooms, extra beds or a cot in writing before you pay a deposit.',
     pages: ['packages-family', 'faqs'],
   },
   {
@@ -135,9 +135,9 @@ const FAQS: FaqSeed[] = [
     pages: ['packages-ladies-group', 'faqs'],
   },
   {
-    q: 'What is the 30-day entry window on the Umrah visa?',
+    q: 'How long is the Umrah visa valid?',
     cat: 'visas',
-    a: 'Once your Umrah visa is issued you must enter Saudi Arabia within 30 days, or it lapses. After you enter, you can stay for up to three months. That is why we time the application to your departure rather than applying as early as possible.',
+    a: 'The Umrah visa is valid for one year from the date of issue and allows multiple entries. You can stay up to 90 days in total across all your visits. Each visit needs its own Umrah package and permit, which we arrange for you. The visa can’t be used during the Hajj season, from 1 Dhul Qadah to 13 Dhul Hijjah. Saudi visa rules change often, sometimes at short notice, so please message us on WhatsApp or call us on +971 4 280 7374 for the latest rules before you plan your trip.',
     pages: ['services-umrah-visa', 'faqs'],
   },
   {
@@ -155,7 +155,7 @@ const FAQS: FaqSeed[] = [
   {
     q: 'What is the difference between an Umrah visa and a Saudi tourist visa?',
     cat: 'visas',
-    a: 'The Umrah visa must be used to enter Saudi Arabia within 30 days of issue, and allows a stay of up to three months once you arrive. The tourist visa is multiple-entry, valid for a year with stays of up to 90 days each time, and also lets you perform Umrah.',
+    a: 'Both are now valid for a year with multiple entries. The Umrah visa is for Umrah and Ziyarat, with up to 90 days in total across your visits, and each visit needs its own package and permit, which we arrange. The tourist visa also lets you travel elsewhere in Saudi Arabia, with stays of up to 90 days each time. Saudi visa rules change often, so check with us before you plan.',
     pages: ['services-saudi-visa', 'services-umrah-visa', 'faqs'],
   },
   {
@@ -239,7 +239,7 @@ const FAQS: FaqSeed[] = [
   {
     q: 'What is the fastest way to reach you?',
     cat: 'contact',
-    a: 'WhatsApp. A member of the team replies, usually within the hour during the day. The number is at the top of every page and on the floating button.',
+    a: 'WhatsApp. A member of the team replies, usually within the hour during the day. The number is at the top of every page.',
     pages: ['contact', 'faqs'],
   },
 ]

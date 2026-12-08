@@ -68,12 +68,7 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
           links: [link('About', '/about'), link('Insights', '/insights'), link('FAQs', '/faqs'), link('Contact', '/contact')],
         },
       ],
-      legalLinks: [
-        link('Privacy Policy', '/privacy-policy'),
-        link('Terms of Service', '/terms-of-service'),
-        // Published together with the booking-terms page once the lawyer signs off
-        ...(process.env.SEED_BOOKING_TERMS === 'true' ? [link('Booking Terms', '/booking-terms')] : []),
-      ],
+      legalLinks: [link('Privacy Policy', '/privacy-policy'), link('Booking Terms', '/terms-of-service')],
       copyright: `© ${new Date().getFullYear()} Across Gulf Voyages Travel and Tourism LLC, trading as umrah.ae. All rights reserved.`,
       showLicence: true,
       whatsappCtaLabel: 'Chat on WhatsApp',

@@ -32,6 +32,8 @@ const nextConfig: NextConfig = {
     { source: '/educational-programs', destination: '/services/school-umrah', permanent: true },
     { source: '/sacred-sites', destination: '/services/ziyarat', permanent: true },
     { source: '/blog', destination: '/insights', permanent: true },
+    { source: '/category/blog', destination: '/insights', permanent: true },
+    { source: '/category/blog/:path*', destination: '/insights', permanent: true },
     { source: '/blog/:slug', destination: '/insights/:slug', permanent: true },
     { source: '/contact-us', destination: '/contact', permanent: true },
     { source: '/appointment', destination: '/contact', permanent: true },

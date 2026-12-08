@@ -222,7 +222,7 @@ export async function seedPackagePages(payload: Payload, media: MediaMap, pkgs: 
           items: [
             { icon: 'UserFocus', title: 'A female guide for the whole itinerary', text: 'She meets the group at the airport in the UAE, handles check-ins, leads the Ziyarat, and is the first call for anything at all until you are home.' },
             { icon: 'Bed', title: 'Rooms confirmed by name', text: 'Accommodation is shared between women in the group and confirmed to each traveller before departure. Single rooms are available at a supplement.' },
-            { icon: 'ChatCircleText', title: 'A way for family to reach the group', text: 'One WhatsApp number that family at home can message or call at any hour, staffed by us, so no one is waiting for news.' },
+            { icon: 'ChatCircleText', title: 'A way for family to reach the group', text: 'Families have the guide’s number for the whole trip, so no one at home is waiting for news.' },
             { icon: 'CalendarCheck', title: 'Regular group departures', text: 'Small groups, and a schedule that leaves real time in the Haram. Ask us on WhatsApp for the next dates.' },
           ],
         },

@@ -16,7 +16,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
       meta: {
         title: 'Umrah Visa for UAE Residents: 3 to 5 Working Days | umrah.ae',
         description:
-          'Umrah visa for UAE residents in 3 to 5 working days: 2026 rules explained, 30-day entry window, Emirates ID required. Updates on WhatsApp.',
+          'Umrah visa for UAE residents in 3 to 5 working days: now valid one year with multiple entries and up to 90 days of stay in total. Updates on WhatsApp.',
         image: media.ogUmrahVisa,
       },
       layout: [
@@ -24,7 +24,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           blockType: 'hero',
           variant: 'page',
           headline: 'Umrah visa for UAE residents',
-          sub: 'Issued in 3 to 5 working days. We time the application to your departure and keep you updated on WhatsApp.',
+          sub: 'Issued in 3 to 5 working days, and now valid for a year with multiple entries. Updates on WhatsApp at every step.',
           image: media.heroUmrahVisa,
           whatsappCta: wa('Start my visa on WhatsApp'),
         },
@@ -32,10 +32,10 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           blockType: 'stepsHowTo',
           title: 'How the visa works',
           intro:
-            'Four steps from your side, and we handle the rest. Under the 2026 rules the visa must be used within 30 days of issue, so we apply about three weeks before you travel.',
+            'The Umrah visa is valid for one year from the date of issue and allows multiple entries. You can stay up to 90 days in total across all your visits. Each visit needs its own Umrah package and permit, which we arrange for you. The visa can’t be used during the Hajj season, from 1 Dhul Qadah to 13 Dhul Hijjah. Saudi visa rules change often, sometimes at short notice, so please message us on WhatsApp or call us on +971 4 280 7374 for the latest rules before you plan your trip.',
           steps: [
             { icon: 'FileText', title: 'Send us your documents on WhatsApp', text: 'Clear photos are fine. We check them the same day and tell you if anything is missing.' },
-            { icon: 'CalendarCheck', title: 'We confirm your travel window', text: 'Because the visa carries a 30-day entry window, we apply roughly three weeks before your departure, not earlier.' },
+            { icon: 'CalendarCheck', title: 'We confirm your dates and package', text: 'Each visit needs its own Umrah package and permit. We arrange both together with the visa, for this trip and for any later trip within the year.' },
             { icon: 'ShieldCheck', title: 'We submit and track the application', text: 'We submit the application through our licensed Saudi operator and track it to approval. You get a WhatsApp message when it is submitted, when it is approved, and if the Saudi side asks a question.' },
             { icon: 'CheckCircle', title: 'Your visa arrives on WhatsApp', text: 'Usually within 3 to 5 working days. Print it or keep it on your phone. Either is accepted.' },
           ],
@@ -109,7 +109,6 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           items: [
             { icon: 'Compass', title: 'You want to see more of Saudi Arabia', text: 'Jeddah, AlUla, Riyadh or the Red Sea before or after Umrah. The tourist visa is built for longer trips that take in more of the country.' },
             { icon: 'CalendarCheck', title: 'You may travel more than once this year', text: 'It is multiple entry and valid for twelve months, with stays of up to 90 days at a time.' },
-            { icon: 'Timer', title: 'Your dates are still moving', text: 'The Umrah visa has a 30-day entry window. The tourist visa gives you a year to decide.' },
           ],
         },
         {
@@ -187,7 +186,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           image: media.haramainTrain,
           imageSide: 'left',
           tone: 'sunken',
-          whatsappCta: wa('Add the train'),
+          whatsappCta: wa('Add the train', 'Hello, I would like to add the Haramain train to my Umrah. Ref: Train'),
         },
         {
           blockType: 'packageCards',
@@ -236,7 +235,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           heading: 'Planned around the institution',
           body: richTextRoot([
             paragraph(
-              'We arrange structured Umrah programmes for schools and madrasahs travelling from the UAE, combining the spiritual journey with guided educational visits to historically significant Islamic sites in Makkah and Madinah.',
+              'We arrange structured Umrah programmes for schools and madrasahs travelling from the UAE, for secondary-school age and above, combining the spiritual journey with guided educational visits to historically significant Islamic sites in Makkah and Madinah.',
             ),
             paragraph(
               'Every school Umrah is planned around the institution’s specific requirements: age-appropriate guiding, supervision ratios agreed in advance, curriculum-linked site visits, and a single point of contact for the school administration from enquiry to return. Paperwork, from consent forms and medical declarations to visa processing, is coordinated through us, not left to individual parents.',
@@ -250,19 +249,19 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
         {
           blockType: 'stepsHowTo',
           title: 'Sample itinerary: 5 nights, 6 days',
-          intro: '3 nights in Makkah and 2 in Madinah. All Ziyarat sessions are led by an experienced guide with an educational focus, structured around the school’s curriculum requirements where specified.',
+          intro: '2 nights in Madinah, then 3 in Makkah, with ihram at Dhul Hulaifah on the way. All Ziyarat sessions are led by an experienced guide with an educational focus, structured around the school\u2019s curriculum requirements where specified.',
           steps: [
-            { icon: 'Airplane', title: 'Day 1: Depart the UAE', text: 'Fly to Jeddah or Madinah depending on itinerary direction. Transfer to the hotel, orientation and check-in.' },
-            { icon: 'Mosque', title: 'Day 2: Umrah in Makkah', text: 'The group performs Umrah together with the guide. Rest and reflection in the afternoon.' },
-            { icon: 'Compass', title: 'Day 3: Makkah Ziyarat', text: 'Guided educational visit: Jabal al-Noor (Cave of Hira), Jabal Thawr, Mina, Arafat and Muzdalifah, each explained in the context of Islamic history and the life of the Prophet ﷺ.' },
-            { icon: 'Bus', title: 'Day 4: Transfer to Madinah', text: 'Afternoon Ziyarat: Masjid Quba, Masjid Qiblatain and Mount Uhud. Maghrib at Masjid an-Nabawi.' },
-            { icon: 'Heart', title: 'Day 5: Madinah', text: 'Morning at Masjid an-Nabawi. Time for personal reflection and optional additional visits.' },
-            { icon: 'CheckCircle', title: 'Day 6: Return to the UAE', text: 'Return flight home. Rawdah permits must be arranged individually by each student through the Saudi Ministry’s official app before travel; we advise schools to include this in the pre-departure checklist.' },
+            { icon: 'Airplane', title: 'Day 1: Fly to Madinah', text: 'Depart the UAE and land at Madinah International. Transfer to the hotel, orientation and check-in, and Maghrib at Masjid an-Nabawi.' },
+            { icon: 'Compass', title: 'Day 2: Madinah Ziyarat', text: 'Guided educational visit: Masjid Quba, Masjid Qiblatain and Mount Uhud, each explained in the context of Islamic history. Time at Masjid an-Nabawi. We coordinate Rawdah permits with the school before travel.' },
+            { icon: 'Bus', title: 'Day 3: To Makkah, with ihram at Dhul Hulaifah', text: 'The group enters ihram at Dhul Hulaifah on the way, then performs Umrah together with the guide on arrival in Makkah.' },
+            { icon: 'Mosque', title: 'Day 4: Makkah Ziyarat', text: 'Guided educational visit: Jabal al-Noor (Cave of Hira), Jabal Thawr, Mina, Arafat and Muzdalifah, in the context of the life of the Prophet \ufdfa.' },
+            { icon: 'Heart', title: 'Day 5: Makkah', text: 'Morning in the Haram. Time for personal reflection and optional additional visits.' },
+            { icon: 'CheckCircle', title: 'Day 6: Return to the UAE', text: 'A last morning in the Haram, then the return flight home from Jeddah.' },
           ],
           documentsTitle: 'Forms we coordinate with the school',
           documents: items(
-            'General registration form for all participating students',
-            'Confidential medical and allergy declaration, handled separately, stored securely and never shared in plain email',
+            'General registration form for all participating students (sent on request)',
+            'Confidential medical and allergy declaration, sent on request, handled separately, stored securely and never shared in plain email',
             'Parental consent forms (we provide the template)',
             'Named staff supervisors and emergency contacts',
           ),
@@ -421,7 +420,7 @@ export async function seedServicePages(payload: Payload, media: MediaMap, pkgs: 
           image: media.insightIhram,
           imageSide: 'right',
           tone: 'sunken',
-          whatsappCta: wa('Add the kit'),
+          whatsappCta: wa('Add the kit', 'Hello, I would like to add the Umrah kit to my trip. Ref: Kit'),
         },
         { blockType: 'faqList', title: 'Assistance questions', mode: 'auto', showLinkToAll: true },
         {

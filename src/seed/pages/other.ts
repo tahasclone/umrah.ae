@@ -179,20 +179,21 @@ export async function seedOtherPages(payload: Payload, media: MediaMap, pkgs: Pa
     },
   })
 
-  const terms = fs.readFileSync(path.join(assets, 'terms.txt'), 'utf8').replace(/^@@H2@@ Terms of Service\s*/, '')
+  const terms = fs.readFileSync(path.join(assets, 'terms.txt'), 'utf8')
   await payload.create({
     collection: 'pages',
     data: {
-      title: 'Terms of Service',
+      title: 'Booking Terms and Conditions',
       slug: 'terms-of-service',
       pageKey: 'legal',
+      breadcrumbLabel: 'Booking Terms',
       meta: {
-        title: 'Terms of Service | umrah.ae',
+        title: 'Booking Terms and Conditions | umrah.ae',
         description:
-          'The terms that apply when you use umrah.ae or book Umrah travel with us: bookings, payments, cancellations, visas and liability.',
+          'The booking terms that apply to every Umrah booking made with us: payments, visas, cancellations, changes and your rights under UAE law.',
       },
       layout: [
-        { blockType: 'hero', variant: 'page', headline: 'Terms of service', sub: 'The terms that apply when you use this site or book with us.', whatsappCta: wa('Ask about our terms') },
+        { blockType: 'hero', variant: 'page', headline: 'Booking terms and conditions', sub: 'The terms that form part of every booking made with us.', whatsappCta: wa('Ask about these terms') },
         { blockType: 'richText', content: richTextRoot([paragraph(`Last updated: ${LEGAL_UPDATED}`), ...parseMarkedText(terms).root.children]), width: 'prose' },
       ],
     },
@@ -292,30 +293,6 @@ export async function seedOtherPages(payload: Payload, media: MediaMap, pkgs: Pa
       ],
     },
   })
-
-  // ---- Booking Terms and Conditions: prepared, but NOT published until the
-  // lawyer signs off. Flip SEED_BOOKING_TERMS=true (and the footer link in
-  // globals.ts) to take it live. ----
-  if (process.env.SEED_BOOKING_TERMS === 'true') {
-    const bookingTerms = fs.readFileSync(path.join(assets, 'booking-terms.txt'), 'utf8')
-    await payload.create({
-      collection: 'pages',
-      data: {
-        title: 'Booking Terms and Conditions',
-        slug: 'booking-terms',
-        pageKey: 'legal',
-        meta: {
-          title: 'Booking Terms and Conditions | umrah.ae',
-          description:
-            'The booking terms that apply to every Umrah booking made with Across Gulf Voyages Travel and Tourism LLC, trading as umrah.ae.',
-        },
-        layout: [
-          { blockType: 'hero', variant: 'page', headline: 'Booking terms and conditions', sub: 'The terms that form part of every booking made with us.', whatsappCta: wa('Ask about these terms') },
-          { blockType: 'richText', content: richTextRoot([paragraph(`Last updated: ${LEGAL_UPDATED}`), ...parseMarkedText(bookingTerms).root.children]), width: 'prose' },
-        ],
-      },
-    })
-  }
 
   payload.logger.info('Seeded about, faqs, contact, legal pages')
 }

@@ -1,6 +1,7 @@
 'use client'
 
 import { ArrowRight } from '@phosphor-icons/react'
+import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useState } from 'react'
 
@@ -57,21 +58,36 @@ export function TravellerSelector({ block }: { block: TravellerSelectorBlock }) 
         <div role="group" aria-label={block.title || 'Who is travelling?'} className="mt-6 flex flex-wrap gap-2.5">
           {options.map((option) => {
             const isActive = option.key === selected
+            const chipClass = `inline-flex min-h-12 items-center gap-2 rounded-md border px-4 font-sans text-[15px] transition-colors duration-[var(--duration-fast)] ${
+              isActive
+                ? 'border-aubergine bg-aubergine text-on-dark'
+                : 'border-line-strong bg-surface-raised text-ink hover:border-copper hover:text-copper'
+            }`
+            // Link-type options are real links, so they navigate even before hydration.
+            if (option.mode === 'link' && option.href) {
+              return (
+                <Link
+                  key={option.id || option.key}
+                  href={option.href}
+                  onClick={() => track('traveller_select', { traveller: option.key })}
+                  className={chipClass}
+                >
+                  <Icon name={option.icon} size={20} weight="light" />
+                  {option.label}
+                  <ArrowRight size={14} weight="bold" aria-hidden />
+                </Link>
+              )
+            }
             return (
               <button
                 key={option.id || option.key}
                 type="button"
                 onClick={() => choose(option)}
-                aria-pressed={option.mode === 'prefill' ? isActive : undefined}
-                className={`inline-flex min-h-12 items-center gap-2 rounded-md border px-4 font-sans text-[15px] transition-colors duration-[var(--duration-fast)] ${
-                  isActive
-                    ? 'border-aubergine bg-aubergine text-on-dark'
-                    : 'border-line-strong bg-surface-raised text-ink hover:border-copper hover:text-copper'
-                }`}
+                aria-pressed={isActive}
+                className={chipClass}
               >
                 <Icon name={option.icon} size={20} weight="light" />
                 {option.label}
-                {option.mode === 'link' && <ArrowRight size={14} weight="bold" aria-hidden />}
               </button>
             )
           })}

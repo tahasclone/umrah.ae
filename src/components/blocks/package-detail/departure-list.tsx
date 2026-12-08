@@ -18,7 +18,7 @@ export function DepartureList({ pkg, fallbackPrefill }: { pkg: Package; fallback
         <WhatsAppLink
           location="inline"
           context={`${pkg.kind}:dates`}
-          text={`${pkg.whatsappPrefill || fallbackPrefill} Which departure dates are open?`}
+          text={`${(pkg.whatsappPrefill || fallbackPrefill).replace(/\.?\s*$/, '')}. Which departure dates are open?`}
           className="btn-link"
           iconSize={18}
         >
