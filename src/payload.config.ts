@@ -7,6 +7,7 @@ import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
 import { seoPlugin } from '@payloadcms/plugin-seo'
 import { lexicalEditor } from '@payloadcms/richtext-lexical'
 import { s3Storage } from '@payloadcms/storage-s3'
+import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob'
 import { buildConfig, type Plugin } from 'payload'
 import sharp from 'sharp'
 
@@ -46,7 +47,14 @@ const plugins: Plugin[] = [
 // Media is served from public/media (committed to the repo, works on serverless hosts
 // with no writable filesystem) by default. Set S3_BUCKET (+ creds) to swap to real S3/R2 -
 // worth doing once editors need to upload new images from a deployed admin panel.
-if (process.env.S3_BUCKET) {
+if (process.env.BLOB_READ_WRITE_TOKEN) {
+  plugins.push(
+    vercelBlobStorage({
+      collections: { media: true },
+      token: process.env.BLOB_READ_WRITE_TOKEN,
+    }),
+  )
+} else if (process.env.S3_BUCKET) {
   plugins.push(
     s3Storage({
       collections: { media: true },
