@@ -152,7 +152,7 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
       ],
       languages: [{ code: 'en' }, { code: 'ar' }, { code: 'ur' }],
       hreflang: [{ locale: 'en', url: SITE_URL }],
-      ga4Id: process.env.NEXT_PUBLIC_GA4_ID || '',
+      ga4Id: process.env.NEXT_PUBLIC_GA4_ID || 'G-NKRD48ZGVC',
       consent: {
         enabled: true,
         text: 'We use one analytics cookie to see which pages help pilgrims most. Nothing is shared with advertisers.',
