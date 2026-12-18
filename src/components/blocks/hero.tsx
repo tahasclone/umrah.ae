@@ -38,14 +38,21 @@ export function Hero({ block, ctx, crumbs = [] }: HeroProps) {
           />
         )}
         {mobileImageUrl && (
-          <Image
-            src={mobileImageUrl}
-            alt={mediaAlt(block.mobileImage, '')}
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-top md:hidden"
-          />
+          <div className="absolute inset-x-0 top-0 h-[62%] md:hidden" aria-hidden={false}>
+            <Image
+              src={mobileImageUrl}
+              alt={mediaAlt(block.mobileImage, '')}
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-top"
+            />
+            {/* Fade the image into the section background so the headline sits on solid colour */}
+            <div
+              aria-hidden
+              className="absolute inset-0 bg-[linear-gradient(to_bottom,transparent_55%,rgb(26_15_46)_98%)]"
+            />
+          </div>
         )}
         {/* Lower-third scrim so the headline reads against any image */}
         <div
