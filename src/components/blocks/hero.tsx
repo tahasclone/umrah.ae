@@ -22,6 +22,8 @@ export function Hero({ block, ctx, crumbs = [] }: HeroProps) {
   const primary = block.primaryCta?.label && block.primaryCta?.href ? block.primaryCta : null
   const showCrumbs = block.showBreadcrumb !== false && crumbs.length > 1
 
+  const mobileImageUrl = mediaUrl(block.mobileImage)
+
   if (isHome) {
     return (
       <section className="relative flex min-h-[80svh] items-end overflow-hidden bg-aubergine-deep md:min-h-[calc(100svh-72px)]">
@@ -32,7 +34,17 @@ export function Hero({ block, ctx, crumbs = [] }: HeroProps) {
             fill
             priority
             sizes="100vw"
-            className="object-cover"
+            className={mobileImageUrl ? 'hidden object-cover md:block' : 'object-cover'}
+          />
+        )}
+        {mobileImageUrl && (
+          <Image
+            src={mobileImageUrl}
+            alt={mediaAlt(block.mobileImage, '')}
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-top md:hidden"
           />
         )}
         {/* Lower-third scrim so the headline reads against any image */}

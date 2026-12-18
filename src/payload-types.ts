@@ -225,6 +225,10 @@ export interface HeroBlock {
    */
   sub?: string | null;
   image?: (number | null) | Media;
+  /**
+   * Optional portrait image shown on phones instead of the main image.
+   */
+  mobileImage?: (number | null) | Media;
   primaryCta?: {
     label?: string | null;
     href?: string | null;
@@ -1404,6 +1408,7 @@ export interface HeroBlockSelect<T extends boolean = true> {
   headline?: T;
   sub?: T;
   image?: T;
+  mobileImage?: T;
   primaryCta?:
     | T
     | {
@@ -2199,6 +2204,18 @@ export interface SiteSetting {
    * Google Maps embed URL for the office
    */
   mapEmbedUrl?: string | null;
+  /**
+   * Public Google Maps listing URL, used in structured data (hasMap)
+   */
+  googleMapsUrl?: string | null;
+  /**
+   * Office latitude
+   */
+  latitude?: number | null;
+  /**
+   * Office longitude
+   */
+  longitude?: number | null;
   founder?: {
     name?: string | null;
     jobTitle?: string | null;
@@ -2536,6 +2553,9 @@ export interface SiteSettingsSelect<T extends boolean = true> {
         linkedin?: T;
       };
   mapEmbedUrl?: T;
+  googleMapsUrl?: T;
+  latitude?: T;
+  longitude?: T;
   founder?:
     | T
     | {

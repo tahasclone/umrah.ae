@@ -103,7 +103,10 @@ export async function seedGlobals(payload: Payload, media: MediaMap) {
       },
       mapEmbedUrl:
         process.env.GOOGLE_MAPS_EMBED_URL ||
-        'https://www.google.com/maps?q=Al+Zarouni+Building,+Damascus+Street,+Al+Qusais+Industrial+2,+Dubai&output=embed',
+        'https://www.google.com/maps/embed?origin=mfe&pb=!1m3!3m2!1m1!4s18431863304609612370',
+      googleMapsUrl: 'https://maps.google.com/?cid=18431863304609612370',
+      latitude: 25.2891313,
+      longitude: 55.3931396,
       founder: {
         name: 'Irshad Ali Khan',
         jobTitle: 'Founder, umrah.ae',

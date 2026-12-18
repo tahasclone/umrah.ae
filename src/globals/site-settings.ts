@@ -89,6 +89,18 @@ export const SiteSettings: GlobalConfig = {
               ],
             },
             { name: 'mapEmbedUrl', type: 'text', admin: { description: 'Google Maps embed URL for the office' } },
+            {
+              name: 'googleMapsUrl',
+              type: 'text',
+              admin: { description: 'Public Google Maps listing URL, used in structured data (hasMap)' },
+            },
+            {
+              type: 'row',
+              fields: [
+                { name: 'latitude', type: 'number', admin: { description: 'Office latitude' } },
+                { name: 'longitude', type: 'number', admin: { description: 'Office longitude' } },
+              ],
+            },
           ],
         },
         {

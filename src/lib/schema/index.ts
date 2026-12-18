@@ -43,7 +43,8 @@ export function organizationSchema(settings: SiteSetting): JsonLd {
     '@context': 'https://schema.org',
     '@type': ['TravelAgency', 'LocalBusiness', 'Organization'],
     '@id': ORG_ID(),
-    name: settings.brandName || 'umrah.ae',
+    name: settings.legalName || settings.brandName || 'umrah.ae',
+    alternateName: settings.legalName ? settings.brandName || 'umrah.ae' : undefined,
     legalName: settings.legalName,
     url: siteUrl(),
     logo: abs('/brand/mark-on-light.png'),
@@ -60,6 +61,11 @@ export function organizationSchema(settings: SiteSetting): JsonLd {
         })
       : undefined,
     areaServed: { '@type': 'Country', name: 'United Arab Emirates' },
+    hasMap: settings.googleMapsUrl || undefined,
+    geo:
+      settings.latitude != null && settings.longitude != null
+        ? { '@type': 'GeoCoordinates', latitude: settings.latitude, longitude: settings.longitude }
+        : undefined,
     availableLanguage: settings.languages?.map((l) => l.code),
     knowsAbout: settings.knowsAbout?.map((k) => k.topic),
     sameAs: socialLinks(settings),

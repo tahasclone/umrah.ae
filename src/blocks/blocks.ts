@@ -80,6 +80,12 @@ export const Hero: Block = {
         typeof value !== 'string' || value.trim().split(/\s+/).length <= 24 ? true : 'Keep the sub-headline under 20 words.',
     },
     { name: 'image', type: 'upload', relationTo: 'media' },
+    {
+      name: 'mobileImage',
+      type: 'upload',
+      relationTo: 'media',
+      admin: { description: 'Optional portrait image shown on phones instead of the main image.' },
+    },
     link('primaryCta', 'Primary CTA'),
     whatsappCta(),
     { name: 'showBreadcrumb', type: 'checkbox', defaultValue: true },
