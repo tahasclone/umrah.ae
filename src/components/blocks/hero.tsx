@@ -26,7 +26,7 @@ export function Hero({ block, ctx, crumbs = [] }: HeroProps) {
 
   if (isHome) {
     return (
-      <section className="relative flex min-h-[80svh] items-end overflow-hidden bg-aubergine-deep md:min-h-[calc(100svh-72px)]">
+      <section className="relative flex min-h-[calc(100svh-64px)] items-end overflow-hidden bg-aubergine-deep md:min-h-[calc(100svh-72px)]">
         {imageUrl && (
           <Image
             src={imageUrl}
